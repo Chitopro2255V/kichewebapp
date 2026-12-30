@@ -1,14 +1,34 @@
 # Aprende k'iche'
 
-Sitio para practicar maya k'iche': 15 lecciones en 3 niveles y un diccionario. Sin
-cuentas ni servidor: el avance se guarda en el navegador.
+**Visita el sitio: [kichewebapp.vercel.app](https://kichewebapp.vercel.app)**
+
+Un sitio gratuito para aprender maya k'iche', uno de los idiomas mayas de Guatemala.
+Funciona en el celular y en la computadora, sin registrarse.
+
+[![Pantalla de inicio: el saludo Saqirik, buenos días, y las lecciones con sus fajas tejidas](docs/captura.png)](https://kichewebapp.vercel.app)
+
+## Qué tiene
+
+- **15 lecciones en 3 niveles**, desde los saludos hasta los verbos, cada una con una
+  explicación corta y sus tablas.
+- **600 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
+  completar la forma correcta.
+- **Un diccionario** de más de 1,000 entradas que busca en k'iche' y en español.
+- **Una faja por lección**, inspirada en los tejidos mayas. Cada práctica completa teje
+  un tramo.
+
+El avance se guarda en el navegador de cada persona. No hay cuentas ni servidor.
+
+## De dónde sale el contenido
 
 Las lecciones siguen el curso *Reta'maxik le K'iche' Mayab' Ch'ab'al*. El diccionario
 sale de sus dos glosarios. Aquí solo hay vocabulario, tablas y frases cortas de
 ejemplo; el material completo es de sus autores.
 
-Las traducciones de las frases todavía no las revisa una persona que hable k'iche'.
-La lista está en [`docs/por-revisar.md`](docs/por-revisar.md).
+Las traducciones de las frases todavía no las revisa una persona que hable k'iche'. Si
+lo hablas y encuentras un error, la lista está en
+[`docs/por-revisar.md`](docs/por-revisar.md) y puedes avisar en
+[Issues](https://github.com/Chitopro2255V/kichewebapp/issues).
 
 ## Editar las lecciones
 
