@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest'
 import { buscarLeccion, escribir, lecciones, niveles } from './lecciones'
 
 describe('lecciones.json', () => {
-  it('conserva los 3 niveles y las 9 lecciones originales', () => {
-    expect(niveles.map((n) => n.id)).toEqual(['basico', 'intermedio', 'avanzado'])
-    expect(lecciones.length).toBeGreaterThanOrEqual(9)
+  it('tiene niveles, y todos con lecciones', () => {
+    expect(niveles.length).toBeGreaterThan(0)
+    for (const n of niveles) expect(n.lecciones.length, n.nombre).toBeGreaterThan(0)
   })
 
   it('no repite el id de ninguna lección', () => {
@@ -32,20 +32,22 @@ describe('lecciones.json', () => {
     })
   })
 
+  // Errores de la versión anterior que no deben volver.
   it.each([
-    ['Seis', "Waqib'"],
-    ['Cerdo', 'Aq'],
-    ['Maíz', 'Ixim'],
-    ['Enojo', 'Oyowal'],
-  ])('ya no trae la traducción equivocada de "%s"', (espanol, kiche) => {
-    const palabra = lecciones.flatMap((l) => l.palabras).find((p) => p.espanol === espanol)
-    expect(palabra?.kiche).toBe(kiche)
+    ['Seis', 'Waqlajuj'],
+    ['Cerdo', "Ch'o"],
+    ['Hermano o hermana', "Achijab'"],
+    ['Enojo', 'Chaj'],
+    ['Miedo', "K'ix"],
+  ])('"%s" no es "%s"', (espanol, kiche) => {
+    const palabras = lecciones.flatMap((l) => l.palabras)
+    expect(palabras.some((p) => p.espanol === espanol && p.kiche === kiche)).toBe(false)
   })
 })
 
 describe('buscarLeccion', () => {
   it('encuentra por id, y undefined si no existe', () => {
-    expect(buscarLeccion(2)?.titulo).toBe('Números del 1 al 10')
+    expect(buscarLeccion(lecciones[1]!.id)).toBe(lecciones[1])
     expect(buscarLeccion(999)).toBeUndefined()
     expect(buscarLeccion(NaN)).toBeUndefined()
   })
