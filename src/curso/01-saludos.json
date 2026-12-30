@@ -1,0 +1,73 @@
+{
+  "id": "saludos",
+  "nivel": 1,
+  "titulo": "Saludos",
+  "kiche": "Le rutzil wach",
+  "fuente": "Nivel 1, lección 2",
+  "explicacion": [
+    "Se saluda según la hora: *Saqirik* en la mañana, *Xe'q'ij* en la tarde y *Xokaq'ab'* en la noche. Para contestar se agrega *Ja'e*: *Ja'e saqirik*.",
+    "*Nan* y *tat* son mamá y papá, y también sirven para decir señora y señor. A quien tratas de usted le dices *lal* en vez de *at*."
+  ],
+  "tablas": [
+    {
+      "titulo": "Según con quién hablas",
+      "columnas": ["", "¿Cómo está?", "¿Y…?"],
+      "filas": [
+        ["tú", "¿La utz awach?", "¿e le awech at?"],
+        ["usted", "¿La utz wach lal?", "¿e le ech lal?"],
+        ["él o ella", "¿La utz uwach?", "¿e le rech are'?"],
+        ["ustedes", "¿La utz iwach?", "¿e le iwech ix?"],
+        ["ustedes, con respeto", "¿La utz wach alaq?", "¿e le ech alaq?"],
+        ["ellos o ellas", "¿La utz kiwach?", "¿e le kech e'are'?"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "saludar",
+      "titulo": "Saludar y despedirse",
+      "palabras": [
+        { "kiche": "Saqirik", "espanol": "Buenos días" },
+        { "kiche": "Xe'q'ij", "espanol": "Buenas tardes" },
+        { "kiche": "Xokaq'ab'", "espanol": "Buenas noches" },
+        { "kiche": "Jacha'", "espanol": "Hola, ¿qué tal?" },
+        { "kiche": "Maltyox", "espanol": "Gracias" },
+        { "kiche": "Ch'ab'ej chik", "espanol": "Hasta luego" },
+        { "kiche": "Kawil awib'", "espanol": "Cuídate" },
+        { "kiche": "Utz", "espanol": "Bien" }
+      ]
+    },
+    {
+      "id": "personas",
+      "titulo": "Con quién hablas",
+      "palabras": [
+        { "kiche": "Nan", "espanol": "Mamá, señora" },
+        { "kiche": "Tat", "espanol": "Papá, señor" },
+        { "kiche": "Ali", "espanol": "Señorita, muchacha" },
+        { "kiche": "Ala", "espanol": "Joven, muchacho" },
+        { "kiche": "Ak'al", "espanol": "Niño" },
+        { "kiche": "Ajtij", "espanol": "Maestro" },
+        { "kiche": "Tijoxel", "espanol": "Estudiante" },
+        { "kiche": "Ajkun", "espanol": "Médico" },
+        { "kiche": "Mam", "espanol": "Abuelo" },
+        { "kiche": "Wachi'l", "espanol": "Mi amigo, mi compañero" }
+      ]
+    },
+    {
+      "id": "conversar",
+      "titulo": "Preguntar cómo están",
+      "frases": [
+        { "kiche": "¿La utz wach lal?", "espanol": "¿Cómo está usted?" },
+        { "kiche": "Utz maltyox, ¿e le at?", "espanol": "Bien, gracias, ¿y tú?" },
+        { "kiche": "Utz xuquje' maltyox.", "espanol": "Bien también, gracias." },
+        { "kiche": "Maltyox chi awech ala.", "espanol": "Gracias a ti, joven." }
+      ],
+      "formas": [
+        { "frase": "¿La utz ___?", "respuesta": "awach", "otras": ["uwach", "iwach", "kiwach"], "espanol": "¿Cómo estás?", "pista": "tú" },
+        { "frase": "¿La utz ___ le ajtij?", "respuesta": "uwach", "otras": ["awach", "iwach", "kiwach"], "espanol": "¿Cómo está el maestro?", "pista": "él" },
+        { "frase": "¿La utz ___?", "respuesta": "iwach", "otras": ["awach", "uwach", "kiwach"], "espanol": "¿Cómo están ustedes?", "pista": "ustedes" },
+        { "frase": "¿La utz ___ le ak'alab'?", "respuesta": "kiwach", "otras": ["awach", "uwach", "iwach"], "espanol": "¿Cómo están los niños?", "pista": "ellos" }
+      ]
+    }
+  ]
+}

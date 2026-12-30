@@ -1,0 +1,96 @@
+{
+  "id": "quien-eres",
+  "nivel": 1,
+  "titulo": "Quién eres",
+  "kiche": "Le k'exb'i'",
+  "fuente": "Nivel 1, lección 3",
+  "explicacion": [
+    "Para decir quién eres o cómo eres no hace falta un verbo. El pronombre va antes y después: *In a Si's in*, soy Francisco.",
+    "*Na … taj* niega y *¿La …?* pregunta. Sí se dice *Je'*.",
+    "Antes del nombre de un hombre va *a*, y antes del de una mujer, *al*: *a Max*, *al Ixkik*."
+  ],
+  "tablas": [
+    {
+      "titulo": "Ser",
+      "columnas": ["", "Afirmar: *chom*, gordo", "Negar"],
+      "filas": [
+        ["yo", "In chom in", "Na in chom taj in"],
+        ["tú", "At chom at", "Na at chom taj at"],
+        ["usted", "Lal chom lal", "Na lal chom taj lal"],
+        ["él o ella", "Chom are'", "Na chom taj are'"],
+        ["nosotros", "Oj chom oj", "Na oj chom taj oj"],
+        ["ustedes", "Ix chom ix", "Na ix chom taj ix"],
+        ["ustedes, con respeto", "Alaq chom alaq", "Na alaq chom taj alaq"],
+        ["ellos o ellas", "E chom e'are'", "Na e chom taj e'are'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "pronombres",
+      "titulo": "Yo, tú, nosotros",
+      "palabras": [
+        { "kiche": "In", "espanol": "Yo" },
+        { "kiche": "At", "espanol": "Tú" },
+        { "kiche": "Lal", "espanol": "Usted" },
+        { "kiche": "Are'", "espanol": "Él o ella" },
+        { "kiche": "Oj", "espanol": "Nosotros" },
+        { "kiche": "Ix", "espanol": "Ustedes" },
+        { "kiche": "Alaq", "espanol": "Ustedes, con respeto" },
+        { "kiche": "E'are'", "espanol": "Ellos o ellas" }
+      ]
+    },
+    {
+      "id": "oficios",
+      "titulo": "Oficios",
+      "palabras": [
+        { "kiche": "Ajtz'ib'", "espanol": "Escritor" },
+        { "kiche": "Ajanel", "espanol": "Carpintero" },
+        { "kiche": "Ajkem", "espanol": "Tejedor" },
+        { "kiche": "Ajq'ij", "espanol": "Guía espiritual" },
+        { "kiche": "Ajchak", "espanol": "Trabajador" },
+        { "kiche": "K'amal b'e", "espanol": "Guía, dirigente" },
+        { "kiche": "Ajkun", "espanol": "Médico" },
+        { "kiche": "Tikonel", "espanol": "Agricultor" }
+      ]
+    },
+    {
+      "id": "como-eres",
+      "titulo": "Cómo es alguien",
+      "palabras": [
+        { "kiche": "B'aqb'oj", "espanol": "Delgado" },
+        { "kiche": "Sak'aj", "espanol": "Chispudo, listo" },
+        { "kiche": "Ajno'j", "espanol": "Inteligente" },
+        { "kiche": "Meb'a'", "espanol": "Pobre" },
+        { "kiche": "Q'inom", "espanol": "Rico en bienes" },
+        { "kiche": "K'a'n", "espanol": "Enojado" },
+        { "kiche": "Chom", "espanol": "Gordo" }
+      ]
+    },
+    {
+      "id": "ser",
+      "titulo": "Ser y no ser",
+      "formas": [
+        { "frase": "___ a Si's in.", "respuesta": "In", "otras": ["At", "Lal", "Oj"], "espanol": "Soy Francisco.", "pista": "yo" },
+        { "frase": "¿___ jachin lal?", "respuesta": "Lal", "otras": ["At", "Ix", "In"], "espanol": "¿Quién es usted?", "pista": "usted" },
+        { "frase": "___ tijoxelab' oj.", "respuesta": "Oj", "otras": ["Ix", "E", "In"], "espanol": "Somos estudiantes.", "pista": "nosotros" },
+        { "frase": "Na ___ chom taj ix.", "respuesta": "ix", "otras": ["oj", "at", "e"], "espanol": "Ustedes no son gordos.", "pista": "ustedes" },
+        { "frase": "Na in chom ___ in.", "respuesta": "taj", "otras": ["la", "na", "le"], "espanol": "No soy gordo." },
+        { "frase": "¿___ at chom at?", "respuesta": "La", "otras": ["Na", "Taj", "Le"], "espanol": "¿Eres gordo?" },
+        { "frase": "E chom ___.", "respuesta": "e'are'", "otras": ["are'", "alaq", "oj"], "espanol": "Ellos son gordos.", "pista": "ellos" }
+      ]
+    },
+    {
+      "id": "presentarse",
+      "titulo": "Presentarte",
+      "frases": [
+        { "kiche": "¿At jachin at?", "espanol": "¿Quién eres?" },
+        { "kiche": "In al Ya' in.", "espanol": "Soy María." },
+        { "kiche": "¿Jachin le ala?", "espanol": "¿Quién es el joven?" },
+        { "kiche": "A Max nub'i' in.", "espanol": "Me llamo Tomás." },
+        { "kiche": "In tijoxel rech K'iche' ch'ab'al.", "espanol": "Soy estudiante de idioma k'iche'." },
+        { "kiche": "Oj tijoxelab' oj.", "espanol": "Somos estudiantes." }
+      ]
+    }
+  ]
+}

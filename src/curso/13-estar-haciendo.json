@@ -1,0 +1,98 @@
+{
+  "id": "estar-haciendo",
+  "nivel": 3,
+  "titulo": "Estar haciendo y poder",
+  "kiche": "Katajin, kowinik",
+  "fuente": "Nivel 3, 2ª edición, lección 3",
+  "explicacion": [
+    "*Katajin* antes del verbo dice que está pasando en este momento: *Katajin kinatinik*, me estoy bañando.",
+    "Con *kowinik*, poder, cambian los dos verbos: *Kinkowinik kintzijonik*, puedo hablar.",
+    "Para pedir o mandar, el verbo empieza con *ch* y termina en *-oq*: *Chatwa'lijoq*, levántate."
+  ],
+  "tablas": [
+    {
+      "titulo": "Poder, y con quién",
+      "columnas": ["", "*kowinik*, poder", "con…"],
+      "filas": [
+        ["yo", "kinkowinik", "wuk'"],
+        ["tú", "katkowinik", "awuk'"],
+        ["usted", "kakowin lal", "uk' lal"],
+        ["él o ella", "kakowinik", "ruk'"],
+        ["nosotros", "kojkowinik", "quk'"],
+        ["ustedes", "kixkowinik", "iwuk'"],
+        ["ustedes, con respeto", "kakowin alaq", "uk' alaq"],
+        ["ellos o ellas", "kekowinik", "kuk'"]
+      ]
+    },
+    {
+      "titulo": "Mandar",
+      "columnas": ["", "Tú", "Nosotros", "Ustedes"],
+      "filas": [
+        ["bañarse", "chatatinoq", "chojatinoq", "chixatinoq"],
+        ["trabajar", "chatchakunoq", "chojchakunoq", "chixchakunoq"],
+        ["jugar", "chatetz'anoq", "chojetz'anoq", "chixetz'anoq"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "katajin",
+      "titulo": "Está pasando",
+      "frases": [
+        { "kiche": "¿Jachin katajin kab'ixanik?", "espanol": "¿Quién está cantando?" },
+        { "kiche": "¿La katajin kechakun le awachi'l?", "espanol": "¿Tus amigos están trabajando?" },
+        { "kiche": "Na katajin taj kinatin pa le wachoch.", "espanol": "No me estoy bañando en mi casa." },
+        { "kiche": "¿Jawije' katajin katb'ixan wi?", "espanol": "¿Dónde estás cantando?" }
+      ],
+      "formas": [
+        { "frase": "Katajin ___ pa le wachoch.", "respuesta": "kinatin", "otras": ["katatin", "katin", "kojatin"], "espanol": "Me estoy bañando en mi casa.", "pista": "yo, bañarse" },
+        { "frase": "Katajin ___ pa le awachoch.", "respuesta": "katatin", "otras": ["kinatin", "katin", "kixatin"], "espanol": "Te estás bañando en tu casa.", "pista": "tú, bañarse" },
+        { "frase": "Katajin ___ pa le qachoch.", "respuesta": "kojchakun", "otras": ["kinchakun", "kixchakun", "kechakun"], "espanol": "Estamos trabajando en nuestra casa.", "pista": "nosotros, trabajar" },
+        { "frase": "Katajin ___ pa le kachoch.", "respuesta": "kechakun", "otras": ["kachakun", "kojchakun", "kixchakun"], "espanol": "Están trabajando en su casa.", "pista": "ellos, trabajar" }
+      ]
+    },
+    {
+      "id": "poder",
+      "titulo": "Poder y no poder",
+      "frases": [
+        { "kiche": "Kamik kinkowin chik kintzijon pa K'iche' ch'ab'al.", "espanol": "Ahora ya puedo hablar en k'iche'." },
+        { "kiche": "¿Jasche na kixkowin taj kixchakun kamik?", "espanol": "¿Por qué no pueden trabajar hoy ustedes?" }
+      ],
+      "formas": [
+        { "frase": "In na ___ taj kinmuxan pa le nima'.", "respuesta": "kinkowin", "otras": ["katkowin", "kakowin", "kojkowin"], "espanol": "No puedo nadar en el río.", "pista": "yo, poder" },
+        { "frase": "¿La ___ chi at katchakun chwe'q?", "respuesta": "katkowin", "otras": ["kinkowin", "kixkowin", "kakowin"], "espanol": "¿Ya puedes trabajar mañana?", "pista": "tú, poder" },
+        { "frase": "Kamik ___ chik kojmuxan pa le nima'.", "respuesta": "kojkowin", "otras": ["kinkowin", "kixkowin", "kekowin"], "espanol": "Ahora ya podemos nadar en el río.", "pista": "nosotros, poder" },
+        { "frase": "Kinb'e ___ le nunan pa le k'ayb'al.", "respuesta": "ruk'", "otras": ["wuk'", "kuk'", "quk'"], "espanol": "Voy con mi mamá al mercado.", "pista": "con ella" },
+        { "frase": "¿Jachin xxojow ___ pa le nimaq'ij?", "respuesta": "awuk'", "otras": ["wuk'", "ruk'", "iwuk'"], "espanol": "¿Quién bailó contigo en la fiesta?", "pista": "contigo" }
+      ]
+    },
+    {
+      "id": "mandar",
+      "titulo": "Mandar",
+      "palabras": [
+        { "kiche": "Chatatinoq", "espanol": "Báñate" },
+        { "kiche": "Chojatinoq", "espanol": "Bañémonos" },
+        { "kiche": "Chixatinoq", "espanol": "Báñense" },
+        { "kiche": "Chatchakunoq", "espanol": "Trabaja" },
+        { "kiche": "Chojchakunoq", "espanol": "Trabajemos" },
+        { "kiche": "Chixchakunoq", "espanol": "Trabajen" },
+        { "kiche": "Chatetz'anoq", "espanol": "Juega" },
+        { "kiche": "Chojetz'anoq", "espanol": "Juguemos" },
+        { "kiche": "Chixetz'anoq", "espanol": "Jueguen" }
+      ]
+    },
+    {
+      "id": "contento",
+      "titulo": "Contento o triste",
+      "frases": [
+        { "kiche": "Kinb'isonik rumal xkam le nume's.", "espanol": "Estoy triste porque se murió mi gato." },
+        { "kiche": "¿Jasche xb'ison le awajtij iwir?", "espanol": "¿Por qué se puso triste tu maestro ayer?" },
+        { "kiche": "Kinki'kotik are taq kinb'e kuk' le e wachi'l.", "espanol": "Me pongo contento cuando voy con mis amigos." }
+      ],
+      "formas": [
+        { "frase": "___ rumal kinb'e na pa le tinamit.", "respuesta": "Kinki'kotik", "otras": ["Katki'kotik", "Kaki'kotik", "Kojki'kotik"], "espanol": "Estoy contento porque iré al pueblo.", "pista": "yo, estar contento" },
+        { "frase": "¿La ___ le awachi'l ronojel q'ij?", "respuesta": "kaki'kot", "otras": ["kinki'kot", "katki'kot", "kojki'kot"], "espanol": "¿Tu amigo está contento todos los días?", "pista": "él, estar contento" }
+      ]
+    }
+  ]
+}

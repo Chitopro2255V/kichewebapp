@@ -1,0 +1,106 @@
+{
+  "id": "sentidos",
+  "nivel": 3,
+  "titulo": "Ver, oír, sentir y gustar",
+  "kiche": "Ilik, ta'ik, na'ik",
+  "fuente": "Lecciones Ilik",
+  "explicacion": [
+    "*Ilik* es ver, *ta'ik* es oír y *na'ik* es sentir. Si después viene lo que ves, no llevan nada: *Kwil le tinamit*, veo el pueblo. Al final de la frase o antes de otro verbo llevan *-o*: *Kwilo*, lo veo.",
+    "Con *utz*, bien, se dice que algo te gusta. Se usa *utz kwilo* para lo que ves, *utz kinta'o* para lo que oyes y *utz kinna'o* para lo que haces o pruebas."
+  ],
+  "tablas": [
+    {
+      "titulo": "Ver, oír y sentir",
+      "columnas": ["", "ver", "oír", "sentir"],
+      "filas": [
+        ["yo", "kwil", "kinta'", "kinna'"],
+        ["tú", "kawil", "kata'", "kana'"],
+        ["usted", "kil lal", "kata' lal", "kana' lal"],
+        ["él o ella", "karil", "kuta'", "kuna'"],
+        ["nosotros", "kaqil", "kaqata'", "kaqana'"],
+        ["ustedes", "kiwil", "kita'", "kina'"],
+        ["ustedes, con respeto", "kil alaq", "kata' alaq", "kana' alaq"],
+        ["ellos o ellas", "kakil", "kakita'", "kakina'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "cuerpo",
+      "titulo": "El cuerpo",
+      "palabras": [
+        { "kiche": "B'aq'wach", "espanol": "Ojo" },
+        { "kiche": "Xikin", "espanol": "Oreja" },
+        { "kiche": "Jolom", "espanol": "Cabeza" },
+        { "kiche": "Q'ab'", "espanol": "Brazo, mano" },
+        { "kiche": "Aqan", "espanol": "Pie" },
+        { "kiche": "Tza'm", "espanol": "Nariz" },
+        { "kiche": "Chi'", "espanol": "Boca" },
+        { "kiche": "Ware", "espanol": "Diente" }
+      ]
+    },
+    {
+      "id": "naturaleza",
+      "titulo": "La naturaleza",
+      "palabras": [
+        { "kiche": "Q'ij", "espanol": "Sol, día" },
+        { "kiche": "Ik'", "espanol": "Luna, mes" },
+        { "kiche": "Ch'umil", "espanol": "Estrella" },
+        { "kiche": "Jab'", "espanol": "Lluvia" },
+        { "kiche": "Kaqiq'", "espanol": "Viento" },
+        { "kiche": "Sutz'", "espanol": "Nube" },
+        { "kiche": "Nima'", "espanol": "Río" },
+        { "kiche": "Cho", "espanol": "Lago" },
+        { "kiche": "Plo", "espanol": "Mar" },
+        { "kiche": "Ulew", "espanol": "Tierra, suelo" }
+      ]
+    },
+    {
+      "id": "ver",
+      "titulo": "Ver",
+      "frases": [
+        { "kiche": "¿La xawil le ali pa le tijob'al?", "espanol": "¿Viste a la muchacha en la escuela?" },
+        { "kiche": "¿Jas katajin kiwil chanim?", "espanol": "¿Qué están viendo ustedes ahorita?" }
+      ],
+      "formas": [
+        { "frase": "Katajin ___ le nimaq'ij.", "respuesta": "kwil", "otras": ["kawil", "karil", "kaqil"], "espanol": "Estoy viendo la fiesta.", "pista": "yo, ver" },
+        { "frase": "¿Jas ___ iwir?", "respuesta": "xawil", "otras": ["xwil", "xril", "xiwil"], "espanol": "¿Qué viste ayer?", "pista": "tú, ver" },
+        { "frase": "¿Jachin ___ le qatat pa le tinamit?", "respuesta": "xril", "otras": ["xwil", "xawil", "xqil"], "espanol": "¿Quién vio a nuestro papá en el pueblo?", "pista": "él o ella, ver" },
+        { "frase": "Oj ___ jun alaj imul chi uxe' le che'.", "respuesta": "xqil", "otras": ["xwil", "xiwil", "xkil"], "espanol": "Vimos un conejito debajo del árbol.", "pista": "nosotros, ver" },
+        { "frase": "¿La ___ jun imul le tijoxelab'?", "respuesta": "xkil", "otras": ["xril", "xqil", "xiwil"], "espanol": "¿Los estudiantes vieron un conejo?", "pista": "ellos, ver" }
+      ]
+    },
+    {
+      "id": "oir-sentir",
+      "titulo": "Oír y sentir",
+      "frases": [
+        { "kiche": "In sib'alaj tew kinna'o.", "espanol": "Siento mucho frío." },
+        { "kiche": "K'ax nujolom kinna'o.", "espanol": "Me duele la cabeza." },
+        { "kiche": "In yawab' kinna'o.", "espanol": "Me siento enfermo." },
+        { "kiche": "¿Jas xata' iwir pa le nimaq'ij?", "espanol": "¿Qué oíste ayer en la fiesta?" }
+      ],
+      "formas": [
+        { "frase": "Katajin ___ le q'ojom.", "respuesta": "kinta'", "otras": ["kata'", "kuta'", "kita'"], "espanol": "Estoy oyendo la música.", "pista": "yo, oír" },
+        { "frase": "¿La utz ___ le q'ojom?", "respuesta": "kata'", "otras": ["kinta'", "kuta'", "kaqata'"], "espanol": "¿Te gusta la música?", "pista": "tú, oír" },
+        { "frase": "¿Jas ___ chanim?", "respuesta": "kana'", "otras": ["kinna'", "kuna'", "kakina'"], "espanol": "¿Qué sientes ahorita?", "pista": "tú, sentir" }
+      ]
+    },
+    {
+      "id": "gustar",
+      "titulo": "Me gusta",
+      "frases": [
+        { "kiche": "In na utz taj kinna'o kintij le ichaj.", "espanol": "No me gusta comer verdura." },
+        { "kiche": "Sib'alaj utz kinna' le alanxax.", "espanol": "Me gusta mucho la naranja." },
+        { "kiche": "¿Jawije' utz kana'o katuxlan wi?", "espanol": "¿Dónde te gusta descansar?" },
+        { "kiche": "Utz kinna'o kintij kaxlanwa ronojel q'ij.", "espanol": "Me gusta comer pan todos los días." }
+      ],
+      "formas": [
+        { "frase": "Utz ___ ke'etz'an le ak'alab'.", "respuesta": "kwilo", "otras": ["kawilo", "karilo", "kaqilo"], "espanol": "Me gusta ver jugar a los niños.", "pista": "yo, ver" },
+        { "frase": "¿La utz ___ katxojow pa le nimaq'ij?", "respuesta": "kana'o", "otras": ["kinna'o", "kuna'o", "kakina'o"], "espanol": "¿Te gusta bailar en la fiesta?", "pista": "tú, sentir" },
+        { "frase": "Le ak'alab' utz ___ ke'etz'an chi uchi' le plo.", "respuesta": "kakina'o", "otras": ["kuna'o", "kana'o", "kaqana'o"], "espanol": "A los niños les gusta jugar en la playa.", "pista": "ellos, sentir" },
+        { "frase": "Oj utz ___ kaqames le qachoch.", "respuesta": "kaqana'o", "otras": ["kinna'o", "kuna'o", "kakina'o"], "espanol": "Nos gusta barrer nuestra casa.", "pista": "nosotros, sentir" },
+        { "frase": "¿La utz ___ at katmuxan pa le cho?", "respuesta": "kana'", "otras": ["kinna'", "kuna'", "kakina'"], "espanol": "¿Te gusta nadar en el lago?", "pista": "tú, sentir" }
+      ]
+    }
+  ]
+}

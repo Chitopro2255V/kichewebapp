@@ -1,10 +1,13 @@
-import type { Leccion } from './lecciones'
+import { lecciones, type Leccion, type Practica } from './curso'
 
-const CLAVE = 'kiche:progreso'
+const CLAVE = 'kiche:curso'
 
 export type Avance = { completada: boolean; mejor: number; dominadas: number }
 export type Intento = { puntos: number; dominadas: number; completada: boolean }
-export type Progreso = Record<number, Avance>
+/** Un avance por práctica. Ver `claveDe`. */
+export type Progreso = Record<string, Avance>
+
+export const claveDe = (leccion: Leccion, practica: Practica) => `${leccion.id}/${practica.id}`
 
 // Si el navegador bloquea el almacenamiento, esta copia mantiene el avance hasta cerrar la página.
 let memoria: Progreso | null = null
@@ -31,14 +34,14 @@ export function leer(): Progreso {
   return (memoria ??= desdeNavegador())
 }
 
-export function guardar(leccionId: number, intento: Intento): Progreso {
-  const antes = leer()[leccionId]
+export function guardar(clave: string, intento: Intento): Progreso {
+  const antes = leer()[clave]
   const avance: Avance = {
     completada: intento.completada || (antes?.completada ?? false),
     mejor: Math.max(intento.puntos, antes?.mejor ?? 0),
     dominadas: Math.max(intento.dominadas, antes?.dominadas ?? 0),
   }
-  memoria = { ...leer(), [leccionId]: avance }
+  memoria = { ...leer(), [clave]: avance }
   try {
     localStorage.setItem(CLAVE, JSON.stringify(memoria))
   } catch {
@@ -57,6 +60,16 @@ export function borrar(): Progreso {
   return memoria
 }
 
-export function siguienteLeccion(lecciones: readonly Leccion[], progreso: Progreso): Leccion | undefined {
-  return lecciones.find((l) => !progreso[l.id]?.completada)
+export type Paso = { leccion: Leccion; practica: Practica }
+const pasos: Paso[] = lecciones.flatMap((leccion) => leccion.practicas.map((practica) => ({ leccion, practica })))
+
+/** La primera práctica sin completar. Con `despuesDe`, busca de ahí en adelante y luego desde el principio. */
+export function siguientePractica(progreso: Progreso, despuesDe?: string): Paso | undefined {
+  const desde = pasos.findIndex((p) => claveDe(p.leccion, p.practica) === despuesDe) + 1
+  return [...pasos.slice(desde), ...pasos.slice(0, desde)].find(
+    (p) => !progreso[claveDe(p.leccion, p.practica)]?.completada,
+  )
 }
+
+export const practicasCompletas = (leccion: Leccion, progreso: Progreso) =>
+  leccion.practicas.filter((p) => progreso[claveDe(leccion, p)]?.completada).length

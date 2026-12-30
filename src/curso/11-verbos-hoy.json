@@ -1,0 +1,120 @@
+{
+  "id": "verbos-hoy",
+  "nivel": 3,
+  "titulo": "Lo que haces cada día",
+  "kiche": "Nab'e ucholajil le k'u'xatzij",
+  "fuente": "Nivel 3, 2ª edición, lección 1",
+  "explicacion": [
+    "El verbo dice quién lo hace: *kinuxlanik*, descanso; *katuxlanik*, descansas. La *k* del principio indica que pasa ahora o todos los días.",
+    "El final *-ik* se usa cuando el verbo cierra la frase. Si algo sigue, se quita: *Kinuxlan pa le wachoch*, descanso en mi casa."
+  ],
+  "tablas": [
+    {
+      "titulo": "Presente",
+      "columnas": ["", "*opanik*, llegar", "*wa'lijik*, levantarse"],
+      "filas": [
+        ["yo", "kinopanik", "kinwa'lijik"],
+        ["tú", "katopanik", "katwa'lijik"],
+        ["usted", "kopan lal", "kawa'lij lal"],
+        ["él o ella", "kopanik", "kawa'lijik"],
+        ["nosotros", "kojopanik", "kojwa'lijik"],
+        ["ustedes", "kixopanik", "kixwa'lijik"],
+        ["ustedes, con respeto", "kopan alaq", "kawa'lij alaq"],
+        ["ellos o ellas", "ke'opanik", "kewa'lijik"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "verbos",
+      "titulo": "Verbos",
+      "palabras": [
+        { "kiche": "Uxlanik", "espanol": "Descansar" },
+        { "kiche": "Opanik", "espanol": "Llegar" },
+        { "kiche": "Etz'anik", "espanol": "Jugar" },
+        { "kiche": "Chakunik", "espanol": "Trabajar" },
+        { "kiche": "Atinik", "espanol": "Bañarse" },
+        { "kiche": "Wa'ik", "espanol": "Comer" },
+        { "kiche": "Warik", "espanol": "Dormirse" },
+        { "kiche": "Tzijonik", "espanol": "Hablar, platicar" },
+        { "kiche": "B'ek", "espanol": "Ir" },
+        { "kiche": "Wa'lijik", "espanol": "Levantarse" }
+      ]
+    },
+    {
+      "id": "mas-verbos",
+      "titulo": "Más verbos",
+      "palabras": [
+        { "kiche": "Muxanik", "espanol": "Nadar" },
+        { "kiche": "Wa'katik", "espanol": "Pasear" },
+        { "kiche": "Elik", "espanol": "Salir" },
+        { "kiche": "Tz'ib'anik", "espanol": "Escribir" },
+        { "kiche": "Ki'kotik", "espanol": "Estar contento" },
+        { "kiche": "Oq'ik", "espanol": "Llorar" },
+        { "kiche": "Tze'nik", "espanol": "Reírse" },
+        { "kiche": "B'ixanik", "espanol": "Cantar" },
+        { "kiche": "Xojowik", "espanol": "Bailar" },
+        { "kiche": "Tzalijik", "espanol": "Regresar" }
+      ]
+    },
+    {
+      "id": "posturas",
+      "titulo": "Sentarse y acostarse",
+      "palabras": [
+        { "kiche": "T'uyi'k", "espanol": "Sentarse" },
+        { "kiche": "Q'oyi'k", "espanol": "Acostarse" },
+        { "kiche": "Xuki'k", "espanol": "Hincarse" },
+        { "kiche": "Tak'i'k", "espanol": "Ponerse de pie" },
+        { "kiche": "Jupi'k", "espanol": "Ponerse boca abajo" },
+        { "kiche": "Pak'i'k", "espanol": "Ponerse boca arriba" },
+        { "kiche": "Paqi'k", "espanol": "Subir" },
+        { "kiche": "Xuli'k", "espanol": "Bajarse" },
+        { "kiche": "Xeki'k", "espanol": "Colgarse" }
+      ]
+    },
+    {
+      "id": "como-donde",
+      "titulo": "Cómo y dónde",
+      "palabras": [
+        { "kiche": "Atam", "espanol": "Temprano" },
+        { "kiche": "Matam", "espanol": "Tarde" },
+        { "kiche": "Amaq'el", "espanol": "Siempre" },
+        { "kiche": "Aninaq", "espanol": "Enseguida" },
+        { "kiche": "No'jimal", "espanol": "Despacio" },
+        { "kiche": "Waral", "espanol": "Aquí" },
+        { "kiche": "Chila'", "espanol": "Allí" },
+        { "kiche": "Naj", "espanol": "Lejos" },
+        { "kiche": "Naqaj", "espanol": "Cerca" },
+        { "kiche": "Ikem", "espanol": "Abajo" }
+      ]
+    },
+    {
+      "id": "conjugar",
+      "titulo": "Quién lo hace",
+      "formas": [
+        { "frase": "Ronojel q'ij ___.", "respuesta": "kinuxlanik", "otras": ["katuxlanik", "kuxlanik", "kojuxlanik"], "espanol": "Descanso todos los días.", "pista": "yo, descansar" },
+        { "frase": "Atam ___ pa le tijob'al.", "respuesta": "katopan", "otras": ["kinopan", "kopan", "kixopan"], "espanol": "Llegas temprano a la escuela.", "pista": "tú, llegar" },
+        { "frase": "Je', ___ pa le wachoch.", "respuesta": "kinetz'an", "otras": ["katetz'an", "ketz'an", "ke'etz'an"], "espanol": "Sí, juego en mi casa.", "pista": "yo, jugar" },
+        { "frase": "¿La ___ ix kamik?", "respuesta": "kixuxlan", "otras": ["katuxlan", "kojuxlan", "kuxlan"], "espanol": "¿Ustedes descansan hoy?", "pista": "ustedes, descansar" },
+        { "frase": "¿Jachin matam ___ ronojel q'ij?", "respuesta": "kewa'lij", "otras": ["kawa'lij", "kojwa'lij", "kinwa'lij"], "espanol": "¿Quiénes se levantan tarde todos los días?", "pista": "ellos, levantarse" },
+        { "frase": "Oj kojki'kotik are taq ___ pa le qachoch.", "respuesta": "kojb'e", "otras": ["kinb'e", "katb'e", "keb'e"], "espanol": "Estamos contentos cuando vamos a nuestra casa.", "pista": "nosotros, ir" },
+        { "frase": "Le wachi'l ___ chwe'q pa etz'anem.", "respuesta": "keb'e", "otras": ["kab'e", "kixb'e", "kinb'e"], "espanol": "Mis amigos van mañana a jugar.", "pista": "ellos, ir" }
+      ]
+    },
+    {
+      "id": "frases",
+      "titulo": "Frases de todos los días",
+      "frases": [
+        { "kiche": "¿Jampa' katopan pa le k'ayb'al?", "espanol": "¿Cuándo llegas al mercado?" },
+        { "kiche": "Na kojuxlan taj kamik.", "espanol": "Hoy no descansamos." },
+        { "kiche": "¿Jasche atam katwarik?", "espanol": "¿Por qué duermes temprano?" },
+        { "kiche": "Sib'alaj matam kawa'lij le wachi'l.", "espanol": "Mi amigo se levanta muy tarde." },
+        { "kiche": "¿Jachin ke'etz'an chi uchi' le plo?", "espanol": "¿Quiénes juegan en la playa?" }
+      ],
+      "formas": [
+        { "frase": "Amaq'el atam ___ pa le tijob'al.", "respuesta": "kojb'e", "otras": ["kinb'e", "katb'e", "keb'e"], "espanol": "Siempre vamos temprano a la escuela.", "pista": "nosotros, ir" },
+        { "frase": "B'enib'al q'ij atam ___ pa le wachoch.", "respuesta": "kintzalij", "otras": ["katzalij", "kojtzalij", "ketzalij"], "espanol": "Por la tarde regreso temprano a mi casa.", "pista": "yo, regresar" }
+      ]
+    }
+  ]
+}

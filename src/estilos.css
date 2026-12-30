@@ -23,7 +23,8 @@
   padding: 0;
 }
 
-ul {
+ul,
+ol {
   list-style: none;
 }
 
@@ -81,6 +82,13 @@ h1:focus {
   border-color: var(--algodon);
 }
 
+.boton:disabled {
+  background: none;
+  border-color: var(--anil-borde);
+  color: var(--jaspe);
+  cursor: default;
+}
+
 .boton.peligro {
   border-color: var(--cochinilla);
 }
@@ -94,6 +102,38 @@ h1:focus {
 
 .enlace:hover {
   color: var(--algodon);
+}
+
+/* Pares de k'iche' y español */
+
+.lista > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--anil-borde);
+}
+
+.lista dt {
+  font-size: 1.375rem;
+  line-height: 1.2;
+}
+
+.lista dd {
+  color: var(--jaspe);
+}
+
+.lista dt,
+.lista dd {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 
 /* La faja */
@@ -265,7 +305,182 @@ h1:focus {
   }
 }
 
-/* Ejercicio y resultado */
+/* Lección */
+
+.leccion {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 3rem;
+}
+
+.leccion header .faja {
+  margin: 1rem 0 2rem;
+}
+
+.leccion h1,
+.diccionario h1 {
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.subtitulo {
+  margin-top: 0.5rem;
+  color: var(--jaspe);
+  font-size: 1.375rem;
+  line-height: 1.3;
+}
+
+.explicacion,
+.practicas {
+  min-width: 0;
+  margin-top: 2rem;
+}
+
+.explicacion > p {
+  max-width: 62ch;
+}
+
+.explicacion > p + p {
+  margin-top: 0.75rem;
+}
+
+.explicacion p .kiche {
+  color: var(--maiz);
+}
+
+/* En pantallas angostas la tabla se desliza; la persona se queda a la vista. */
+.tabla {
+  margin-top: 2rem;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.tabla th,
+.tabla td {
+  padding: 0.625rem 1rem 0.625rem 0;
+  border-bottom: 1px solid var(--anil-borde);
+  font-weight: 400;
+  text-align: left;
+  vertical-align: baseline;
+}
+
+.tabla th {
+  color: var(--jaspe);
+}
+
+.tabla tbody th {
+  position: sticky;
+  left: 0;
+  min-width: 6.5rem;
+  background: var(--anil);
+  line-height: 1.3;
+}
+
+.tabla td .kiche {
+  font-size: 1.1875rem;
+  line-height: 1.3;
+}
+
+.practicas h2 {
+  font-size: 1.375rem;
+}
+
+.practicas li {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--anil-borde);
+}
+
+.practica {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.practica h3 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.practica p,
+summary {
+  color: var(--jaspe);
+  font-size: 0.9375rem;
+}
+
+summary {
+  width: fit-content;
+  padding: 0.5rem 0;
+  cursor: pointer;
+}
+
+summary:hover {
+  color: var(--algodon);
+}
+
+@media (min-width: 60rem) {
+  .leccion {
+    padding: 2rem 3rem 4rem;
+  }
+
+  .leccion main {
+    display: grid;
+    grid-template-columns: 6fr 5fr;
+    column-gap: 5rem;
+  }
+}
+
+/* Diccionario */
+
+.diccionario {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 3rem;
+}
+
+.diccionario h1 {
+  margin: 1rem 0 1.5rem;
+}
+
+.diccionario input {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.8rem 1rem;
+  background: var(--anil-claro);
+  border: 2px solid var(--anil-borde);
+  border-radius: 3px;
+  color: inherit;
+  font: inherit;
+  font-size: 1.25rem;
+}
+
+.diccionario [role='status'] {
+  color: var(--jaspe);
+}
+
+.diccionario main {
+  margin-top: 1rem;
+}
+
+.diccionario .lista > div {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 3.2rem;
+}
+
+/* Práctica y resultado */
 
 .ejercicio {
   display: flex;
@@ -328,6 +543,118 @@ h1:focus {
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.02em;
+}
+
+.frase,
+.forma {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: clamp(1.625rem, 6.5vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.hueco {
+  display: inline-block;
+  min-width: 4.5ch;
+  border-bottom: 3px solid var(--jaspe);
+  text-align: center;
+}
+
+.hueco.lleno {
+  border-color: var(--maiz);
+  color: var(--maiz);
+}
+
+.espanol {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.pista {
+  color: var(--jaspe);
+}
+
+.oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Ordenar una frase: las fichas pasan del banco al renglón */
+
+.renglon-frase,
+.fichas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.renglon-frase {
+  min-height: 4.25rem;
+  margin-top: 1.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid var(--anil-borde);
+}
+
+.renglon-frase.correcta {
+  border-color: var(--maiz);
+}
+
+.renglon-frase.incorrecta {
+  border-color: var(--cochinilla);
+}
+
+.fichas {
+  margin-top: 1.25rem;
+}
+
+.ficha {
+  min-width: 3rem;
+  min-height: 3.25rem;
+  padding: 0.375rem 1rem;
+  background: var(--anil-claro);
+  border: 2px solid var(--anil-borde);
+  border-radius: 3px;
+}
+
+.ficha .kiche {
+  font-size: 1.375rem;
+  line-height: 1.2;
+}
+
+.ficha:not([aria-disabled='true']):hover {
+  border-color: var(--jaspe);
+}
+
+.ficha[aria-disabled='true'] {
+  cursor: default;
+}
+
+/* La que ya se usó deja su hueco, para que las demás no se muevan. */
+.fichas .ficha[aria-disabled='true'] {
+  background: none;
+  border-style: dashed;
+}
+
+.fichas .ficha[aria-disabled='true'] .kiche {
+  opacity: 0.35;
+}
+
+.renglon-frase.correcta .ficha {
+  background: var(--maiz);
+  border-color: var(--maiz);
+  color: var(--anil);
+}
+
+.renglon-frase.incorrecta .ficha {
+  border-color: var(--cochinilla);
 }
 
 .opciones {
@@ -395,6 +722,15 @@ h1:focus {
   padding-top: 1.5rem;
 }
 
+.botones {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.botones .boton {
+  flex: 1;
+}
+
 .aviso {
   min-height: 1.5em;
   font-size: 1.125rem;
@@ -426,29 +762,7 @@ h1:focus {
   font-size: 1.125rem;
 }
 
-.resultado dl div {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--anil-borde);
-}
-
-.resultado dt {
-  font-size: 1.5rem;
-  line-height: 1.2;
-}
-
-.resultado dd {
-  color: var(--jaspe);
-  text-align: right;
-}
-
-.acciones {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+.resultado .acciones {
   margin-top: 2.5rem;
 }
 
@@ -471,6 +785,10 @@ h1:focus {
 
   .acciones {
     flex-flow: row wrap;
+  }
+
+  .botones .boton {
+    flex: none;
   }
 }
 

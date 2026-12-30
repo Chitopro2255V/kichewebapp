@@ -1,0 +1,88 @@
+{
+  "id": "familia",
+  "nivel": 2,
+  "titulo": "La familia",
+  "kiche": "Le achalaxik",
+  "fuente": "Nivel 2, lección 1",
+  "explicacion": [
+    "El nombre de algunos familiares depende de quién habla. La hermana de un hombre es *anab'* y el hermano de una mujer es *xib'al*.",
+    "Entre hermanos del mismo sexo importa la edad: *atz* es el mayor y *chaq'*, el menor.",
+    "Al hablar de alguien se dice de quién es: *nutat*, mi papá; *awati't*, tu abuela."
+  ],
+  "tablas": [
+    {
+      "titulo": "Según quién habla",
+      "columnas": ["", "Un hombre", "Una mujer"],
+      "filas": [
+        ["hijo", "k'ajol", "al ala"],
+        ["hija", "mi'al", "al ali"],
+        ["hermano", "atz, chaq'", "xib'al"],
+        ["hermana", "anab'", "atz, chaq'"],
+        ["cuñado", "b'aluk", "echam"],
+        ["cuñada", "ixnam", "alib'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "padres-hijos",
+      "titulo": "Padres, abuelos e hijos",
+      "palabras": [
+        { "kiche": "Nan", "espanol": "Mamá" },
+        { "kiche": "Tat", "espanol": "Papá" },
+        { "kiche": "Mam", "espanol": "Abuelo" },
+        { "kiche": "Ati't", "espanol": "Abuela" },
+        { "kiche": "K'ajol", "espanol": "Hijo de un hombre" },
+        { "kiche": "Mi'al", "espanol": "Hija de un hombre" },
+        { "kiche": "Al ala", "espanol": "Hijo de una mujer" },
+        { "kiche": "Al ali", "espanol": "Hija de una mujer" }
+      ]
+    },
+    {
+      "id": "hermanos",
+      "titulo": "Hermanos y esposos",
+      "palabras": [
+        { "kiche": "Anab'", "espanol": "Hermana de un hombre" },
+        { "kiche": "Xib'al", "espanol": "Hermano de una mujer" },
+        { "kiche": "Atz", "espanol": "Hermano o hermana mayor" },
+        { "kiche": "Chaq'", "espanol": "Hermano o hermana menor" },
+        { "kiche": "Nab'e'al", "espanol": "Hijo mayor" },
+        { "kiche": "Ch'i'p", "espanol": "Último hijo o hija" },
+        { "kiche": "Achajil", "espanol": "Esposo" },
+        { "kiche": "Ixoqil", "espanol": "Esposa" }
+      ]
+    },
+    {
+      "id": "tios-primos",
+      "titulo": "Tíos, primos y cuñados",
+      "palabras": [
+        { "kiche": "Ch'utitat", "espanol": "Tío" },
+        { "kiche": "Ch'utinan", "espanol": "Tía" },
+        { "kiche": "Ch'utik'ajol", "espanol": "Sobrino" },
+        { "kiche": "Ch'utimi'al", "espanol": "Sobrina" },
+        { "kiche": "Ch'utixib'al", "espanol": "Primo" },
+        { "kiche": "B'aluk", "espanol": "Cuñado de un hombre" },
+        { "kiche": "Ixnam", "espanol": "Cuñada de un hombre" },
+        { "kiche": "Echam", "espanol": "Cuñado de una mujer" },
+        { "kiche": "Achalib'", "espanol": "Consuegros" }
+      ]
+    },
+    {
+      "id": "hablar-familia",
+      "titulo": "Hablar de tu familia",
+      "frases": [
+        { "kiche": "¿Jachin le anan?", "espanol": "¿Quién es tu mamá?" },
+        { "kiche": "E k'o keb' watz.", "espanol": "Tengo dos hermanas mayores." },
+        { "kiche": "K'o le nuxib'al pa le wachoch.", "espanol": "Mi hermano está en mi casa." },
+        { "kiche": "¿La k'as le awati't?", "espanol": "¿Vive tu abuela?" },
+        { "kiche": "¿La utz uwach ri ak'ajol?", "espanol": "¿Cómo está tu hijo?" },
+        { "kiche": "Chaya' rutzil kiwach le atat anan.", "espanol": "Saluda a tu papá y a tu mamá." }
+      ],
+      "formas": [
+        { "frase": "¿Jas kib'i' le ___?", "respuesta": "awanab'", "otras": ["wanab'", "ranab'", "qanab'"], "espanol": "¿Cómo se llaman tus hermanas?", "pista": "tú" },
+        { "frase": "¿Jachin ri ___?", "respuesta": "awixoqil", "otras": ["wixoqil", "rixoqil", "ixoqil"], "espanol": "¿Quién es tu esposa?", "pista": "tú" },
+        { "frase": "Na k'o taj ___.", "respuesta": "nuchaq'", "otras": ["achaq'", "uchaq'", "chaq'"], "espanol": "No tengo hermanos menores.", "pista": "yo" }
+      ]
+    }
+  ]
+}

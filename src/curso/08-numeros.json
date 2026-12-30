@@ -1,0 +1,123 @@
+{
+  "id": "numeros",
+  "nivel": 2,
+  "titulo": "Los números",
+  "kiche": "Le mayab' ajilab'al",
+  "fuente": "Nivel 2, lección 3",
+  "explicacion": [
+    "Se cuenta de veinte en veinte: *juk'al* es una veintena, *kak'al* son dos y *oxk'al*, tres. Treinta es *lajuj ukak'al*: diez de la segunda veintena.",
+    "Con *¿Janipa'?* o *¿Joropa'?* se pregunta cuánto: *¿Janipa' rajil?*, ¿cuánto cuesta? La edad se dice con *junab'*, año."
+  ],
+  "tablas": [
+    {
+      "titulo": "Veintenas",
+      "columnas": ["", "En k’iche’"],
+      "filas": [
+        ["20", "juk'al"],
+        ["30", "lajuj ukak'al"],
+        ["40", "kak'al"],
+        ["50", "lajuj roxk'al"],
+        ["60", "oxk'al"],
+        ["70", "lajuj ukajk'al"],
+        ["80", "kajk'al"],
+        ["90", "lajuj rok'al"],
+        ["100", "jo'k'al"]
+      ]
+    },
+    {
+      "titulo": "Tener 18 años",
+      "columnas": ["", "En k’iche’"],
+      "filas": [
+        ["yo", "k'o wajxaqlajuj nujunab'"],
+        ["tú", "k'o wajxaqlajuj ajunab'"],
+        ["usted", "k'o wajxaqlajuj junab' lal"],
+        ["él o ella", "k'o wajxaqlajuj ujunab'"],
+        ["nosotros", "k'o wajxaqlajuj qajunab'"],
+        ["ustedes", "k'o wajxaqlajuj ijunab'"],
+        ["ustedes, con respeto", "k'o wajxaqlajuj junab' alaq"],
+        ["ellos o ellas", "k'o wajxaqlajuj kijunab'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "uno-diez",
+      "titulo": "Del 1 al 10",
+      "palabras": [
+        { "kiche": "Jun", "espanol": "Uno" },
+        { "kiche": "Keb'", "espanol": "Dos" },
+        { "kiche": "Oxib'", "espanol": "Tres" },
+        { "kiche": "Kajib'", "espanol": "Cuatro" },
+        { "kiche": "Jo'ob'", "espanol": "Cinco" },
+        { "kiche": "Waqib'", "espanol": "Seis" },
+        { "kiche": "Wuqub'", "espanol": "Siete" },
+        { "kiche": "Wajxaqib'", "espanol": "Ocho" },
+        { "kiche": "B'elejeb'", "espanol": "Nueve" },
+        { "kiche": "Lajuj", "espanol": "Diez" }
+      ]
+    },
+    {
+      "id": "once-diecinueve",
+      "titulo": "Del 11 al 19",
+      "palabras": [
+        { "kiche": "Ju'lajuj", "espanol": "Once" },
+        { "kiche": "Kab'lajuj", "espanol": "Doce" },
+        { "kiche": "Oxlajuj", "espanol": "Trece" },
+        { "kiche": "Kajlajuj", "espanol": "Catorce" },
+        { "kiche": "Jo'lajuj", "espanol": "Quince" },
+        { "kiche": "Waqlajuj", "espanol": "Dieciséis" },
+        { "kiche": "Wuqlajuj", "espanol": "Diecisiete" },
+        { "kiche": "Wajxaqlajuj", "espanol": "Dieciocho" },
+        { "kiche": "B'elejlajuj", "espanol": "Diecinueve" }
+      ]
+    },
+    {
+      "id": "veintenas",
+      "titulo": "Del 20 al 100",
+      "palabras": [
+        { "kiche": "Juk'al", "espanol": "Veinte" },
+        { "kiche": "Lajuj ukak'al", "espanol": "Treinta" },
+        { "kiche": "Kak'al", "espanol": "Cuarenta" },
+        { "kiche": "Lajuj roxk'al", "espanol": "Cincuenta" },
+        { "kiche": "Oxk'al", "espanol": "Sesenta" },
+        { "kiche": "Lajuj ukajk'al", "espanol": "Setenta" },
+        { "kiche": "Kajk'al", "espanol": "Ochenta" },
+        { "kiche": "Lajuj rok'al", "espanol": "Noventa" },
+        { "kiche": "Jo'k'al", "espanol": "Cien" }
+      ]
+    },
+    {
+      "id": "orden",
+      "titulo": "Primero, segundo, tercero",
+      "palabras": [
+        { "kiche": "Nab'e", "espanol": "Primero" },
+        { "kiche": "Ukab'", "espanol": "Segundo" },
+        { "kiche": "Rox", "espanol": "Tercero" },
+        { "kiche": "Ukaj", "espanol": "Cuarto" },
+        { "kiche": "Ro'", "espanol": "Quinto" },
+        { "kiche": "Uwaq", "espanol": "Sexto" },
+        { "kiche": "Uwuq", "espanol": "Séptimo" },
+        { "kiche": "Uwajxaq", "espanol": "Octavo" },
+        { "kiche": "Ub'elej", "espanol": "Noveno" },
+        { "kiche": "Ulajuj", "espanol": "Décimo" }
+      ]
+    },
+    {
+      "id": "cuanto",
+      "titulo": "Edad, precio y cantidad",
+      "frases": [
+        { "kiche": "¿Janipa' ujunab' le anan?", "espanol": "¿Cuántos años tiene tu mamá?" },
+        { "kiche": "¿Joropa' rajil le axajab'?", "espanol": "¿Cuánto cuestan tus zapatos?" },
+        { "kiche": "Rajil keb' q'uq'.", "espanol": "Cuesta dos quetzales." },
+        { "kiche": "Na paqal taj rajil nan.", "espanol": "No es caro, señora." },
+        { "kiche": "Le wachi'l e k'o keb' ranab'.", "espanol": "Mi amigo tiene dos hermanas." },
+        { "kiche": "E k'o jo'ob' ixoqib' pa le k'ayb'al.", "espanol": "Hay cinco mujeres en el mercado." },
+        { "kiche": "K'o waqib' wachib'al pa le nuwuj.", "espanol": "Hay seis dibujos en mi libro." }
+      ],
+      "formas": [
+        { "frase": "Are' k'o lajuj ___.", "respuesta": "ujunab'", "otras": ["nujunab'", "ajunab'", "kijunab'"], "espanol": "Ella tiene diez años.", "pista": "ella" },
+        { "frase": "K'o oxlajuj ___ in.", "respuesta": "nujunab'", "otras": ["ajunab'", "ujunab'", "qajunab'"], "espanol": "Tengo trece años.", "pista": "yo" }
+      ]
+    }
+  ]
+}

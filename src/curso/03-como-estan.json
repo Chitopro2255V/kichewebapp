@@ -1,0 +1,115 @@
+{
+  "id": "como-estan",
+  "nivel": 1,
+  "titulo": "Cómo y dónde están",
+  "kiche": "Le k'olem",
+  "fuente": "Nivel 1, lección 4",
+  "explicacion": [
+    "Hay una palabra para cada postura. Sola termina en *-ik*: *T'uyulik*, está sentado. Si la frase sigue, pierde ese final: *T'uyul le ajtij pa le tem*, el maestro está sentado en la silla.",
+    "Para preguntar dónde se usan dos partes, *jawije'* al principio y *wi* después de la postura: *¿Jawije' at uxlanaq wi at?*"
+  ],
+  "tablas": [
+    {
+      "titulo": "Estar sentado",
+      "columnas": ["", "Afirmar", "Negar"],
+      "filas": [
+        ["yo", "In t'uyul in", "Na in t'uyul taj in"],
+        ["tú", "At t'uyul at", "Na at t'uyul taj at"],
+        ["usted", "Lal t'uyul lal", "Na lal t'uyul taj lal"],
+        ["él o ella", "T'uyul are'", "Na t'uyul taj are'"],
+        ["nosotros", "Oj t'uyul oj", "Na oj t'uyul taj oj"],
+        ["ustedes", "Ix t'uyul ix", "Na ix t'uyul taj ix"],
+        ["ustedes, con respeto", "Alaq t'uyul alaq", "Na alaq t'uyul taj alaq"],
+        ["ellos o ellas", "E t'uyul e'are'", "Na e t'uyul taj e'are'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "posturas",
+      "titulo": "Posturas",
+      "palabras": [
+        { "kiche": "T'uyulik", "espanol": "Sentado" },
+        { "kiche": "Sepelik", "espanol": "Sentada (una mujer)" },
+        { "kiche": "Tak'alik", "espanol": "Parado, de pie" },
+        { "kiche": "Xukulik", "espanol": "Hincado" },
+        { "kiche": "Q'oyolik", "espanol": "Acostado" },
+        { "kiche": "Pak'alik", "espanol": "Boca arriba" },
+        { "kiche": "Jupulik", "espanol": "Boca abajo" },
+        { "kiche": "Tzalanik", "espanol": "De lado" },
+        { "kiche": "Pachalik", "espanol": "Agachado" }
+      ]
+    },
+    {
+      "id": "estados",
+      "titulo": "Cómo se sienten",
+      "palabras": [
+        { "kiche": "Warnaq", "espanol": "Dormido" },
+        { "kiche": "Kosnaq", "espanol": "Cansado" },
+        { "kiche": "Uxlanaq", "espanol": "Descansando" },
+        { "kiche": "Yawab'", "espanol": "Enfermo" },
+        { "kiche": "K'ulanik", "espanol": "Casado" },
+        { "kiche": "Ch'aqalik", "espanol": "Mojado" },
+        { "kiche": "K'aslik", "espanol": "Despierto, con vida" },
+        { "kiche": "Matzalik", "espanol": "Quieto" }
+      ]
+    },
+    {
+      "id": "animales-cosas",
+      "titulo": "Animales y cosas",
+      "palabras": [
+        { "kiche": "Ponolik", "espanol": "Echado (un animal)" },
+        { "kiche": "Sotolik", "espanol": "Enrollado (un animal)" },
+        { "kiche": "Chakalik", "espanol": "Estacionado (un carro)" },
+        { "kiche": "Punulik", "espanol": "Tirado (una cosa)" },
+        { "kiche": "Xekelik", "espanol": "Colgado" }
+      ]
+    },
+    {
+      "id": "lugares",
+      "titulo": "En qué lugar",
+      "palabras": [
+        { "kiche": "Pa le tem", "espanol": "En la silla" },
+        { "kiche": "Pa le tijob'al", "espanol": "En la escuela" },
+        { "kiche": "Pa le k'ayb'al", "espanol": "En el mercado" },
+        { "kiche": "Pa le ch'at", "espanol": "En la cama" },
+        { "kiche": "Pa le b'e", "espanol": "En el camino" },
+        { "kiche": "Pa le tyox", "espanol": "En la iglesia" },
+        { "kiche": "Pa le kotz'i'jab'al", "espanol": "En el jardín" },
+        { "kiche": "Pa le chakach", "espanol": "En la canasta" }
+      ]
+    },
+    {
+      "id": "posicion",
+      "titulo": "Debajo, detrás, delante",
+      "palabras": [
+        { "kiche": "Chi uxe' le che'", "espanol": "Debajo del árbol" },
+        { "kiche": "Chi uxe' le ch'at", "espanol": "Debajo de la cama" },
+        { "kiche": "Chi rij le ja", "espanol": "Detrás de la casa" },
+        { "kiche": "Chi uwa le ja", "espanol": "Delante de la casa" },
+        { "kiche": "Chi uwi' le che'", "espanol": "Arriba del árbol" },
+        { "kiche": "Chi uchi' le plo", "espanol": "En la playa" },
+        { "kiche": "Chi uwa le saq", "espanol": "En la grama" },
+        { "kiche": "Chi uwa le tz'i'", "espanol": "Delante del perro" }
+      ]
+    },
+    {
+      "id": "donde-estan",
+      "titulo": "Decir dónde están",
+      "frases": [
+        { "kiche": "Uxlanaq le ala pa le ab'.", "espanol": "El joven está descansando en la hamaca." },
+        { "kiche": "Le ajtij t'uyul pa le tem.", "espanol": "El maestro está sentado en la silla." },
+        { "kiche": "Le ajq'ij xukul pa le tab'al.", "espanol": "El guía espiritual está hincado en el altar." },
+        { "kiche": "¿Jachin t'uyul pa le tem?", "espanol": "¿Quién está sentado en la silla?" },
+        { "kiche": "Tak'al le chom wakax chi uwa le ja.", "espanol": "La vaca gorda está parada delante de la casa." },
+        { "kiche": "¿Jawije' at uxlanaq wi at?", "espanol": "¿Dónde estás descansando?" }
+      ],
+      "formas": [
+        { "frase": "Le ak'alab' ___ sepel chi uwa le saq.", "respuesta": "e", "otras": ["oj", "ix", "in"], "espanol": "Los niños están sentados en la grama.", "pista": "ellos" },
+        { "frase": "¿Jawije' ix uxlanaq ___ ix?", "respuesta": "wi", "otras": ["taj", "la", "pa"], "espanol": "¿Dónde están descansando ustedes?" },
+        { "frase": "Na ___ t'uyul taj oj.", "respuesta": "oj", "otras": ["ix", "in", "e"], "espanol": "No estamos sentados.", "pista": "nosotros" },
+        { "frase": "¿La ___ t'uyul at pa le tem?", "respuesta": "at", "otras": ["ix", "in", "e"], "espanol": "¿Estás sentado en la silla?", "pista": "tú" }
+      ]
+    }
+  ]
+}

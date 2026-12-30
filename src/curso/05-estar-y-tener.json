@@ -1,0 +1,92 @@
+{
+  "id": "estar-y-tener",
+  "nivel": 1,
+  "titulo": "Estar y tener",
+  "kiche": "K'olik, echab'enik",
+  "fuente": "Nivel 1, lección 6",
+  "explicacion": [
+    "*K'olik* quiere decir estar o haber. Si la frase sigue, se queda en *k'o*: *In k'o pa le tijob'al*, estoy en la escuela.",
+    "Con la misma palabra se dice tener, agregando de quién es: *K'o jun nutz'i'*, tengo un perro. Lo contrario es *Na k'o taj*."
+  ],
+  "tablas": [
+    {
+      "titulo": "Estar y tener",
+      "columnas": ["", "Estar", "Tener una casa"],
+      "filas": [
+        ["yo", "in k'olik", "k'o jun wachoch"],
+        ["tú", "at k'olik", "k'o jun awachoch"],
+        ["usted", "lal k'olik", "k'o jun achoch lal"],
+        ["él o ella", "k'olik", "k'o jun rachoch"],
+        ["nosotros", "oj k'olik", "k'o jun qachoch"],
+        ["ustedes", "ix k'olik", "k'o jun iwachoch"],
+        ["ustedes, con respeto", "alaq k'olik", "k'o jun achoch alaq"],
+        ["ellos o ellas", "e k'olik", "k'o jun kachoch"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "animales",
+      "titulo": "Animales",
+      "palabras": [
+        { "kiche": "Kej", "espanol": "Caballo" },
+        { "kiche": "Me's", "espanol": "Gato" },
+        { "kiche": "Wakax", "espanol": "Vaca" },
+        { "kiche": "Chij", "espanol": "Carnero, oveja" },
+        { "kiche": "Masat", "espanol": "Venado" },
+        { "kiche": "Tz'ikin", "espanol": "Pájaro" },
+        { "kiche": "Kuk", "espanol": "Ardilla" },
+        { "kiche": "K'oy", "espanol": "Mono" },
+        { "kiche": "Ama'", "espanol": "Gallo" }
+      ]
+    },
+    {
+      "id": "alrededor",
+      "titulo": "En la casa y el pueblo",
+      "palabras": [
+        { "kiche": "Powi'", "espanol": "Sombrero" },
+        { "kiche": "Juyub'", "espanol": "Cerro, montaña" },
+        { "kiche": "Che'", "espanol": "Árbol" },
+        { "kiche": "Ch'ich'", "espanol": "Carro" },
+        { "kiche": "Chakach", "espanol": "Canasto" },
+        { "kiche": "Uq", "espanol": "Corte" },
+        { "kiche": "Laq", "espanol": "Escudilla, traste" },
+        { "kiche": "Mesab'al", "espanol": "Escoba" },
+        { "kiche": "Ab'ix", "espanol": "Milpa" }
+      ]
+    },
+    {
+      "id": "estar",
+      "titulo": "Dónde está",
+      "frases": [
+        { "kiche": "¿Jachin jun chik k'olik?", "espanol": "¿Quién más está?" },
+        { "kiche": "Are', k'o chi rij le ja.", "espanol": "Él está detrás de la casa." },
+        { "kiche": "E'are' e k'o chi uchi' le plo.", "espanol": "Ellas están en la playa." },
+        { "kiche": "¿Jachin e k'o pa le kotz'i'jab'al?", "espanol": "¿Quiénes están en el jardín?" },
+        { "kiche": "Le tijoxelab' e k'o pa le kotz'i'jab'al.", "espanol": "Los estudiantes están en el jardín." }
+      ],
+      "formas": [
+        { "frase": "___ k'o pa le tijob'al.", "respuesta": "In", "otras": ["At", "Oj", "E"], "espanol": "Estoy en la escuela.", "pista": "yo" },
+        { "frase": "___ k'o pa le tinamit.", "respuesta": "Oj", "otras": ["In", "Ix", "E"], "espanol": "Estamos en el pueblo.", "pista": "nosotros" },
+        { "frase": "Na k'o ___ pa le uch'at.", "respuesta": "taj", "otras": ["la", "wi", "chik"], "espanol": "No está en su cama." }
+      ]
+    },
+    {
+      "id": "tener",
+      "titulo": "Tener algo",
+      "frases": [
+        { "kiche": "¿Jas k'o pa le awachoch?", "espanol": "¿Qué hay en tu casa?" },
+        { "kiche": "¿La k'o jun utz'i' le awachi'l?", "espanol": "¿Tu amigo tiene un perro?" },
+        { "kiche": "K'o jun imul chi uxe' le che'.", "espanol": "Hay un conejo debajo del árbol." },
+        { "kiche": "E k'o kajib' chij pa le wachib'al.", "espanol": "Hay cuatro ovejas en el dibujo." },
+        { "kiche": "K'o jun nim po't pa le wachoch.", "espanol": "Hay un güipil grande en mi casa." }
+      ],
+      "formas": [
+        { "frase": "K'o jun ___ in pa le wachoch.", "respuesta": "nukej", "otras": ["akej", "ukej", "kej"], "espanol": "Tengo un caballo en mi casa.", "pista": "yo" },
+        { "frase": "Le wachi'l k'o jun ___ pa le rachoch.", "respuesta": "uch'at", "otras": ["nuch'at", "ach'at", "qach'at"], "espanol": "Mi amigo tiene una cama en su casa.", "pista": "él" },
+        { "frase": "K'o jun ___ le nutat.", "respuesta": "upowi'", "otras": ["nupowi'", "powi'", "qapowi'"], "espanol": "Mi papá tiene un sombrero.", "pista": "él" },
+        { "frase": "K'o jun saq ___ oj.", "respuesta": "qame's", "otras": ["nume's", "ame's", "ume's"], "espanol": "Tenemos un gato blanco.", "pista": "nosotros" }
+      ]
+    }
+  ]
+}

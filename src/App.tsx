@@ -1,12 +1,14 @@
 import { useEffect, useState } from 'react'
-import { Ejercicio } from './Ejercicio'
+import { buscarLeccion, buscarPractica } from './curso'
+import { Diccionario } from './Diccionario'
 import { Inicio } from './Inicio'
-import { buscarLeccion } from './lecciones'
-import { borrar, guardar, leer } from './progreso'
+import { Leccion } from './Leccion'
+import { Practica } from './Practica'
+import { borrar, claveDe, guardar, leer } from './progreso'
 
 const rutaActual = () => window.location.hash
 
-/** `#/leccion/3` abre la lección 3; cualquier otra cosa es el inicio. */
+/** `#/leccion/saludos/saludar` abre una práctica; una ruta que no existe es el inicio. */
 function useRuta(): string {
   const [ruta, setRuta] = useState(rutaActual)
   useEffect(() => {
@@ -21,19 +23,25 @@ function useRuta(): string {
 }
 
 export function App() {
-  const ruta = useRuta()
+  const [, seccion, leccionId, practicaId] = useRuta().split('/')
   const [progreso, setProgreso] = useState(leer)
-  const leccion = buscarLeccion(Number(ruta.match(/^#\/leccion\/(\d+)$/)?.[1]))
 
-  if (leccion) {
-    return (
-      <Ejercicio
-        key={leccion.id}
-        leccion={leccion}
-        progreso={progreso}
-        alTerminar={(intento) => setProgreso(guardar(leccion.id, intento))}
-      />
-    )
-  }
-  return <Inicio progreso={progreso} alBorrar={() => setProgreso(borrar())} />
+  if (seccion === 'diccionario') return <Diccionario />
+
+  const leccion = seccion === 'leccion' ? buscarLeccion(leccionId) : undefined
+  if (!leccion) return <Inicio progreso={progreso} alBorrar={() => setProgreso(borrar())} />
+
+  const practica = buscarPractica(leccion, practicaId)
+  if (!practica) return <Leccion key={leccion.id} leccion={leccion} progreso={progreso} />
+
+  const clave = claveDe(leccion, practica)
+  return (
+    <Practica
+      key={clave}
+      leccion={leccion}
+      practica={practica}
+      progreso={progreso}
+      alTerminar={(intento) => setProgreso(guardar(clave, intento))}
+    />
+  )
 }

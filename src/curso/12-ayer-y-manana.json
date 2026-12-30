@@ -1,0 +1,88 @@
+{
+  "id": "ayer-y-manana",
+  "nivel": 3,
+  "titulo": "Ayer y mañana",
+  "kiche": "Iwir, chwe'q",
+  "fuente": "Nivel 3, 2ª edición, lecciones 1 y 2",
+  "explicacion": [
+    "Para lo que ya pasó, la *k* del principio cambia por *x*: *kinopanik*, llego; *xinopanik*, llegué.",
+    "Para lo que va a pasar se agrega *na* después del verbo: *kinb'e na*, iré."
+  ],
+  "tablas": [
+    {
+      "titulo": "Pasado y futuro",
+      "columnas": ["", "Ayer: *etz'anik*, jugar", "Después: *b'ek*, ir"],
+      "filas": [
+        ["yo", "xinetz'anik", "kinb'e na"],
+        ["tú", "xatetz'anik", "katb'e na"],
+        ["usted", "xetz'an lal", "kab'e na lal"],
+        ["él o ella", "xetz'anik", "kab'e na"],
+        ["nosotros", "xojetz'anik", "kojb'e na"],
+        ["ustedes", "xixetz'anik", "kixb'e na"],
+        ["ustedes, con respeto", "xetz'an alaq", "kab'e na alaq"],
+        ["ellos o ellas", "xe'etz'anik", "keb'e na"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "tiempo",
+      "titulo": "Palabras de tiempo",
+      "palabras": [
+        { "kiche": "Iwir", "espanol": "Ayer" },
+        { "kiche": "Kab'ijir", "espanol": "Anteayer" },
+        { "kiche": "Oxijir", "espanol": "Hace tres días" },
+        { "kiche": "Wuqub'ixir", "espanol": "Hace ocho días" },
+        { "kiche": "Junab'ir", "espanol": "El año pasado" },
+        { "kiche": "Ojer", "espanol": "Hace tiempo" },
+        { "kiche": "Kab'ij", "espanol": "Pasado mañana" },
+        { "kiche": "Pa jun junab'", "espanol": "Dentro de un año" },
+        { "kiche": "Pa usaqirik", "espanol": "Al amanecer" },
+        { "kiche": "Chaq'ab'", "espanol": "Por la noche" }
+      ]
+    },
+    {
+      "id": "ayer",
+      "titulo": "Lo que ya pasó",
+      "formas": [
+        { "frase": "Iwir ___ pa le tijob'al.", "respuesta": "xinopan", "otras": ["xatopan", "xopan", "xojopan"], "espanol": "Ayer llegué a la escuela.", "pista": "yo, llegar" },
+        { "frase": "Iwir ___ pa le tijob'al.", "respuesta": "xatopan", "otras": ["xinopan", "xopan", "xixopan"], "espanol": "Ayer llegaste a la escuela.", "pista": "tú, llegar" },
+        { "frase": "Kamik ___ pa le tinamit.", "respuesta": "xojetz'an", "otras": ["xinetz'an", "xixetz'an", "xe'etz'an"], "espanol": "Hoy jugamos en el pueblo.", "pista": "nosotros, jugar" },
+        { "frase": "Kamik ___ pa le k'ayb'al.", "respuesta": "xixetz'an", "otras": ["xatetz'an", "xojetz'an", "xe'etz'an"], "espanol": "Hoy ustedes jugaron en el mercado.", "pista": "ustedes, jugar" },
+        { "frase": "Kamik ___ le wachi'l pa le kachoch.", "respuesta": "xe'etz'an", "otras": ["xetz'an", "xixetz'an", "xojetz'an"], "espanol": "Hoy mis amigos jugaron en su casa.", "pista": "ellos, jugar" },
+        { "frase": "Sib'alaj matam ___ le wachi'l.", "respuesta": "xwa'lij", "otras": ["xinwa'lij", "xatwa'lij", "xewa'lij"], "espanol": "Mi amigo se levantó muy tarde.", "pista": "él, levantarse" },
+        { "frase": "¿La ___ iwir pa le iwachoch?", "respuesta": "xixchakun", "otras": ["xatchakun", "xojchakun", "xechakun"], "espanol": "¿Ustedes trabajaron ayer en su casa?", "pista": "ustedes, trabajar" }
+      ]
+    },
+    {
+      "id": "manana",
+      "titulo": "Lo que va a pasar",
+      "frases": [
+        { "kiche": "¿Jampa' katb'e na pa le awachoch?", "espanol": "¿Cuándo irás a tu casa?" },
+        { "kiche": "Kamik kab'e na chi uchi' le plo.", "espanol": "Hoy irá a la playa." }
+      ],
+      "formas": [
+        { "frase": "Kamik ___ na pa le wachoch.", "respuesta": "kinb'e", "otras": ["katb'e", "kab'e", "kojb'e"], "espanol": "Hoy iré a mi casa.", "pista": "yo, ir" },
+        { "frase": "Kamik ___ na pa le tinamit.", "respuesta": "katb'e", "otras": ["kinb'e", "kixb'e", "keb'e"], "espanol": "Hoy irás al pueblo.", "pista": "tú, ir" },
+        { "frase": "Kamik atam ___ na pa chak.", "respuesta": "kojb'e", "otras": ["kinb'e", "kixb'e", "keb'e"], "espanol": "Hoy iremos temprano al trabajo.", "pista": "nosotros, ir" },
+        { "frase": "Kamik atam ___ na le tijoxelab' pa le tijob'al.", "respuesta": "keb'e", "otras": ["kab'e", "kixb'e", "kojb'e"], "espanol": "Hoy los estudiantes irán temprano a la escuela.", "pista": "ellos, ir" },
+        { "frase": "¿Jachin kopan ___ pa le tinamit?", "respuesta": "na", "otras": ["taj", "wi", "la"], "espanol": "¿Quién llegará al pueblo?" }
+      ]
+    },
+    {
+      "id": "contar",
+      "titulo": "Contar lo que pasó",
+      "frases": [
+        { "kiche": "Iwir sib'alaj atam xinwa'lijik.", "espanol": "Ayer me levanté muy temprano." },
+        { "kiche": "Iwir na xinopan taj pa le wachoch.", "espanol": "Ayer no llegué a mi casa." },
+        { "kiche": "Aninaq xb'e le wachi'l rumal matam chik.", "espanol": "Mi amigo se fue enseguida porque ya era tarde." },
+        { "kiche": "Waral xojetz'an wi iwir.", "espanol": "Aquí jugamos ayer." }
+      ],
+      "formas": [
+        { "frase": "¿Jawije' ___ wi at iwir?", "respuesta": "xatopan", "otras": ["xinopan", "xopan", "xixopan"], "espanol": "¿A dónde llegaste ayer?", "pista": "tú, llegar" },
+        { "frase": "Oj no'jimal ___ ruk' le wachi'l.", "respuesta": "xojtzijon", "otras": ["xintzijon", "xattzijon", "xtzijon"], "espanol": "Nosotros hablamos despacio con mi amigo.", "pista": "nosotros, hablar" },
+        { "frase": "Xaq xew le ajtij ___ iwir pa le tijob'al.", "respuesta": "xopan", "otras": ["xinopan", "xatopan", "xojopan"], "espanol": "Solamente el maestro llegó ayer a la escuela.", "pista": "él, llegar" }
+      ]
+    }
+  ]
+}

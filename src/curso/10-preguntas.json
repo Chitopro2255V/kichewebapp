@@ -1,0 +1,101 @@
+{
+  "id": "preguntas",
+  "nivel": 2,
+  "titulo": "Preguntar",
+  "kiche": "Le k'otb'al taq chi'aj",
+  "fuente": "Nivel 2, lección 5",
+  "explicacion": [
+    "La palabra que pregunta va al principio. *Jawije'* lleva además *wi* después del verbo o la postura.",
+    "Para decir de dónde es alguien se pone *aj* antes del lugar: *In aj Chwila in*, soy de Chichicastenango."
+  ],
+  "tablas": [
+    {
+      "titulo": "Palabras para preguntar",
+      "columnas": ["", "En k’iche’"],
+      "filas": [
+        ["qué, cómo", "jas"],
+        ["quién", "jachin"],
+        ["cuál", "jachike"],
+        ["dónde", "jawije' … wi"],
+        ["de dónde", "ajjawije'"],
+        ["cuándo", "jampa'"],
+        ["cuánto", "janipa', joropa'"],
+        ["por qué", "jasche"],
+        ["sí o no", "¿La …?"]
+      ]
+    },
+    {
+      "titulo": "De dónde eres",
+      "columnas": ["", "Pregunta", "Respuesta"],
+      "filas": [
+        ["tú", "¿At ajjawije' at?", "In aj B'okob' in"],
+        ["ustedes", "¿Ix ajjawije' ix?", "Oj aj Q'ante'l oj"],
+        ["él o ella", "¿Ajjawije' are'?", "Aj Panq'an are'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "interrogativos",
+      "titulo": "Palabras para preguntar",
+      "palabras": [
+        { "kiche": "Jas", "espanol": "Qué" },
+        { "kiche": "Jachin", "espanol": "Quién" },
+        { "kiche": "Jachike", "espanol": "Cuál" },
+        { "kiche": "Jawije'", "espanol": "Dónde" },
+        { "kiche": "Ajjawije'", "espanol": "De dónde" },
+        { "kiche": "Jampa'", "espanol": "Cuándo" },
+        { "kiche": "Janipa'", "espanol": "Cuánto" },
+        { "kiche": "Jasche", "espanol": "Por qué" }
+      ]
+    },
+    {
+      "id": "pueblos",
+      "titulo": "Pueblos de Guatemala",
+      "palabras": [
+        { "kiche": "Xelaju'", "espanol": "Quetzaltenango" },
+        { "kiche": "Chwila", "espanol": "Chichicastenango" },
+        { "kiche": "Chwimeq'ina'", "espanol": "Totonicapán" },
+        { "kiche": "Iximche'", "espanol": "Tecpán Guatemala" },
+        { "kiche": "B'okob'", "espanol": "Chimaltenango" },
+        { "kiche": "Panq'an", "espanol": "Antigua Guatemala" },
+        { "kiche": "Q'uma'rkaj", "espanol": "Santa Cruz del Quiché" },
+        { "kiche": "Tz'olojya'", "espanol": "Sololá" },
+        { "kiche": "Nab'ejul", "espanol": "Huehuetenango" },
+        { "kiche": "Q'ante'l", "espanol": "Cantel" }
+      ]
+    },
+    {
+      "id": "cuando",
+      "titulo": "Cuándo",
+      "palabras": [
+        { "kiche": "Kamik", "espanol": "Hoy" },
+        { "kiche": "Iwir", "espanol": "Ayer" },
+        { "kiche": "Chwe'q", "espanol": "Mañana, el día siguiente" },
+        { "kiche": "Chanim", "espanol": "Ahorita" },
+        { "kiche": "Ronojel q'ij", "espanol": "Todos los días" },
+        { "kiche": "Nimaq'ab'", "espanol": "Por la mañana" },
+        { "kiche": "B'enaq q'ij", "espanol": "Por la tarde" },
+        { "kiche": "Wuqub'ix", "espanol": "Dentro de ocho días" }
+      ]
+    },
+    {
+      "id": "preguntar",
+      "titulo": "Hacer preguntas",
+      "frases": [
+        { "kiche": "¿At ajjawije' at?", "espanol": "¿De dónde eres?" },
+        { "kiche": "In aj Chwila in.", "espanol": "Soy de Chichicastenango." },
+        { "kiche": "¿Ajjawije' le awajtij?", "espanol": "¿De dónde es tu maestro?" },
+        { "kiche": "Oj, aj Q'ante'l oj.", "espanol": "Nosotros somos de Cantel." }
+      ],
+      "formas": [
+        { "frase": "¿___ uxlanaq wi le awajtij?", "respuesta": "Jawije'", "otras": ["Jachin", "Jampa'", "Jasche"], "espanol": "¿Dónde está descansando tu maestro?" },
+        { "frase": "¿___ ajchuq'e le pim wuj?", "respuesta": "Jachin", "otras": ["Jas", "Jampa'", "Jawije'"], "espanol": "¿De quién es el libro grueso?" },
+        { "frase": "¿___ na kopan taj le awajtij?", "respuesta": "Jasche", "otras": ["Jachin", "Jawije'", "Janipa'"], "espanol": "¿Por qué no llega tu maestro?" },
+        { "frase": "¿___ at k'o pa le awachoch?", "respuesta": "Jampa'", "otras": ["Jachin", "Jasche", "Jas"], "espanol": "¿Cuándo estás en tu casa?" },
+        { "frase": "¿___ ub'i' le awachi'l?", "respuesta": "Jas", "otras": ["Jachin", "Jampa'", "Jawije'"], "espanol": "¿Cómo se llama tu amigo?" },
+        { "frase": "¿E ___ le axib'al?", "respuesta": "janipa'", "otras": ["jasche", "jampa'", "jawije'"], "espanol": "¿Cuántos hermanos tienes?" }
+      ]
+    }
+  ]
+}

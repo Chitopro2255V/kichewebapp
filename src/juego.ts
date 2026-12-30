@@ -1,4 +1,4 @@
-import type { Leccion, Palabra } from './lecciones'
+import { respuestaDe, type Ejercicio } from './curso'
 
 export const VIDAS = 3
 export const PUNTOS_PRIMER_INTENTO = 10
@@ -6,15 +6,18 @@ export const PUNTOS_REPASO = 5
 const OPCIONES = 4
 
 export type Partida = {
-  leccion: Leccion
-  /** Palabras que faltan por dominar. La primera es la pregunta actual. */
-  cola: Palabra[]
+  ejercicios: Ejercicio[]
+  /** Ejercicios que faltan por dominar. El primero es la pregunta actual. */
+  cola: Ejercicio[]
+  /** Las 4 opciones o, si hay que ordenar una frase, sus palabras revueltas. */
   opciones: string[]
+  /** Cambia con cada pregunta, también cuando se repite el mismo ejercicio. */
+  turno: number
   vidas: number
   puntos: number
-  dominadas: string[]
-  /** Palabras falladas o saltadas al menos una vez. */
-  porRepasar: string[]
+  dominadas: number[]
+  /** Ejercicios fallados o saltados al menos una vez. */
+  porRepasar: number[]
   fase: 'pregunta' | 'respuesta' | 'fin'
   elegida: string | null
   /** Puntos de la última respuesta. */
@@ -33,29 +36,30 @@ function mezclar<T>(lista: readonly T[], azar: Azar): T[] {
   return copia
 }
 
-/** La correcta y 3 más: primero de la misma lección y, si no alcanzan, de las otras. */
-function armarOpciones(actual: Palabra, leccion: Leccion, todas: readonly Palabra[], azar: Azar): string[] {
-  const opciones = new Set([actual.kiche])
-  for (const palabra of [...mezclar(leccion.palabras, azar), ...mezclar(todas, azar)]) {
-    if (opciones.size === OPCIONES) break
-    if (palabra.espanol !== actual.espanol) opciones.add(palabra.kiche)
+const alFinal = <T>([primero, ...resto]: T[]) => [...resto, primero!]
+const agregar = (lista: number[], x: number) => (lista.includes(x) ? lista : [...lista, x])
+
+function armarOpciones(actual: Ejercicio, ejercicios: readonly Ejercicio[], azar: Azar): string[] {
+  if (actual.tipo === 'forma') return mezclar([actual.respuesta, ...actual.otras], azar)
+  if (actual.tipo === 'frase') {
+    const fichas = mezclar(actual.kiche.split(' '), azar)
+    return fichas.join(' ') === actual.kiche ? alFinal(fichas) : fichas
   }
-  return mezclar([...opciones], azar)
+  const otras = ejercicios.filter((e) => e.tipo === 'palabra' && e.id !== actual.id).map(respuestaDe)
+  return mezclar([actual.kiche, ...mezclar(otras, azar).slice(0, OPCIONES - 1)], azar)
 }
 
-function preguntar(p: Partida, cola: Palabra[], todas: readonly Palabra[], azar: Azar): Partida {
-  const opciones = armarOpciones(cola[0]!, p.leccion, todas, azar)
-  return { ...p, cola, opciones, fase: 'pregunta', elegida: null, ganados: 0 }
+function preguntar(p: Partida, cola: Ejercicio[], azar: Azar): Partida {
+  const opciones = armarOpciones(cola[0]!, p.ejercicios, azar)
+  return { ...p, cola, opciones, turno: p.turno + 1, fase: 'pregunta', elegida: null, ganados: 0 }
 }
 
-const agregar = (lista: string[], x: string) => (lista.includes(x) ? lista : [...lista, x])
-const alFinal = ([primera, ...resto]: Palabra[]) => [...resto, primera!]
-
-export function nuevaPartida(leccion: Leccion, todas: readonly Palabra[], azar: Azar = Math.random): Partida {
+export function nuevaPartida(ejercicios: Ejercicio[], azar: Azar = Math.random): Partida {
   const inicio: Partida = {
-    leccion,
+    ejercicios,
     cola: [],
     opciones: [],
+    turno: 0,
     vidas: VIDAS,
     puntos: 0,
     dominadas: [],
@@ -65,37 +69,38 @@ export function nuevaPartida(leccion: Leccion, todas: readonly Palabra[], azar: 
     ganados: 0,
     completada: false,
   }
-  return preguntar(inicio, mezclar(leccion.palabras, azar), todas, azar)
+  return preguntar(inicio, mezclar(ejercicios, azar), azar)
 }
 
-export function responder(p: Partida, opcion: string): Partida {
+export function responder(p: Partida, respuesta: string): Partida {
   if (p.fase !== 'pregunta') return p
-  const { kiche } = p.cola[0]!
-  if (opcion !== kiche) {
-    return { ...p, fase: 'respuesta', elegida: opcion, vidas: p.vidas - 1, porRepasar: agregar(p.porRepasar, kiche) }
+  const actual = p.cola[0]!
+  if (respuesta !== respuestaDe(actual)) {
+    const porRepasar = agregar(p.porRepasar, actual.id)
+    return { ...p, fase: 'respuesta', elegida: respuesta, vidas: p.vidas - 1, porRepasar }
   }
-  const ganados = p.porRepasar.includes(kiche) ? PUNTOS_REPASO : PUNTOS_PRIMER_INTENTO
+  const ganados = p.porRepasar.includes(actual.id) ? PUNTOS_REPASO : PUNTOS_PRIMER_INTENTO
   return {
     ...p,
     fase: 'respuesta',
-    elegida: opcion,
+    elegida: respuesta,
     ganados,
     puntos: p.puntos + ganados,
-    dominadas: agregar(p.dominadas, kiche),
+    dominadas: agregar(p.dominadas, actual.id),
   }
 }
 
-export function siguiente(p: Partida, todas: readonly Palabra[], azar: Azar = Math.random): Partida {
+export function siguiente(p: Partida, azar: Azar = Math.random): Partida {
   if (p.fase !== 'respuesta') return p
   if (p.vidas === 0) return { ...p, fase: 'fin' }
-  const acerto = p.elegida === p.cola[0]!.kiche
+  const acerto = p.elegida === respuestaDe(p.cola[0]!)
   const cola = acerto ? p.cola.slice(1) : alFinal(p.cola)
   if (cola.length === 0) return { ...p, cola, fase: 'fin', completada: true }
-  return preguntar(p, cola, todas, azar)
+  return preguntar(p, cola, azar)
 }
 
-export function saltar(p: Partida, todas: readonly Palabra[], azar: Azar = Math.random): Partida {
+export function saltar(p: Partida, azar: Azar = Math.random): Partida {
   if (p.fase !== 'pregunta') return p
-  const saltada = { ...p, porRepasar: agregar(p.porRepasar, p.cola[0]!.kiche) }
-  return preguntar(saltada, alFinal(p.cola), todas, azar)
+  const saltada = { ...p, porRepasar: agregar(p.porRepasar, p.cola[0]!.id) }
+  return preguntar(saltada, alFinal(p.cola), azar)
 }

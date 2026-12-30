@@ -1,0 +1,111 @@
+import { describe, expect, it } from 'vitest'
+import { buscarLeccion, buscarPractica, completo, ejerciciosDe, escribir, lecciones, niveles, respuestaDe } from './curso'
+
+const sinRepetir = (lista: string[]) => expect(new Set(lista).size, lista.join(' | ')).toBe(lista.length)
+const lleno = (texto: unknown, que: string) => expect(String(texto ?? '').trim(), que).not.toBe('')
+const enPares = (texto: string) => expect((texto.match(/\*/g) ?? []).length % 2, `falta cerrar un * en: ${texto}`).toBe(0)
+
+describe('curso', () => {
+  it('no repite el id de ninguna lección', () => sinRepetir(lecciones.map((l) => l.id)))
+
+  it('reparte todas las lecciones en niveles, en orden', () => {
+    expect(niveles.flatMap((n) => n.lecciones)).toEqual(lecciones)
+    for (const n of niveles) expect(n.lecciones.length, n.nombre).toBeGreaterThan(0)
+  })
+})
+
+describe.each(lecciones)('$titulo', (leccion) => {
+  it('tiene título, fuente y explicación', () => {
+    lleno(leccion.titulo, 'falta el título')
+    lleno(leccion.kiche, "falta el título en k'iche'")
+    lleno(leccion.fuente, 'falta de dónde salió')
+    expect(leccion.id).toMatch(/^[a-z0-9-]+$/)
+    expect(leccion.explicacion.length).toBeGreaterThan(0)
+    leccion.explicacion.forEach(enPares)
+  })
+
+  it('tiene tablas parejas', () => {
+    for (const t of leccion.tablas) {
+      t.columnas.forEach(enPares)
+      for (const fila of t.filas) expect(fila.length, `${t.titulo}: ${fila}`).toBe(t.columnas.length)
+    }
+  })
+
+  it('no repite el id de ninguna práctica', () => sinRepetir(leccion.practicas.map((p) => p.id)))
+
+  describe.each(leccion.practicas)('$titulo', (practica) => {
+    const { palabras = [], frases = [], formas = [] } = practica
+
+    it('tiene ejercicios, todos completos', () => {
+      lleno(practica.titulo, 'falta el título')
+      expect(practica.id).toMatch(/^[a-z0-9-]+$/)
+      expect(ejerciciosDe(practica).length).toBeGreaterThan(0)
+      for (const e of ejerciciosDe(practica)) {
+        lleno(respuestaDe(e), "falta el k'iche'")
+        lleno(e.espanol, `falta el español de ${respuestaDe(e)}`)
+      }
+    })
+
+    it('no tiene dos respuestas para la misma palabra', () => {
+      if (palabras.length > 0) expect(palabras.length, 'hacen falta 4 palabras para armar las opciones').toBeGreaterThan(3)
+      sinRepetir(palabras.map((p) => p.kiche))
+      sinRepetir(palabras.map((p) => p.espanol))
+    })
+
+    it('las frases se pueden ordenar', () => {
+      for (const f of frases) {
+        const fichas = f.kiche.split(' ')
+        expect(fichas.length, f.kiche).toBeGreaterThan(1)
+        expect(fichas.every(Boolean), `espacio de más en: ${f.kiche}`).toBe(true)
+      }
+    })
+
+    it('las formas tienen un hueco y 4 opciones distintas', () => {
+      for (const f of formas) {
+        expect(f.frase.split('___').length, f.frase).toBe(2)
+        expect(f.otras.length, f.frase).toBe(3)
+        sinRepetir([f.respuesta, ...f.otras])
+      }
+    })
+  })
+})
+
+describe('buscar una lección o práctica', () => {
+  it('la encuentra por id, y undefined si no existe', () => {
+    const l = lecciones[1]!
+    expect(buscarLeccion(l.id)).toBe(l)
+    expect(buscarLeccion('no-existe')).toBeUndefined()
+    expect(buscarPractica(l, l.practicas[0]!.id)).toBe(l.practicas[0])
+    expect(buscarPractica(l, 'no-existe')).toBeUndefined()
+  })
+})
+
+// Errores del glosario o de versiones anteriores que no deben volver.
+describe('palabras corregidas', () => {
+  it.each([
+    ['Setenta', "Lajuj ukajk'al"],
+    ['Sesenta', "Oxk'al"],
+    ['Seis', "Waqib'"],
+    ['Buenas noches', "Xokaq'ab'"],
+  ])('"%s" es "%s"', (espanol, kiche) => {
+    const todas = lecciones.flatMap((l) => l.practicas.flatMap((p) => p.palabras ?? []))
+    expect(todas.find((p) => p.espanol === espanol)?.kiche).toBe(kiche)
+  })
+})
+
+describe('completo', () => {
+  it('llena el hueco de una forma', () => {
+    const [e] = ejerciciosDe({
+      id: 'x',
+      titulo: 'X',
+      formas: [{ frase: 'Iwir ___ waral.', respuesta: 'xinopan', otras: [], espanol: 'Ayer llegué aquí.' }],
+    })
+    expect(completo(e!)).toBe('Iwir xinopan waral.')
+  })
+})
+
+describe('escribir', () => {
+  it('muestra el apóstrofo tipográfico', () => {
+    expect(escribir("Tz'i'")).toBe('Tz’i’')
+  })
+})

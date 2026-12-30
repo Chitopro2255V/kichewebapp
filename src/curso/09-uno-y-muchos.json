@@ -1,0 +1,92 @@
+{
+  "id": "uno-y-muchos",
+  "nivel": 2,
+  "titulo": "Uno y muchos",
+  "kiche": "Utukelal, uk'iyal",
+  "fuente": "Nivel 2, lección 4",
+  "explicacion": [
+    "Muchas palabras de personas cambian al hablar de varias: *ixoq*, mujer; *ixoqib'*, mujeres. Lo que hacen o cómo están lleva *e* adelante: *Le alab'om e uxlanaq*, los jóvenes están descansando.",
+    "La palabra *taq* también indica que son varios: *jujun taq ixoqib'*, algunas mujeres."
+  ],
+  "tablas": [
+    {
+      "titulo": "Personas",
+      "columnas": ["", "Una", "Varias"],
+      "filas": [
+        ["señora", "chuchu'", "chuchu'ib'"],
+        ["señor", "tata'", "tata'ib'"],
+        ["mujer", "ixoq", "ixoqib'"],
+        ["hombre", "achi", "achijab'"],
+        ["señorita", "ali", "alitomab'"],
+        ["joven", "ala", "alab'om"],
+        ["niño", "ak'al", "ak'alab'"],
+        ["estudiante", "tijoxel", "tijoxelab'"],
+        ["maestro", "ajtij", "ajtijab'"],
+        ["tejedor", "ajkem", "ajkemab'"],
+        ["persona", "winaq", "winaqib'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "una",
+      "titulo": "Una persona",
+      "palabras": [
+        { "kiche": "Chuchu'", "espanol": "Señora" },
+        { "kiche": "Tata'", "espanol": "Señor" },
+        { "kiche": "Ixoq", "espanol": "Mujer" },
+        { "kiche": "Achi", "espanol": "Hombre" },
+        { "kiche": "Winaq", "espanol": "Persona, gente" },
+        { "kiche": "Elaq'om", "espanol": "Ladrón" },
+        { "kiche": "Q'ab'arel", "espanol": "Borracho" }
+      ]
+    },
+    {
+      "id": "varias",
+      "titulo": "Varias personas",
+      "palabras": [
+        { "kiche": "Chuchu'ib'", "espanol": "Señoras" },
+        { "kiche": "Tata'ib'", "espanol": "Señores" },
+        { "kiche": "Ixoqib'", "espanol": "Mujeres" },
+        { "kiche": "Achijab'", "espanol": "Hombres" },
+        { "kiche": "Alitomab'", "espanol": "Señoritas" },
+        { "kiche": "Alab'om", "espanol": "Jóvenes" },
+        { "kiche": "Ak'alab'", "espanol": "Niños" },
+        { "kiche": "Tijoxelab'", "espanol": "Estudiantes" },
+        { "kiche": "Ajtijab'", "espanol": "Maestros" },
+        { "kiche": "Ajkemab'", "espanol": "Tejedores" }
+      ]
+    },
+    {
+      "id": "de-dos-en-dos",
+      "titulo": "De dos en dos",
+      "palabras": [
+        { "kiche": "Kijujunal", "espanol": "De uno en uno" },
+        { "kiche": "Kakab'", "espanol": "De dos en dos" },
+        { "kiche": "Ox-ox", "espanol": "De tres en tres" },
+        { "kiche": "Kajkaj", "espanol": "De cuatro en cuatro" },
+        { "kiche": "Waqitaq", "espanol": "De seis en seis" },
+        { "kiche": "Wuqutaq", "espanol": "De siete en siete" },
+        { "kiche": "Wajxaqitaq", "espanol": "De ocho en ocho" },
+        { "kiche": "B'elejetaq", "espanol": "De nueve en nueve" },
+        { "kiche": "Lajutaq", "espanol": "De diez en diez" }
+      ]
+    },
+    {
+      "id": "frases",
+      "titulo": "Hablar de varios",
+      "frases": [
+        { "kiche": "K'o jun achi pa le rachoch.", "espanol": "Hay un hombre en su casa." },
+        { "kiche": "E t'uyul k'i ixoqib' pa le k'ayb'al.", "espanol": "Muchas mujeres están sentadas en el mercado." },
+        { "kiche": "Pa le ukab' wachib'al e k'o kajib' achijab'.", "espanol": "En el segundo dibujo hay cuatro hombres." },
+        { "kiche": "Le chuchu' sepel chi rij le q'aq'.", "espanol": "La señora está sentada junto al fuego." }
+      ],
+      "formas": [
+        { "frase": "T'uyul jun ___ pa le k'ayb'al.", "respuesta": "ixoq", "otras": ["ixoqib'", "achijab'", "alab'om"], "espanol": "Una mujer está sentada en el mercado." },
+        { "frase": "E k'o keb' ___.", "respuesta": "ixoqib'", "otras": ["ixoq", "achi", "ala"], "espanol": "Hay dos mujeres." },
+        { "frase": "Le ___ e uxlanaq pa le kachoch.", "respuesta": "alab'om", "otras": ["ala", "ali", "achi"], "espanol": "Los jóvenes están descansando en su casa." },
+        { "frase": "Le ___ e sepel chi rij le q'aq'.", "respuesta": "alitomab'", "otras": ["ali", "ixoq", "chuchu'"], "espanol": "Las señoritas están sentadas junto al fuego." }
+      ]
+    }
+  ]
+}

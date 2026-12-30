@@ -1,0 +1,118 @@
+{
+  "id": "adjetivos",
+  "nivel": 2,
+  "titulo": "Cómo son las cosas",
+  "kiche": "Le wiqb'i'",
+  "fuente": "Nivel 2, lección 2",
+  "explicacion": [
+    "La cualidad va antes de la cosa: *k'ak' wuj*, libro nuevo. Para decir que algo es así, también va primero: *Je'l le wachoch*, mi casa es bonita. Muy se dice *sib'alaj*.",
+    "*Wa' we* señala lo que está cerca y *la' le*, lo que está lejos: *Wa' we jun pim wuj*, este libro grueso."
+  ],
+  "tablas": [
+    {
+      "titulo": "De quién es",
+      "columnas": ["", "Es…"],
+      "filas": [
+        ["mío", "wech in"],
+        ["tuyo", "awech at"],
+        ["de usted", "ech lal"],
+        ["de él o ella", "rech are'"],
+        ["nuestro", "qech oj"],
+        ["de ustedes", "iwech ix"],
+        ["de ustedes, con respeto", "ech alaq"],
+        ["de ellos o ellas", "kech e'are'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "colores",
+      "titulo": "Colores",
+      "palabras": [
+        { "kiche": "Saq", "espanol": "Blanco" },
+        { "kiche": "Q'eq", "espanol": "Negro" },
+        { "kiche": "Kaq", "espanol": "Rojo" },
+        { "kiche": "Q'an", "espanol": "Amarillo" },
+        { "kiche": "Rax", "espanol": "Verde" },
+        { "kiche": "Xar", "espanol": "Azul" },
+        { "kiche": "Q'ako'j", "espanol": "Café" },
+        { "kiche": "Kaqkoj", "espanol": "Rosado" },
+        { "kiche": "Q'anq'oj", "espanol": "Anaranjado" },
+        { "kiche": "Saqsoj", "espanol": "Gris" }
+      ]
+    },
+    {
+      "id": "personas-animales",
+      "titulo": "Personas y animales",
+      "palabras": [
+        { "kiche": "Je'l", "espanol": "Bonito" },
+        { "kiche": "Ri'j", "espanol": "Anciano" },
+        { "kiche": "Nim", "espanol": "Grande" },
+        { "kiche": "Nitz'", "espanol": "Pequeño de tamaño" },
+        { "kiche": "Alaj", "espanol": "Pequeño de edad" },
+        { "kiche": "K'aqa't", "espanol": "Juguetón" },
+        { "kiche": "Xu'y", "espanol": "Tacaño" },
+        { "kiche": "Tz'il", "espanol": "Sucio" },
+        { "kiche": "Nimal", "espanol": "Engreído" }
+      ]
+    },
+    {
+      "id": "cosas",
+      "titulo": "Cosas",
+      "palabras": [
+        { "kiche": "K'ak'", "espanol": "Nuevo" },
+        { "kiche": "Q'e'l", "espanol": "Viejo, gastado" },
+        { "kiche": "Ch'ajch'oj", "espanol": "Limpio" },
+        { "kiche": "Jech'", "espanol": "Torcido" },
+        { "kiche": "Ketekik", "espanol": "Redondo" },
+        { "kiche": "Jisjik", "espanol": "Puntiagudo" },
+        { "kiche": "Pim", "espanol": "Grueso" },
+        { "kiche": "Xax", "espanol": "Delgado" },
+        { "kiche": "Ko", "espanol": "Duro" },
+        { "kiche": "Al", "espanol": "Pesado" }
+      ]
+    },
+    {
+      "id": "comida",
+      "titulo": "Comida",
+      "palabras": [
+        { "kiche": "Joron", "espanol": "Frío" },
+        { "kiche": "K'atan", "espanol": "Caliente" },
+        { "kiche": "Ki'", "espanol": "Dulce" },
+        { "kiche": "K'a", "espanol": "Amargo" },
+        { "kiche": "Tza", "espanol": "Salado" },
+        { "kiche": "Ch'am", "espanol": "Ácido" },
+        { "kiche": "K'ok'", "espanol": "Sabroso" },
+        { "kiche": "Chaq'", "espanol": "Cocido, maduro" },
+        { "kiche": "Tzatz", "espanol": "Espeso" },
+        { "kiche": "Ch'ur", "espanol": "Ralo" }
+      ]
+    },
+    {
+      "id": "de-quien",
+      "titulo": "De quién es",
+      "formas": [
+        { "frase": "___ in le saq wuj.", "respuesta": "Wech", "otras": ["Awech", "Rech", "Qech"], "espanol": "El libro blanco es mío.", "pista": "yo" },
+        { "frase": "___ oj le nim ak'.", "respuesta": "Qech", "otras": ["Wech", "Iwech", "Kech"], "espanol": "La gallina grande es nuestra.", "pista": "nosotros" },
+        { "frase": "¿La ___ at le ch'uti'n xajab'?", "respuesta": "awech", "otras": ["wech", "rech", "iwech"], "espanol": "¿Son tuyos los zapatos pequeños?", "pista": "tú" },
+        { "frase": "___ le wachi'l le k'ak' wuj.", "respuesta": "Rech", "otras": ["Wech", "Awech", "Qech"], "espanol": "El libro nuevo es de mi amigo.", "pista": "él" },
+        { "frase": "¿La ___ ix le saq wakax?", "respuesta": "iwech", "otras": ["awech", "qech", "kech"], "espanol": "¿La vaca blanca es de ustedes?", "pista": "ustedes" },
+        { "frase": "Na ___ taj in le saq wuj.", "respuesta": "wech", "otras": ["awech", "rech", "qech"], "espanol": "El libro blanco no es mío.", "pista": "yo" }
+      ]
+    },
+    {
+      "id": "describir",
+      "titulo": "Describir",
+      "frases": [
+        { "kiche": "¡Sib'alaj je'l le ach'ich'!", "espanol": "¡Tu carro es muy bonito!" },
+        { "kiche": "K'o jun saq uch'ich' le nutat.", "espanol": "Mi papá tiene un carro blanco." },
+        { "kiche": "¿La kaq le ach'ich'?", "espanol": "¿Tu carro es rojo?" },
+        { "kiche": "Wa' we jun pim wuj wech in.", "espanol": "Este libro grueso es mío." },
+        { "kiche": "¿Jachin ajchuq'e le je'l imul?", "espanol": "¿De quién es el conejo bonito?" },
+        { "kiche": "Wa' we jun nitz' k'oy rech le wajtij.", "espanol": "Este pequeño mono es de mi maestro." },
+        { "kiche": "La' le jun nitz' chakach rech le nunan.", "espanol": "Aquel canasto pequeño es de mi mamá." },
+        { "kiche": "Le k'a'n tz'i' rech le nunan.", "espanol": "El perro bravo es de mi mamá." }
+      ]
+    }
+  ]
+}

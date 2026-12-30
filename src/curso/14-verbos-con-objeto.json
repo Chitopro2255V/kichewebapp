@@ -1,0 +1,115 @@
+{
+  "id": "verbos-con-objeto",
+  "nivel": 3,
+  "titulo": "Hacer algo",
+  "kiche": "Ukab' ucholajil le k'u'xatzij",
+  "fuente": "Nivel 3, verbos con objeto",
+  "explicacion": [
+    "Los verbos que recaen en algo, como comprar o barrer, usan otras marcas de persona. Se parecen a las de los posesivos: *xinb'an*, hice; *xab'an*, hiciste; *xub'an*, hizo.",
+    "*Lal* y *alaq* van después del verbo: *xb'an lal*, usted hizo."
+  ],
+  "tablas": [
+    {
+      "titulo": "Con objeto",
+      "columnas": ["", "Ayer: *b'anik*, hacer", "Ahora: *loq'ik*, comprar"],
+      "filas": [
+        ["yo", "xinb'an", "kinloq'"],
+        ["tú", "xab'an", "kaloq'"],
+        ["usted", "xb'an lal", "kaloq' lal"],
+        ["él o ella", "xub'an", "kuloq'"],
+        ["nosotros", "xqab'an", "kaqaloq'"],
+        ["ustedes", "xib'an", "kiloq'"],
+        ["ustedes, con respeto", "xb'an alaq", "kaloq' alaq"],
+        ["ellos o ellas", "xkib'an", "kakiloq'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "oficio",
+      "titulo": "El oficio de la casa",
+      "palabras": [
+        { "kiche": "B'anik", "espanol": "Hacer" },
+        { "kiche": "Loq'ik", "espanol": "Comprar" },
+        { "kiche": "Mesik", "espanol": "Barrer" },
+        { "kiche": "Ch'ajik", "espanol": "Lavar" },
+        { "kiche": "Tijik", "espanol": "Comer, beber" },
+        { "kiche": "Su'ik", "espanol": "Limpiar con un trapo" },
+        { "kiche": "T'isik", "espanol": "Coser ropa" },
+        { "kiche": "Tzakik", "espanol": "Cocer comida" },
+        { "kiche": "To'ik", "espanol": "Ayudar" },
+        { "kiche": "Kemenik", "espanol": "Tejer" }
+      ]
+    },
+    {
+      "id": "campo",
+      "titulo": "Más verbos",
+      "palabras": [
+        { "kiche": "Jaqik", "espanol": "Abrir" },
+        { "kiche": "Sik'ik", "espanol": "Recoger" },
+        { "kiche": "Tikik", "espanol": "Sembrar" },
+        { "kiche": "Paq'ik", "espanol": "Rajar leña" },
+        { "kiche": "Juch'ik", "espanol": "Rayar" },
+        { "kiche": "K'utik", "espanol": "Enseñar, mostrar" },
+        { "kiche": "Riqik", "espanol": "Encontrar" },
+        { "kiche": "Ch'olik", "espanol": "Pelar" },
+        { "kiche": "Pusik", "espanol": "Cortar" },
+        { "kiche": "Lejik", "espanol": "Tortear" }
+      ]
+    },
+    {
+      "id": "mercado",
+      "titulo": "En el mercado",
+      "palabras": [
+        { "kiche": "Kaxlanwa", "espanol": "Pan" },
+        { "kiche": "Ichaj", "espanol": "Verdura, hierba comestible" },
+        { "kiche": "Kinaq'", "espanol": "Frijol" },
+        { "kiche": "Ti'ij", "espanol": "Carne" },
+        { "kiche": "Lej", "espanol": "Tortilla" },
+        { "kiche": "Atz'am", "espanol": "Sal" },
+        { "kiche": "Pix", "espanol": "Tomate" },
+        { "kiche": "Rikil", "espanol": "Comida" },
+        { "kiche": "Atz'yaq", "espanol": "Ropa" }
+      ]
+    },
+    {
+      "id": "ayer",
+      "titulo": "Lo que hicieron",
+      "formas": [
+        { "frase": "¿Jas ___ le awachi'l iwir?", "respuesta": "xkib'an", "otras": ["xub'an", "xib'an", "xqab'an"], "espanol": "¿Qué hicieron tus amigos ayer?", "pista": "ellos, hacer" },
+        { "frase": "¿Jachin ___ jun upo't?", "respuesta": "xukem", "otras": ["xinkem", "xakem", "xkikem"], "espanol": "¿Quién tejió su güipil?", "pista": "él o ella, tejer" },
+        { "frase": "¿La ___ le ichak ix?", "respuesta": "xib'an", "otras": ["xab'an", "xqab'an", "xkib'an"], "espanol": "¿Hicieron su trabajo?", "pista": "ustedes, hacer" },
+        { "frase": "¿Jawije' ___ wi le achak?", "respuesta": "xab'an", "otras": ["xinb'an", "xub'an", "xib'an"], "espanol": "¿Dónde hiciste tu trabajo?", "pista": "tú, hacer" },
+        { "frase": "Iwir ___ sib'alaj k'atan lej.", "respuesta": "xintij", "otras": ["xatij", "kintij", "kutij"], "espanol": "Ayer comí muchas tortillas calientes.", "pista": "yo, comer" },
+        { "frase": "Le winaq ___ le q'aq'.", "respuesta": "xkichup", "otras": ["xinchup", "xachup", "xqachup"], "espanol": "La gente apagó el fuego.", "pista": "ellos, apagar" },
+        { "frase": "Le nunan ___ le atz'yaq pa le nima'.", "respuesta": "xuch'aj", "otras": ["xinch'aj", "xach'aj", "xkich'aj"], "espanol": "Mi mamá lavó la ropa en el río.", "pista": "ella, lavar" }
+      ]
+    },
+    {
+      "id": "ahora",
+      "titulo": "Lo que hacen y harán",
+      "formas": [
+        { "frase": "Katajin ___ jun nim chakach.", "respuesta": "kinloq'", "otras": ["kaloq'", "kuloq'", "kiloq'"], "espanol": "Estoy comprando un canasto grande.", "pista": "yo, comprar" },
+        { "frase": "Katajin ___ jun upowi' le nutat.", "respuesta": "kuloq'", "otras": ["kinloq'", "kaloq'", "kakiloq'"], "espanol": "Mi papá está comprando un sombrero.", "pista": "él, comprar" },
+        { "frase": "Kamik ___ na kaxlanwa.", "respuesta": "kintij", "otras": ["katij", "kutij", "kaqatij"], "espanol": "Hoy comeré pan.", "pista": "yo, comer" },
+        { "frase": "Kamik ___ na sib'alaj ichaj.", "respuesta": "katij", "otras": ["kintij", "kutij", "kakitij"], "espanol": "Hoy comerás mucha verdura.", "pista": "tú, comer" },
+        { "frase": "Kamik ___ na ti'ij.", "respuesta": "kaqatij", "otras": ["kintij", "kitij", "kakitij"], "espanol": "Hoy comeremos carne.", "pista": "nosotros, comer" },
+        { "frase": "Ronojel q'ij ___ le wachoch.", "respuesta": "kinmes", "otras": ["kames", "kumes", "kaqames"], "espanol": "Barro mi casa todos los días.", "pista": "yo, barrer" },
+        { "frase": "¿Jachin ___ na le rikil?", "respuesta": "kub'an", "otras": ["kinb'an", "kab'an", "kib'an"], "espanol": "¿Quién hará la comida?", "pista": "él o ella, hacer" }
+      ]
+    },
+    {
+      "id": "frases",
+      "titulo": "Contarlo completo",
+      "frases": [
+        { "kiche": "¿Jas katajin kakiloq' le winaq pa le k'ayb'al?", "espanol": "¿Qué está comprando la gente en el mercado?" },
+        { "kiche": "Kinto' na le wachi'l pa le uchak.", "espanol": "Ayudaré a mi amigo en su trabajo." },
+        { "kiche": "Le tz'i' xuti' le alaj ak'al.", "espanol": "El perro mordió al niño pequeño." },
+        { "kiche": "Ronojel q'ij kinsu' le nuxajab'.", "espanol": "Limpio mis zapatos todos los días." },
+        { "kiche": "Na xinloq' taj le nuxajab' pa le k'ayb'al.", "espanol": "No compré mis zapatos en el mercado." },
+        { "kiche": "¿Jasche na katij taj le ichaj?", "espanol": "¿Por qué no comes la verdura?" },
+        { "kiche": "¿La kakitij le joron lej le awachi'l?", "espanol": "¿Tus amigos comen las tortillas frías?" }
+      ]
+    }
+  ]
+}

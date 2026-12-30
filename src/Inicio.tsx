@@ -1,18 +1,20 @@
 import { useState } from 'react'
+import { diccionario } from './buscar'
+import { lecciones, niveles, type Leccion } from './curso'
 import { Faja } from './Faja'
 import { Kiche } from './Kiche'
-import { lecciones, niveles, todasLasPalabras, type Leccion } from './lecciones'
-import { siguienteLeccion, type Avance, type Progreso } from './progreso'
+import { practicasCompletas, siguientePractica, type Progreso } from './progreso'
 import { saludoDeLaHora } from './saludo'
-import { palabrasTejidas } from './tejido'
 
 type Props = { progreso: Progreso; alBorrar: () => void }
 
+const total = lecciones.reduce((n, l) => n + l.practicas.length, 0)
+
 export function Inicio({ progreso, alBorrar }: Props) {
   const saludo = saludoDeLaHora(new Date().getHours())
-  const aprendidas = lecciones.reduce((n, l) => n + palabrasTejidas(l.palabras.length, progreso[l.id]), 0)
-  const siguiente = siguienteLeccion(lecciones, progreso)
-  const total = todasLasPalabras.length
+  const completas = lecciones.reduce((n, l) => n + practicasCompletas(l, progreso), 0)
+  const siguiente = siguientePractica(progreso)
+  const empezo = Object.keys(progreso).length > 0
 
   return (
     <div className="inicio">
@@ -23,27 +25,32 @@ export function Inicio({ progreso, alBorrar }: Props) {
           <span className="traduccion">{saludo.espanol}</span>
         </p>
         <p className="resumen">
-          {aprendidas === 0
-            ? `${total} palabras en ${lecciones.length} lecciones cortas. Cada palabra que aprendes teje un tramo de tu faja.`
+          {completas === 0
+            ? `${lecciones.length} lecciones con prácticas cortas. Cada práctica que completas teje un tramo de la faja.`
             : siguiente
-              ? `Llevas ${aprendidas} de ${total} palabras.`
-              : `Aprendiste las ${total} palabras. Repite una lección para que no se te olviden.`}
+              ? `Llevas ${completas} de ${total} prácticas.`
+              : `Completaste las ${total} prácticas. Repite una lección para que no se te olvide.`}
         </p>
-        {siguiente && (
-          <a className="boton principal" href={`#/leccion/${siguiente.id}`}>
-            {aprendidas === 0 ? 'Empezar' : 'Continuar'} con {siguiente.titulo.toLowerCase()}
+        <nav className="acciones" aria-label="Principal">
+          {siguiente && (
+            <a className="boton principal" href={`#/leccion/${siguiente.leccion.id}`}>
+              {empezo ? 'Continuar' : 'Empezar'}: {siguiente.leccion.titulo}
+            </a>
+          )}
+          <a className="boton" href="#/diccionario">
+            Abrir el diccionario
           </a>
-        )}
+        </nav>
       </header>
 
       <main>
         {niveles.map((nivel) => (
-          <section key={nivel.id} aria-labelledby={nivel.id}>
-            <h2 id={nivel.id}>{nivel.nombre}</h2>
+          <section key={nivel.nombre} aria-label={nivel.nombre}>
+            <h2>{nivel.nombre}</h2>
             <ul>
               {nivel.lecciones.map((l) => (
                 <li key={l.id}>
-                  <Renglon leccion={l} avance={progreso[l.id]} />
+                  <Renglon leccion={l} completas={practicasCompletas(l, progreso)} />
                 </li>
               ))}
             </ul>
@@ -52,28 +59,28 @@ export function Inicio({ progreso, alBorrar }: Props) {
       </main>
 
       <footer>
-        {aprendidas > 0 && <Borrar alBorrar={alBorrar} />}
+        {empezo && <Borrar alBorrar={alBorrar} />}
         <p>
-          Palabras revisadas con la <cite>Gramática Básica K’ichee’</cite> de James L. Mondloch (2020) y el{' '}
-          <cite>Diccionario K’iche’-Español</cite> de la Iglesia Católica de Guatemala. La forma de decirlas cambia
-          según la región.
+          Lecciones basadas en el curso <Kiche>Reta'maxik le K'iche' Mayab' Ch'ab'al</Kiche> y sus glosarios, de
+          donde salen también las {diccionario.length.toLocaleString('es-GT')} entradas del diccionario.
+        </p>
+        <p>
+          Las traducciones de las frases todavía no las revisa una persona que hable k’iche’. La forma de decir las
+          cosas cambia según la región.
         </p>
       </footer>
     </div>
   )
 }
 
-function Renglon({ leccion, avance }: { leccion: Leccion; avance?: Avance }) {
-  const total = leccion.palabras.length
-  const tejidas = palabrasTejidas(total, avance)
+function Renglon({ leccion, completas }: { leccion: Leccion; completas: number }) {
+  const total = leccion.practicas.length
   return (
     <a className="renglon" href={`#/leccion/${leccion.id}`}>
-      <Faja leccionId={leccion.id} total={total} tejidas={tejidas} />
+      <Faja leccionId={leccion.id} total={total} tejidas={completas} />
       <span className="titulo">{leccion.titulo}</span>
       <span className="estado">
-        {!avance
-          ? `${total} palabras`
-          : `${avance.completada ? 'Completada' : `${tejidas} de ${total} palabras`}, mejor puntaje ${avance.mejor}`}
+        {completas === 0 ? `${total} prácticas` : completas === total ? 'Completa' : `${completas} de ${total} prácticas`}
       </span>
     </a>
   )

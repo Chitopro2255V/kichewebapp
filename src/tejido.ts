@@ -1,5 +1,3 @@
-import type { Avance } from './progreso'
-
 /** Tamaño de un módulo del tejido, en hilos. */
 export const ANCHO = 13
 export const ALTO = 11
@@ -7,12 +5,9 @@ export const ALTO = 11
 export type Celda = { x: number; y: number; ancho: number; color: 1 | 2 }
 export type Hilos = { fondo: string; uno: string; dos: string }
 
-const NUMEROS = 2
-
-// Un dibujo por lección. "1" y "2" son los colores de hilo; "." es el fondo.
-const DIBUJOS: Record<number, string[]> = {
-  // Saludos: el sol
-  1: [
+// "1" y "2" son los colores de hilo; "." es el fondo.
+const DIBUJOS = {
+  sol: [
     '......1......',
     '..1...1...1..',
     '...1.....1...',
@@ -25,22 +20,46 @@ const DIBUJOS: Record<number, string[]> = {
     '..1...1...1..',
     '......1......',
   ],
-  // Colores: rombos encadenados
-  3: [
+  persona: [
+    '.....222.....',
+    '.....222.....',
     '......1......',
+    '11.1111111.11',
+    '.111.111.111.',
     '.....111.....',
-    '....11211....',
-    '...1122211...',
-    '..112212211..',
-    '.11221112211.',
-    '..112212211..',
-    '...1122211...',
-    '....11211....',
-    '.....111.....',
-    '......1......',
+    '....11111....',
+    '...1121211...',
+    '..111111111..',
+    '....2...2....',
+    '...22...22...',
   ],
-  // Animales
-  4: [
+  arbol: [
+    '......1......',
+    '....11111....',
+    '...1121211...',
+    '..111111111..',
+    '.11211211211.',
+    '.11111111111.',
+    '..112111211..',
+    '......2......',
+    '......2......',
+    '.....222.....',
+    '...2222222...',
+  ],
+  casa: [
+    '......1......',
+    '.....111.....',
+    '....11111....',
+    '...1111111...',
+    '..111111111..',
+    '.11111111111.',
+    '1111111111111',
+    '..222222222..',
+    '..222...222..',
+    '..222...222..',
+    '..222...222..',
+  ],
+  animal: [
     '.............',
     '.11..........',
     '1111.......1.',
@@ -53,8 +72,7 @@ const DIBUJOS: Record<number, string[]> = {
     '..11.....11..',
     '..22.....22..',
   ],
-  // Familia: dos personas de la mano
-  5: [
+  pareja: [
     '..11.....11..',
     '..11.....11..',
     '.............',
@@ -67,36 +85,33 @@ const DIBUJOS: Record<number, string[]> = {
     '111111..1..1.',
     '.1..1..11..11',
   ],
-  // Comida: la milpa
-  6: [
-    '......2......',
-    '.....222.....',
-    '.1...222...1.',
-    '..1..222..1..',
-    '..11.222.11..',
-    '...11.1.11...',
-    '1....111....1',
-    '.11...1...11.',
-    '..111.1.111..',
-    '....11111....',
+  rombos: [
+    '......1......',
+    '.....111.....',
+    '....11211....',
+    '...1122211...',
+    '..112212211..',
+    '.11221112211.',
+    '..112212211..',
+    '...1122211...',
+    '....11211....',
+    '.....111.....',
     '......1......',
   ],
-  // Verbos: el zigzag, movimiento
-  7: [
-    '1...........1',
-    '11.........11',
-    '.11.......11.',
-    '2.11.....11.2',
-    '22.11...11.22',
-    '.22.11.11.22.',
-    '..22.111.22..',
-    '...22.1.22...',
-    '....22.22....',
-    '.....222.....',
-    '......2......',
+  pajaro: [
+    '.............',
+    '...111.......',
+    '..11211......',
+    '2211111.....1',
+    '..111111...11',
+    '...1122111111',
+    '...112222111.',
+    '....1111111..',
+    '.....11111...',
+    '......2.2....',
+    '.....22.22...',
   ],
-  // Naturaleza: los cerros
-  8: [
+  cerros: [
     '......2......',
     '.....222.....',
     '......2......',
@@ -109,8 +124,33 @@ const DIBUJOS: Record<number, string[]> = {
     '.11122222111.',
     '1112222222111',
   ],
-  // Emociones: el corazón
-  9: [
+  zigzag: [
+    '1...........1',
+    '11.........11',
+    '.11.......11.',
+    '2.11.....11.2',
+    '22.11...11.22',
+    '.22.11.11.22.',
+    '..22.111.22..',
+    '...22.1.22...',
+    '....22.22....',
+    '.....222.....',
+    '......2......',
+  ],
+  luna: [
+    '....1111.....',
+    '..1111.......',
+    '.1111.....2..',
+    '.111.....222.',
+    '1111......2..',
+    '1111.........',
+    '1111.........',
+    '.111.......1.',
+    '.1111.....11.',
+    '..1111111111.',
+    '....111111...',
+  ],
+  corazon: [
     '.............',
     '..111...111..',
     '.11111.11111.',
@@ -123,24 +163,73 @@ const DIBUJOS: Record<number, string[]> = {
     '....11111....',
     '......1......',
   ],
-}
-const DIBUJO_LIBRE = DIBUJOS[3]!
+  milpa: [
+    '......2......',
+    '.....222.....',
+    '.1...222...1.',
+    '..1..222..1..',
+    '..11.222.11..',
+    '...11.1.11...',
+    '1....111....1',
+    '.11...1...11.',
+    '..111.1.111..',
+    '....11111....',
+    '......1......',
+  ],
+  ojo: [
+    '......1......',
+    '..1...1...1..',
+    '....11111....',
+    '..111111111..',
+    '.11..222..11.',
+    '11..22.22..11',
+    '.11..222..11.',
+    '..111111111..',
+    '....11111....',
+    '..1...1...1..',
+    '......1......',
+  ],
+} satisfies Record<string, string[]>
 
-const COLORES: Record<number, Hilos> = {
-  1: { fondo: '#B3264F', uno: '#F2B632', dos: '#F3F1EA' },
-  2: { fondo: '#5B35A8', uno: '#F3F1EA', dos: '#F2B632' },
-  3: { fondo: '#F2B632', uno: '#B3264F', dos: '#5B35A8' },
-  4: { fondo: '#2F48B0', uno: '#F3F1EA', dos: '#F0567A' },
-  5: { fondo: '#8C2A8F', uno: '#F2B632', dos: '#F3F1EA' },
-  6: { fondo: '#B3264F', uno: '#F3F1EA', dos: '#F2B632' },
-  7: { fondo: '#F3F1EA', uno: '#2F48B0', dos: '#F0567A' },
-  8: { fondo: '#5B35A8', uno: '#F0567A', dos: '#F2B632' },
-  9: { fondo: '#2F48B0', uno: '#F0567A', dos: '#F2B632' },
-}
+const HILOS = {
+  sol: { fondo: '#B3264F', uno: '#F2B632', dos: '#F3F1EA' },
+  noche: { fondo: '#5B35A8', uno: '#F3F1EA', dos: '#F2B632' },
+  maiz: { fondo: '#F2B632', uno: '#B3264F', dos: '#5B35A8' },
+  lago: { fondo: '#2F48B0', uno: '#F3F1EA', dos: '#F0567A' },
+  fiesta: { fondo: '#8C2A8F', uno: '#F2B632', dos: '#F3F1EA' },
+  milpa: { fondo: '#B3264F', uno: '#F3F1EA', dos: '#F2B632' },
+  algodon: { fondo: '#F3F1EA', uno: '#2F48B0', dos: '#F0567A' },
+  tarde: { fondo: '#5B35A8', uno: '#F0567A', dos: '#F2B632' },
+  corazon: { fondo: '#2F48B0', uno: '#F0567A', dos: '#F2B632' },
+} satisfies Record<string, Hilos>
 
-export function hilos(leccionId: number): Hilos {
-  return COLORES[leccionId] ?? COLORES[((leccionId - 1) % 9) + 1] ?? COLORES[1]!
+type Tela = { dibujo: keyof typeof DIBUJOS | 'numerales'; hilos: keyof typeof HILOS }
+
+const TELAS: Record<string, Tela> = {
+  saludos: { dibujo: 'sol', hilos: 'sol' },
+  'quien-eres': { dibujo: 'persona', hilos: 'lago' },
+  'como-estan': { dibujo: 'arbol', hilos: 'noche' },
+  posesivos: { dibujo: 'casa', hilos: 'maiz' },
+  'estar-y-tener': { dibujo: 'animal', hilos: 'corazon' },
+  familia: { dibujo: 'pareja', hilos: 'fiesta' },
+  adjetivos: { dibujo: 'rombos', hilos: 'maiz' },
+  numeros: { dibujo: 'numerales', hilos: 'noche' },
+  'uno-y-muchos': { dibujo: 'pajaro', hilos: 'lago' },
+  preguntas: { dibujo: 'cerros', hilos: 'tarde' },
+  'verbos-hoy': { dibujo: 'zigzag', hilos: 'algodon' },
+  'ayer-y-manana': { dibujo: 'luna', hilos: 'noche' },
+  'estar-haciendo': { dibujo: 'corazon', hilos: 'corazon' },
+  'verbos-con-objeto': { dibujo: 'milpa', hilos: 'milpa' },
+  sentidos: { dibujo: 'ojo', hilos: 'fiesta' },
 }
+// Para una lección nueva que todavía no tiene su propio dibujo.
+const TELA_LIBRE: Tela = { dibujo: 'rombos', hilos: 'maiz' }
+
+const telaDe = (leccionId: string) => TELAS[leccionId] ?? TELA_LIBRE
+
+export const tieneTela = (leccionId: string) => leccionId in TELAS
+
+export const hilos = (leccionId: string): Hilos => HILOS[telaDe(leccionId).hilos]
 
 function desdeDibujo(filas: string[]): Celda[] {
   return filas.flatMap((fila, y) =>
@@ -173,17 +262,10 @@ function numeral(n: number): Celda[] {
   return celdas
 }
 
-export function celdas(leccionId: number, palabra: number): Celda[] {
-  if (leccionId === NUMEROS && palabra < 19) return numeral(palabra + 1)
-  return desdeDibujo(DIBUJOS[leccionId] ?? DIBUJO_LIBRE)
+export function celdas(leccionId: string, modulo: number): Celda[] {
+  const { dibujo } = telaDe(leccionId)
+  return dibujo === 'numerales' ? numeral((modulo % 19) + 1) : desdeDibujo(DIBUJOS[dibujo])
 }
 
-/** Una faja mide unos 10 módulos, así que en lecciones cortas cada palabra teje más. */
-export function modulosPorPalabra(total: number): number {
-  return Math.max(1, Math.round(10 / total))
-}
-
-export function palabrasTejidas(total: number, avance?: Avance): number {
-  if (!avance) return 0
-  return avance.completada ? total : Math.min(avance.dominadas, total)
-}
+/** Una faja mide unos 10 módulos: con pocos tramos, cada uno teje más. */
+export const modulosPorTramo = (total: number) => Math.max(1, Math.round(10 / total))

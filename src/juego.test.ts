@@ -1,127 +1,114 @@
 import { describe, expect, it } from 'vitest'
-import { nuevaPartida, responder, saltar, siguiente, type Partida } from './juego'
-import type { Leccion, Palabra } from './lecciones'
+import { ejerciciosDe, lecciones, respuestaDe, type Ejercicio, type Practica } from './curso'
+import { nuevaPartida, responder, saltar, siguiente, VIDAS, type Partida } from './juego'
 
-const p = (kiche: string, espanol: string): Palabra => ({ kiche, espanol, fuente: 'prueba' })
-const dos: Leccion = { id: 1, titulo: 'Dos', palabras: [p('Jun', 'Uno'), p("Keb'", 'Dos')] }
-const una: Leccion = { id: 2, titulo: 'Una', palabras: [p('Saq', 'Blanco')] }
-const cinco: Leccion = {
-  id: 3,
-  titulo: 'Cinco',
-  palabras: ['a', 'b', 'c', 'd', 'e'].map((x) => p(x, x.toUpperCase())),
+const practica: Practica = {
+  id: 'prueba',
+  titulo: 'Prueba',
+  palabras: ['uno', 'dos', 'tres', 'cuatro', 'cinco'].map((n) => ({ kiche: `k-${n}`, espanol: n })),
 }
-const todas = [...dos.palabras, ...una.palabras, ...cinco.palabras]
+const mixta: Practica = {
+  id: 'mixta',
+  titulo: 'Mixta',
+  frases: [{ kiche: 'Le ajtij pa le tem.', espanol: 'El maestro en la silla.' }],
+  formas: [{ frase: 'Iwir ___ waral.', respuesta: 'xinopan', otras: ['xatopan', 'xopan', 'xojopan'], espanol: 'Ayer llegué aquí.' }],
+}
+const nueva = (p: Practica = practica) => nuevaPartida(ejerciciosDe(p))
+const actual = (p: Partida) => p.cola[0]!
+const acertar = (p: Partida) => siguiente(responder(p, respuestaDe(actual(p))))
+const fallar = (p: Partida) => siguiente(responder(p, 'otra cosa'))
 
-const correcta = (x: Partida) => x.cola[0]!.kiche
-const incorrecta = (x: Partida) => x.opciones.find((o) => o !== correcta(x))!
-const acertar = (x: Partida) => responder(x, correcta(x))
-const fallar = (x: Partida) => responder(x, incorrecta(x))
-const sig = (x: Partida) => siguiente(x, todas)
-
-describe('nuevaPartida', () => {
-  it('empieza con 3 vidas, 0 puntos y todas las palabras por preguntar', () => {
-    const x = nuevaPartida(cinco, todas)
-    expect(x).toMatchObject({ vidas: 3, puntos: 0, fase: 'pregunta', completada: false })
-    expect(x.cola).toHaveLength(5)
+describe('una partida', () => {
+  it('empieza con 3 vidas y todos los ejercicios pendientes', () => {
+    const p = nueva()
+    expect(p).toMatchObject({ vidas: VIDAS, puntos: 0, fase: 'pregunta', dominadas: [], completada: false })
+    expect(p.cola).toHaveLength(5)
   })
 
-  it.each([una, dos, cinco])('da 4 opciones distintas y una sola correcta ($titulo)', (leccion) => {
-    for (let i = 0; i < 50; i++) {
-      const x = nuevaPartida(leccion, todas)
-      expect(new Set(x.opciones).size).toBe(4)
-      expect(x.opciones.filter((o) => o === correcta(x))).toHaveLength(1)
+  it('acertar todo a la primera completa y da 10 puntos por ejercicio', () => {
+    let p = nueva()
+    while (p.fase !== 'fin') p = acertar(p)
+    expect(p).toMatchObject({ completada: true, puntos: 50, vidas: VIDAS, porRepasar: [] })
+    expect(p.dominadas).toHaveLength(5)
+  })
+
+  it('fallar quita una vida y manda el ejercicio al final, donde vale 5', () => {
+    let p = nueva()
+    const fallada = actual(p)
+    p = fallar(p)
+    expect(p.vidas).toBe(VIDAS - 1)
+    expect(p.cola.at(-1)).toBe(fallada)
+    while (p.fase !== 'fin') p = acertar(p)
+    expect(p).toMatchObject({ completada: true, puntos: 45, porRepasar: [fallada.id] })
+  })
+
+  it('termina sin completar al quedarse sin vidas', () => {
+    let p = acertar(nueva())
+    for (let i = 0; i < VIDAS; i++) p = fallar(p)
+    expect(p).toMatchObject({ fase: 'fin', vidas: 0, completada: false, puntos: 10 })
+  })
+
+  it('saltar no quita vida, pero el ejercicio vuelve y vale 5', () => {
+    let p = nueva()
+    const saltada = actual(p)
+    p = saltar(p)
+    expect(p).toMatchObject({ vidas: VIDAS, porRepasar: [saltada.id] })
+    expect(p.cola.at(-1)).toBe(saltada)
+  })
+
+  it('ignora respuestas repetidas y pasos fuera de turno', () => {
+    const p = responder(nueva(), 'otra cosa')
+    expect(responder(p, 'otra más')).toBe(p)
+    expect(saltar(p)).toBe(p)
+    const q = nueva()
+    expect(siguiente(q)).toBe(q)
+  })
+
+  it('cada pregunta tiene un turno distinto, aunque sea el mismo ejercicio', () => {
+    const p = nueva({ ...mixta, formas: [] })
+    expect(saltar(p).turno).not.toBe(p.turno)
+  })
+})
+
+describe('las opciones', () => {
+  const conTipo = (tipo: Ejercicio['tipo']) => {
+    let p = nueva(tipo === 'palabra' ? practica : mixta)
+    while (actual(p).tipo !== tipo) p = saltar(p)
+    return p
+  }
+
+  it('de una palabra: la correcta y 3 más, de la misma práctica', () => {
+    const p = conTipo('palabra')
+    expect(new Set(p.opciones).size).toBe(4)
+    expect(p.opciones).toContain(respuestaDe(actual(p)))
+    for (const o of p.opciones) expect(practica.palabras!.map((x) => x.kiche)).toContain(o)
+  })
+
+  it('de una forma: la correcta y las 3 escritas', () => {
+    expect(conTipo('forma').opciones.toSorted()).toEqual(['xatopan', 'xinopan', 'xojopan', 'xopan'])
+  })
+
+  it('de una frase: todas sus fichas, nunca ya ordenadas', () => {
+    for (const azar of [() => 0, () => 0.5, () => 0.999]) {
+      let p = nuevaPartida(ejerciciosDe({ ...mixta, formas: [] }), azar)
+      expect(p.opciones.toSorted()).toEqual('Le ajtij pa le tem.'.split(' ').toSorted())
+      expect(p.opciones.join(' ')).not.toBe('Le ajtij pa le tem.')
+      p = responder(p, 'Le ajtij pa le tem.')
+      expect(p.dominadas).toHaveLength(1)
     }
   })
 
-  it('prefiere distractores de la misma lección', () => {
-    const x = nuevaPartida(cinco, todas)
-    expect(x.opciones.every((o) => cinco.palabras.some((w) => w.kiche === o))).toBe(true)
-  })
-
-  it('no ofrece otra palabra que signifique lo mismo', () => {
-    const repetida = [...todas, p('Saqsaq', 'Blanco')]
-    for (let i = 0; i < 50; i++) {
-      expect(nuevaPartida(una, repetida).opciones).not.toContain('Saqsaq')
+  it('todas las prácticas del curso se pueden completar', () => {
+    for (const practica of lecciones.flatMap((l) => l.practicas)) {
+      let p = nueva(practica)
+      while (p.fase !== 'fin') {
+        const e = actual(p)
+        const correcta = respuestaDe(e)
+        if (e.tipo === 'frase') expect(p.opciones.toSorted()).toEqual(correcta.split(' ').toSorted())
+        else expect(p.opciones.filter((o) => o === correcta)).toHaveLength(1)
+        p = acertar(p)
+      }
+      expect(p.completada, practica.titulo).toBe(true)
     }
-  })
-})
-
-describe('responder', () => {
-  it('acertar al primer intento da 10 puntos y domina la palabra', () => {
-    const x = nuevaPartida(cinco, todas)
-    const y = acertar(x)
-    expect(y).toMatchObject({ puntos: 10, ganados: 10, vidas: 3, fase: 'respuesta' })
-    expect(y.dominadas).toEqual([correcta(x)])
-  })
-
-  it('fallar quita una vida, no da puntos y deja la palabra por repasar', () => {
-    const x = nuevaPartida(cinco, todas)
-    const y = fallar(x)
-    expect(y).toMatchObject({ puntos: 0, ganados: 0, vidas: 2, fase: 'respuesta' })
-    expect(y.porRepasar).toEqual([correcta(x)])
-    expect(y.dominadas).toEqual([])
-  })
-
-  it('un doble toque cuenta una sola vez', () => {
-    const x = fallar(nuevaPartida(cinco, todas))
-    expect(responder(x, correcta(x))).toBe(x)
-    expect(fallar(x)).toBe(x)
-  })
-
-  it('la palabra fallada vuelve después y entonces da 5 puntos', () => {
-    let x = nuevaPartida(dos, todas)
-    const fallada = correcta(x)
-    x = sig(fallar(x))
-    expect(correcta(x)).not.toBe(fallada)
-    x = sig(acertar(x))
-    expect(correcta(x)).toBe(fallada)
-    x = acertar(x)
-    expect(x).toMatchObject({ ganados: 5, puntos: 15 })
-  })
-})
-
-describe('final de la lección', () => {
-  it('termina completada al dominar todas las palabras', () => {
-    let x = nuevaPartida(cinco, todas)
-    for (let i = 0; i < 5; i++) x = sig(acertar(x))
-    expect(x).toMatchObject({ fase: 'fin', completada: true, puntos: 50 })
-  })
-
-  it('termina sin completar en la tercera falla, después de enseñar la respuesta', () => {
-    let x = nuevaPartida(cinco, todas)
-    x = sig(fallar(x))
-    x = sig(fallar(x))
-    x = fallar(x)
-    expect(x).toMatchObject({ vidas: 0, fase: 'respuesta' })
-    expect(sig(x)).toMatchObject({ fase: 'fin', completada: false })
-  })
-
-  it('siguiente no hace nada si todavía no se respondió', () => {
-    const x = nuevaPartida(cinco, todas)
-    expect(sig(x)).toBe(x)
-  })
-})
-
-describe('saltar', () => {
-  it('no quita vida, cuenta como intento y manda la palabra al final', () => {
-    let x = nuevaPartida(dos, todas)
-    const saltada = correcta(x)
-    x = saltar(x, todas)
-    expect(x).toMatchObject({ vidas: 3, puntos: 0, fase: 'pregunta' })
-    expect(x.porRepasar).toEqual([saltada])
-    x = sig(acertar(x))
-    expect(correcta(x)).toBe(saltada)
-    expect(acertar(x).ganados).toBe(5)
-  })
-
-  it('si solo queda una palabra, vuelve a salir', () => {
-    const x = saltar(nuevaPartida(una, todas), todas)
-    expect(correcta(x)).toBe('Saq')
-    expect(x.opciones).toHaveLength(4)
-  })
-
-  it('no hace nada mientras se muestra la respuesta', () => {
-    const x = acertar(nuevaPartida(cinco, todas))
-    expect(saltar(x, todas)).toBe(x)
   })
 })

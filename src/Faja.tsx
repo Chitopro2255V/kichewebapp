@@ -1,20 +1,20 @@
 import type { CSSProperties } from 'react'
-import { ALTO, ANCHO, celdas, hilos, modulosPorPalabra } from './tejido'
+import { ALTO, ANCHO, celdas, hilos, modulosPorTramo } from './tejido'
 
 const BORDE = 3
 const ALTO_TOTAL = ALTO + BORDE * 2
 
 type Props = {
-  leccionId: number
+  leccionId: string
   total: number
   tejidas: number
   /** Anima el último tramo, recién tejido. */
   animar?: boolean
 }
 
-/** Cada palabra aprendida teje un tramo; lo que falta se ve como dibujo sobre los hilos. */
+/** Cada ejercicio o práctica que dominas teje un tramo; lo que falta se ve como dibujo sobre los hilos. */
 export function Faja({ leccionId, total, tejidas, animar = false }: Props) {
-  const modulos = modulosPorPalabra(total)
+  const modulos = modulosPorTramo(total)
   const anchoTramo = modulos * ANCHO
   const { fondo, uno, dos } = hilos(leccionId)
 
@@ -26,11 +26,11 @@ export function Faja({ leccionId, total, tejidas, animar = false }: Props) {
       aria-hidden="true"
       style={{ '--fondo': fondo, '--uno': uno, '--dos': dos } as CSSProperties}
     >
-      {Array.from({ length: total }, (_, palabra) => {
-        const tejida = palabra < tejidas
-        const nueva = animar && palabra === tejidas - 1
+      {Array.from({ length: total }, (_, tramo) => {
+        const tejida = tramo < tejidas
+        const nueva = animar && tramo === tejidas - 1
         return (
-          <g key={palabra} transform={`translate(${palabra * anchoTramo} 0)`}>
+          <g key={tramo} transform={`translate(${tramo * anchoTramo} 0)`}>
             <g className={`tramo ${tejida ? 'tejido' : 'hilos'} ${nueva ? 'nuevo' : ''}`}>
               {tejida ? (
                 <>
@@ -44,7 +44,7 @@ export function Faja({ leccionId, total, tejidas, animar = false }: Props) {
                 ))
               )}
               {Array.from({ length: modulos }, (_, m) =>
-                celdas(leccionId, palabra).map((c) => (
+                celdas(leccionId, tramo * modulos + m).map((c) => (
                   <rect
                     key={`${m}-${c.x}-${c.y}`}
                     className={c.color === 1 ? 'uno' : 'dos'}

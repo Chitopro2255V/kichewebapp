@@ -1,0 +1,116 @@
+{
+  "id": "posesivos",
+  "nivel": 1,
+  "titulo": "Lo mío y lo tuyo",
+  "kiche": "Le echanik",
+  "fuente": "Nivel 1, lección 5",
+  "explicacion": [
+    "Para decir de quién es algo se cambia el principio de la palabra: *tz'i'* es perro y *nutz'i'*, mi perro.",
+    "Hay dos juegos. Uno va antes de consonante y el otro antes de vocal: *nutem*, mi silla, pero *wachoch*, mi casa. *Lal* y *alaq* van después de la palabra."
+  ],
+  "tablas": [
+    {
+      "titulo": "De quién es",
+      "columnas": ["", "Consonante: *tz'i'*, perro", "Vocal: *achoch*, casa"],
+      "filas": [
+        ["mi", "nutz'i'", "wachoch"],
+        ["tu", "atz'i'", "awachoch"],
+        ["de usted", "tz'i' lal", "achoch lal"],
+        ["de él o ella", "utz'i'", "rachoch"],
+        ["nuestro", "qatz'i'", "qachoch"],
+        ["de ustedes", "itz'i'", "iwachoch"],
+        ["de ustedes, con respeto", "tz'i' alaq", "achoch alaq"],
+        ["de ellos o ellas", "kitz'i'", "kachoch"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "cosas",
+      "titulo": "Cosas y animales",
+      "palabras": [
+        { "kiche": "Tem", "espanol": "Silla" },
+        { "kiche": "Ch'at", "espanol": "Cama" },
+        { "kiche": "Achoch", "espanol": "Casa" },
+        { "kiche": "Wuj", "espanol": "Libro, papel" },
+        { "kiche": "Alanxax", "espanol": "Naranja" },
+        { "kiche": "Kotz'i'j", "espanol": "Flor" },
+        { "kiche": "Aj", "espanol": "Elote" },
+        { "kiche": "Ak'", "espanol": "Gallina" },
+        { "kiche": "Tz'i'", "espanol": "Perro" }
+      ]
+    },
+    {
+      "id": "mas-cosas",
+      "titulo": "Más palabras",
+      "palabras": [
+        { "kiche": "Ixim", "espanol": "Maíz" },
+        { "kiche": "Imul", "espanol": "Conejo" },
+        { "kiche": "Aq", "espanol": "Cerdo" },
+        { "kiche": "Anab'", "espanol": "Hermana de un hombre" },
+        { "kiche": "Xajab'", "espanol": "Calzado, zapatos" },
+        { "kiche": "Tinamit", "espanol": "Pueblo, ciudad" },
+        { "kiche": "Chak", "espanol": "Trabajo" },
+        { "kiche": "Tz'ib'ab'al", "espanol": "Lápiz, lapicero" },
+        { "kiche": "Po't", "espanol": "Güipil" }
+      ]
+    },
+    {
+      "id": "mi-silla",
+      "titulo": "Mi silla, tu silla",
+      "palabras": [
+        { "kiche": "Nutem", "espanol": "Mi silla" },
+        { "kiche": "Atem", "espanol": "Tu silla" },
+        { "kiche": "Tem lal", "espanol": "La silla de usted" },
+        { "kiche": "Utem", "espanol": "La silla de él o ella" },
+        { "kiche": "Qatem", "espanol": "Nuestra silla" },
+        { "kiche": "Item", "espanol": "La silla de ustedes" },
+        { "kiche": "Kitem", "espanol": "La silla de ellos" }
+      ]
+    },
+    {
+      "id": "mi-casa",
+      "titulo": "Mi casa, tu casa",
+      "palabras": [
+        { "kiche": "Wachoch", "espanol": "Mi casa" },
+        { "kiche": "Awachoch", "espanol": "Tu casa" },
+        { "kiche": "Achoch lal", "espanol": "La casa de usted" },
+        { "kiche": "Rachoch", "espanol": "La casa de él o ella" },
+        { "kiche": "Qachoch", "espanol": "Nuestra casa" },
+        { "kiche": "Iwachoch", "espanol": "La casa de ustedes" },
+        { "kiche": "Kachoch", "espanol": "La casa de ellos" }
+      ]
+    },
+    {
+      "id": "nombres",
+      "titulo": "Cómo se llaman",
+      "frases": [
+        { "kiche": "Al Na' ub'i' le wanab'.", "espanol": "Mi hermana se llama Ana." },
+        { "kiche": "Nim le rachoch le wachi'l.", "espanol": "La casa de mi amigo es grande." },
+        { "kiche": "¿La warnaq le awati't pa le uch'at?", "espanol": "¿Tu abuela está dormida en su cama?" }
+      ],
+      "formas": [
+        { "frase": "¿Jas ___ at?", "respuesta": "ab'i'", "otras": ["nub'i'", "ub'i'", "kib'i'"], "espanol": "¿Cómo te llamas?", "pista": "tú" },
+        { "frase": "Al Ixkik ___ in.", "respuesta": "nub'i'", "otras": ["ab'i'", "ub'i'", "qab'i'"], "espanol": "Me llamo Ixkik.", "pista": "yo" },
+        { "frase": "¿Jas ___ le atat?", "respuesta": "ub'i'", "otras": ["ab'i'", "nub'i'", "kib'i'"], "espanol": "¿Cómo se llama tu papá?", "pista": "él" },
+        { "frase": "¿Jas ___ le awachi'l pa le tijob'al?", "respuesta": "kib'i'", "otras": ["ib'i'", "qab'i'", "nub'i'"], "espanol": "¿Cómo se llaman tus amigos de la escuela?", "pista": "ellos" },
+        { "frase": "¿Jas ub'i' le ___?", "respuesta": "atz'i'", "otras": ["nutz'i'", "itz'i'", "qatz'i'"], "espanol": "¿Cómo se llama tu perro?", "pista": "tú" }
+      ]
+    },
+    {
+      "id": "amigos",
+      "titulo": "Amigos",
+      "frases": [
+        { "kiche": "Na e wachi'l taj e'are'.", "espanol": "Ellos no son mis amigos." },
+        { "kiche": "¿La ix wachi'l pa le tijob'al?", "espanol": "¿Son ustedes mis compañeros en la escuela?" },
+        { "kiche": "Je', oj awachi'l pa le tijob'al.", "espanol": "Sí, somos tus compañeros en la escuela." }
+      ],
+      "formas": [
+        { "frase": "¿La at ___?", "respuesta": "wachi'l", "otras": ["awachi'l", "rachi'l", "qachi'l"], "espanol": "¿Eres mi amigo?" },
+        { "frase": "Je' in ___.", "respuesta": "awachi'l", "otras": ["wachi'l", "iwachi'l", "rachi'l"], "espanol": "Sí, soy tu amigo." },
+        { "frase": "¿La oj ___?", "respuesta": "iwachi'l", "otras": ["qachi'l", "wachi'l", "kachi'l"], "espanol": "¿Somos amigos de ustedes?" },
+        { "frase": "Je' ix ___.", "respuesta": "qachi'l", "otras": ["iwachi'l", "awachi'l", "kachi'l"], "espanol": "Sí, ustedes son nuestros amigos." }
+      ]
+    }
+  ]
+}
