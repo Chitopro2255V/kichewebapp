@@ -32,7 +32,7 @@ completo es de sus autores.
 Las traducciones de las frases de los niveles 1 a 3 todavía no las revisa una persona que
 hable k'iche'. Si lo hablas y encuentras un error, la lista está en
 [`docs/por-revisar.md`](docs/por-revisar.md) y puedes avisar en
-[Issues](https://github.com/Chitopro2255V/kichewebapp/issues).
+[Issues](https://github.com/Chitopro2255V/aprendekiche/issues).
 
 ## Editar las lecciones
 
