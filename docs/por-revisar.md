@@ -1,18 +1,51 @@
 # Por revisar
 
-Lista para una persona que hable k'iche'. El k'iche' de las lecciones está tomado del curso; lo que
-falta confirmar es sobre todo el español. Para corregir algo, se edita su línea en `src/curso/` o en
-`src/diccionario.json`.
+Lista para una persona que hable k'iche'. El k'iche' de las lecciones 1 a 15 está tomado del curso; lo
+que falta confirmar es sobre todo el español. Las lecciones 16 a 21 salen del *Vocabulario K'iche'* de la
+Academia de Lenguas Mayas de Guatemala (ALMG, 3.ª edición, 2010), que ya trae sus traducciones. Para
+corregir algo, se edita su línea en `src/curso/` o en `src/diccionario.json`.
 
 ## Palabras sin traducción
 
-Estas 23 palabras salen en listas del curso, pero sus glosarios no las traducen. Por eso no se
-enseñan sueltas. ¿Qué significan?
+Estas 13 palabras salen en listas del curso, pero no las traducen sus glosarios ni el vocabulario de la
+ALMG. Por eso no se enseñan sueltas. ¿Qué significan?
 
-- **Adjetivos (nivel 2, lección 2):** malka'n, ch'u'j, ch'e'r, achixom, petz', ko'lik, poqon, tzatzoj, meq'moj
-- **Verbos (nivel 3, 2ª edición):** b'isonik, b'inik, pixk'anik, q'ilonik, alaxik
+- **Adjetivos (nivel 2, lección 2):** achixom, petz', tzatzoj, meq'moj
+- **Verbos (nivel 3, 2ª edición):** q'ilonik, alaxik
 - **Posturas (nivel 3, 2ª edición):** ch'aqi'k, matzi'k
-- **Verbos con objeto (nivel 3):** k'etik, q'olik, nak'ik, biqik, muqik, wokik, kemik
+- **Verbos con objeto (nivel 3):** q'olik, nak'ik, biqik, wokik, kemik
+
+Otras 10 sí están en el vocabulario de la ALMG, y así quedaron en el diccionario. ¿Quieren decir lo mismo
+en el curso?
+
+| K'iche' | Español |
+|---|---|
+| Malka'n | Viuda |
+| Ch'u'j | Bravo |
+| Ch'e'r | Chillón |
+| Ko'lik | Corto |
+| Poqon | Picante |
+| B'isonik | Entristecer |
+| B'inik | Caminar |
+| Pixk'anik | Brincar |
+| K'etik | Desgranar |
+| Muqik | Enterrar |
+
+## Palabras en que las fuentes no coinciden
+
+El sitio usa lo que dice el curso. ¿Cuál es la correcta, o lo son las dos?
+
+| K'iche' | En el curso | En el vocabulario de la ALMG |
+|---|---|---|
+| Ch'ek | Muslo | Rodilla |
+| A' | Muslo | Pierna |
+| Sak'aj | Chispudo, listo | Madrugador |
+| B'aqb'oj | Delgado | Término medio |
+| Chakalik | Estacionado (un carro) | Agachado |
+| K'ok' | Sabroso | Fragante, aromático |
+| Q'uma'rkaj | Santa Cruz del Quiché | Ciudad de Utatlán |
+
+Por esa duda, *ch'ek* y *a'* no se practican en la lección del cuerpo.
 
 ## Erratas del glosario que se corrigieron
 
@@ -32,9 +65,33 @@ enseñan sueltas. ¿Qué significan?
 | T'ij: carne de | Ti'j: carne de |
 | Xutuxik: depreciar, rechazar | Xutuxik: despreciar, rechazar |
 
-Además, el glosario escribe *Chi uwi le che'* y la lección, *Chi uwi' le che'*. ¿Cuál es la correcta?
+Además, el glosario escribe *Chi uwi le che'* y la lección, *Chi uwi' le che'*. El sitio usa *uwi'*, como casi
+siempre el vocabulario de la ALMG.
 
-## Traducciones propias
+## Vocabulario por temas (lecciones 16 a 21)
+
+Las palabras y las frases son del vocabulario de la ALMG. Son nuestras las explicaciones y las tablas. Hay
+que confirmar:
+
+- **El orden de los 20 días del calendario.** El vocabulario los nombra, pero no los pone en orden, y no
+  trae *Tz'ikin*.
+- **Estas formas,** que armamos siguiendo las tablas del curso: *awak'*, *qak'* (gallina); *qakej*
+  (caballo); *kaqumuj*, *kaqaqumuj* (beber); *nukami'x*, *ukami'x*, *qakami'x* (camisa); *asi'*, *usi'*
+  (leña); *qatz'yaq* (ropa). Las opciones incorrectas de algunos ejercicios se armaron igual.
+
+En estas frases cambiamos la traducción del libro:
+
+| K'iche' | En el libro | En el sitio |
+|---|---|---|
+| Kq'axow ri uq'ab' ri ne'. | El bebé le duele las manos. | Al bebé le duelen las manos. |
+| Ri q'uq' are jun je'l chikop. | El quetzal es una ave hermoso. | El quetzal es un ave hermosa. |
+| Kamik uj k'o kajib' Ajmaq pa ri Mayab' Cholq'ij. | Hoy es día cuatro Ajmak en el Calendario Maya. | Hoy es día cuatro Ajmaq en el calendario maya. |
+| Ri q'ij lajuj Kawuq xq'axik. | El día diez Kawuq del Calendario Maya ya pasó. | El día diez Kawuq ya pasó. |
+| Pa waqib' K'at katintojo. | Te pagaré, para el día seis K'at. | Te pagaré el día seis K'at. |
+| Ri Oxlajuj Keme petinaq. | El día ocho Keme se aproxima. | El día trece Keme se aproxima. |
+| Ri Oxlajuj Kej, nimaq'ij pa ri nutinamit. | El día trece Kej, es día de fiesta de mi pueblo. | El día trece Kej es día de fiesta en mi pueblo. |
+
+## Traducciones propias (lecciones 1 a 15)
 
 El curso trae estas frases solo en k'iche' o en tablas. La traducción al español es nuestra. También
 son nuestras las explicaciones de cada lección y la traducción de los mandatos (*chatatinoq*, báñate)

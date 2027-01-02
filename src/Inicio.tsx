@@ -61,12 +61,13 @@ export function Inicio({ progreso, alBorrar }: Props) {
       <footer>
         {empezo && <Borrar alBorrar={alBorrar} />}
         <p>
-          Lecciones basadas en el curso <Kiche>Reta'maxik le K'iche' Mayab' Ch'ab'al</Kiche> y sus glosarios, de
-          donde salen también las {diccionario.length.toLocaleString('es-GT')} entradas del diccionario.
+          Lecciones basadas en el curso <Kiche>Reta'maxik le K'iche' Mayab' Ch'ab'al</Kiche> y en el Vocabulario
+          K’iche’ de la Academia de Lenguas Mayas de Guatemala. De ahí salen también las{' '}
+          {diccionario.length.toLocaleString('es-GT')} entradas del diccionario.
         </p>
         <p>
-          Las traducciones de las frases todavía no las revisa una persona que hable k’iche’. La forma de decir las
-          cosas cambia según la región.
+          Las traducciones de las frases de los niveles 1 a 3 todavía no las revisa una persona que hable k’iche’.
+          La forma de decir las cosas cambia según la región.
         </p>
         <p className="credito">
           Desarrollado por <a href="https://github.com/Chitopro2255V">Mario Echeverría</a>

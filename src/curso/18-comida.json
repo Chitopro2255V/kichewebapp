@@ -1,0 +1,102 @@
+{
+  "id": "comida",
+  "nivel": 4,
+  "titulo": "La comida",
+  "kiche": "Ri wa",
+  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "explicacion": [
+    "*Ktijow* quiere decir «se come» y *je'l ktijow*, que es rico: *Je'l ktijow ri kar*, el pescado es rico.",
+    "Para lo que se bebe hay otro verbo: *Kinqumuj ri nujoch'*, estoy bebiendo mi atol."
+  ],
+  "tablas": [
+    {
+      "titulo": "Comer y beber",
+      "columnas": ["", "comer", "beber"],
+      "filas": [
+        ["yo", "kintij", "kinqumuj"],
+        ["tú", "katij", "kaqumuj"],
+        ["él o ella", "kutij", "kuqumuj"],
+        ["nosotros", "kaqatij", "kaqaqumuj"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "cocina",
+      "titulo": "En la cocina",
+      "palabras": [
+        { "kiche": "Ja'", "espanol": "Agua" },
+        { "kiche": "Ik", "espanol": "Chile" },
+        { "kiche": "Saqmo'l", "espanol": "Huevo" },
+        { "kiche": "Joch'", "espanol": "Atol" },
+        { "kiche": "Sub'", "espanol": "Tamalito" },
+        { "kiche": "Kab'", "espanol": "Panela" },
+        { "kiche": "Asukal", "espanol": "Azúcar" },
+        { "kiche": "Axux", "espanol": "Ajo" },
+        { "kiche": "Kulanto", "espanol": "Cilantro" },
+        { "kiche": "Wotz'otz'", "espanol": "Tostada" }
+      ]
+    },
+    {
+      "id": "frutas",
+      "titulo": "Las frutas",
+      "palabras": [
+        { "kiche": "Ankane'y", "espanol": "Banano" },
+        { "kiche": "Saq'ul", "espanol": "Plátano" },
+        { "kiche": "Mansa'n", "espanol": "Manzana" },
+        { "kiche": "Matzati'", "espanol": "Piña" },
+        { "kiche": "Oj", "espanol": "Aguacate" },
+        { "kiche": "Tulul", "espanol": "Zapote" },
+        { "kiche": "K'awex", "espanol": "Anona" },
+        { "kiche": "Q'inom", "espanol": "Jocote" }
+      ]
+    },
+    {
+      "id": "siembra",
+      "titulo": "Lo que se siembra",
+      "palabras": [
+        { "kiche": "Jal", "espanol": "Mazorca" },
+        { "kiche": "Saqwach", "espanol": "Papa" },
+        { "kiche": "Is", "espanol": "Camote" },
+        { "kiche": "Tz'in", "espanol": "Yuca" },
+        { "kiche": "Mukun", "espanol": "Ayote" },
+        { "kiche": "Triko", "espanol": "Trigo" },
+        { "kiche": "Peq", "espanol": "Cacao" },
+        { "kiche": "Ajij", "espanol": "Caña de azúcar" },
+        { "kiche": "Imu't", "espanol": "Hierba mora" }
+      ]
+    },
+    {
+      "id": "a-que-sabe",
+      "titulo": "¿A qué sabe?",
+      "frases": [
+        { "kiche": "Ki' ri kab'.", "espanol": "La panela es dulce." },
+        { "kiche": "Miq'in ri lej.", "espanol": "La tortilla está caliente." },
+        { "kiche": "Q'ayinaq ri ankane'y.", "espanol": "El banano está podrido." },
+        { "kiche": "Sib'alaj ch'am ri matzati'.", "espanol": "La piña es muy ácida." },
+        { "kiche": "Je'l ktijow ri aj.", "espanol": "Es delicioso comer elotes." },
+        { "kiche": "Ri sikil ktijow ruk' ik.", "espanol": "La pepita de ayote se come con chile." }
+      ],
+      "formas": [
+        { "frase": "___ ri ik.", "respuesta": "Poqon", "otras": ["Ki'", "Ch'am", "Miq'in"], "espanol": "El chile es picante." },
+        { "frase": "Ri ___ man poqon taj.", "respuesta": "kaxla'n ik", "otras": ["ch'o'l ik", "chaqi'j ik", "saqwach"], "espanol": "El chile pimiento no es picante." },
+        { "frase": "Ri ___ ki' katijowik.", "respuesta": "k'awex", "otras": ["matzati'", "tulul", "saq'ul"], "espanol": "La anona es dulce para comer." }
+      ]
+    },
+    {
+      "id": "comer-beber",
+      "titulo": "Comer y beber",
+      "frases": [
+        { "kiche": "Kakitij alanxax ri winaq.", "espanol": "La gente come naranjas." },
+        { "kiche": "Paqal rajil le pix kamik.", "espanol": "Ahora está caro el tomate." },
+        { "kiche": "Chaq' chik ri wa.", "espanol": "Ya se coció la comida." }
+      ],
+      "formas": [
+        { "frase": "___ mukun iwir.", "respuesta": "Xintij", "otras": ["Xatij", "Xutij", "Xqatij"], "espanol": "Ayer comí ayote.", "pista": "yo, comer" },
+        { "frase": "___ ixim ri ak'.", "respuesta": "Kutij", "otras": ["Kintij", "Katij", "Kaqatij"], "espanol": "El pollo está comiendo maíz.", "pista": "él o ella, comer" },
+        { "frase": "___ ri nujoch'.", "respuesta": "Kinqumuj", "otras": ["Kaqumuj", "Kuqumuj", "Kaqaqumuj"], "espanol": "Estoy bebiendo mi atol.", "pista": "yo, beber" },
+        { "frase": "Kinqumuj ri ___.", "respuesta": "nujoch'", "otras": ["ajoch'", "ujoch'", "qajoch'"], "espanol": "Estoy bebiendo mi atol.", "pista": "yo" }
+      ]
+    }
+  ]
+}

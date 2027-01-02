@@ -11,9 +11,11 @@ Funciona en el celular y en la computadora, sin registrarse.
 
 - **15 lecciones en 3 niveles**, desde los saludos hasta los verbos, cada una con una
   explicación corta y sus tablas.
-- **600 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
+- **6 lecciones de vocabulario por temas**: el cuerpo, los animales, la comida, la casa y
+  la ropa, la naturaleza y los días del calendario maya.
+- **Más de 850 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
   completar la forma correcta.
-- **Un diccionario** de más de 1,000 entradas que busca en k'iche' y en español.
+- **Un diccionario** de 1,200 entradas que busca en k'iche' y en español.
 - **Una faja por lección**, inspirada en los tejidos mayas. Cada práctica completa teje
   un tramo.
 
@@ -21,19 +23,22 @@ El avance se guarda en el navegador de cada persona. No hay cuentas ni servidor.
 
 ## De dónde sale el contenido
 
-Las lecciones siguen el curso *Reta'maxik le K'iche' Mayab' Ch'ab'al*. El diccionario
-sale de sus dos glosarios. Aquí solo hay vocabulario, tablas y frases cortas de
-ejemplo; el material completo es de sus autores.
+Los niveles 1 a 3 siguen el curso *Reta'maxik le K'iche' Mayab' Ch'ab'al*. El vocabulario
+por temas sale del *Vocabulario K'iche'* de la Academia de Lenguas Mayas de Guatemala
+(3.ª edición, 2010). El diccionario reúne los dos glosarios del curso y las palabras de
+esos temas. Aquí solo hay vocabulario, tablas y frases cortas de ejemplo; el material
+completo es de sus autores.
 
-Las traducciones de las frases todavía no las revisa una persona que hable k'iche'. Si
-lo hablas y encuentras un error, la lista está en
+Las traducciones de las frases de los niveles 1 a 3 todavía no las revisa una persona que
+hable k'iche'. Si lo hablas y encuentras un error, la lista está en
 [`docs/por-revisar.md`](docs/por-revisar.md) y puedes avisar en
 [Issues](https://github.com/Chitopro2255V/kichewebapp/issues).
 
 ## Editar las lecciones
 
 Hay un archivo por lección en [`src/curso/`](src/curso). El número con que empieza el
-nombre da el orden. Cada ejercicio va en una línea, en una de estas tres listas:
+nombre da el orden. `nivel` dice en qué grupo aparece: del 1 al 3, o 4 para los temas.
+Cada ejercicio va en una línea, en una de estas tres listas:
 
 ```json
 "palabras": [{ "kiche": "Tz'i'", "espanol": "Perro" }],

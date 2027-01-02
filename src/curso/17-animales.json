@@ -1,0 +1,113 @@
+{
+  "id": "animales",
+  "nivel": 4,
+  "titulo": "Los animales",
+  "kiche": "Ri awaj",
+  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "explicacion": [
+    "Para decir de qué color es un animal se usa *rij*, «su espalda»: *Saq rij ri chij*, el chivo es de color blanco.",
+    "*Tajin* antes del verbo dice que algo está pasando ahora: *Tajin kewa' ri imul*, los conejos están comiendo. En el curso se escribe *katajin*."
+  ],
+  "tablas": [
+    {
+      "titulo": "Mi animal, tu animal",
+      "columnas": ["", "caballo", "gallina", "perro"],
+      "filas": [
+        ["mi", "nukej", "wak'", "nutz'i'"],
+        ["tu", "akej", "awak'", "atz'i'"],
+        ["su", "ukej", "rak'", "utz'i'"],
+        ["nuestro", "qakej", "qak'", "qatz'i'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "en-casa",
+      "titulo": "Cerca de la casa",
+      "palabras": [
+        { "kiche": "Ch'iw", "espanol": "Pollito" },
+        { "kiche": "Patax", "espanol": "Pato" },
+        { "kiche": "No's", "espanol": "Pavo, chompipe" },
+        { "kiche": "K'isik'", "espanol": "Cabra" },
+        { "kiche": "B'ur", "espanol": "Burro" },
+        { "kiche": "Ati't kej", "espanol": "Yegua" },
+        { "kiche": "Plamux", "espanol": "Paloma" },
+        { "kiche": "Ch'o", "espanol": "Ratón" }
+      ]
+    },
+    {
+      "id": "en-el-monte",
+      "titulo": "En el monte",
+      "palabras": [
+        { "kiche": "B'alam", "espanol": "Tigre" },
+        { "kiche": "Koj", "espanol": "León" },
+        { "kiche": "Utiw", "espanol": "Coyote" },
+        { "kiche": "Par", "espanol": "Zorro" },
+        { "kiche": "Ib'oy", "espanol": "Armadillo" },
+        { "kiche": "Yak", "espanol": "Gato de monte" },
+        { "kiche": "Sotz'", "espanol": "Murciélago" },
+        { "kiche": "Awaj", "espanol": "Animal" }
+      ]
+    },
+    {
+      "id": "aves",
+      "titulo": "Las aves",
+      "palabras": [
+        { "kiche": "Q'uq'", "espanol": "Quetzal" },
+        { "kiche": "Tz'unun", "espanol": "Colibrí" },
+        { "kiche": "Xik", "espanol": "Gavilán" },
+        { "kiche": "Tukur", "espanol": "Tecolote" },
+        { "kiche": "K'uch", "espanol": "Zopilote" },
+        { "kiche": "Ch'ok", "espanol": "Zanate" },
+        { "kiche": "Tuktuk", "espanol": "Pájaro carpintero" },
+        { "kiche": "Tukumux", "espanol": "Torcaza" }
+      ]
+    },
+    {
+      "id": "insectos",
+      "titulo": "Los insectos",
+      "palabras": [
+        { "kiche": "Am", "espanol": "Araña" },
+        { "kiche": "Sanik", "espanol": "Hormiga" },
+        { "kiche": "Amolo", "espanol": "Mosca" },
+        { "kiche": "Wonon", "espanol": "Abeja" },
+        { "kiche": "Pepe", "espanol": "Mariposa" },
+        { "kiche": "K'iyaq", "espanol": "Pulga" },
+        { "kiche": "Lol", "espanol": "Grillo" },
+        { "kiche": "Xa'n", "espanol": "Zancudo" }
+      ]
+    },
+    {
+      "id": "agua-suelo",
+      "titulo": "Del agua y del suelo",
+      "palabras": [
+        { "kiche": "Kar", "espanol": "Pez" },
+        { "kiche": "Top", "espanol": "Cangrejo" },
+        { "kiche": "Ixtutz'", "espanol": "Rana" },
+        { "kiche": "Ixpaq", "espanol": "Sapo" },
+        { "kiche": "Kok", "espanol": "Tortuga" },
+        { "kiche": "Kumatz", "espanol": "Culebra" },
+        { "kiche": "Ixpa'ch", "espanol": "Lagartija" }
+      ]
+    },
+    {
+      "id": "que-hacen",
+      "titulo": "¿Qué hacen?",
+      "frases": [
+        { "kiche": "Kb'ixon ri lol.", "espanol": "El grillo canta." },
+        { "kiche": "Chom ri aq.", "espanol": "El marrano es gordo." },
+        { "kiche": "Saq rij ri chij.", "espanol": "El chivo es de color blanco." },
+        { "kiche": "Tajin kewa' ri imul.", "espanol": "Los conejos están comiendo." },
+        { "kiche": "Ri tz'i' k'o uk'iyaq.", "espanol": "El perro tiene pulgas." },
+        { "kiche": "Ri ak' kusik'ij ri ch'iw.", "espanol": "La gallina llama al pollito." },
+        { "kiche": "Ri q'uq' are jun je'l chikop.", "espanol": "El quetzal es un ave hermosa." }
+      ],
+      "formas": [
+        { "frase": "K'o oxib' ___.", "respuesta": "nukok", "otras": ["akok", "ukok", "qakok"], "espanol": "Tengo tres tortugas.", "pista": "yo" },
+        { "frase": "Saq rij ri ___.", "respuesta": "nukej", "otras": ["akej", "ukej", "qakej"], "espanol": "Mi caballo es de color blanco.", "pista": "yo" },
+        { "frase": "Ri ___ xutij b'i jun ak'.", "respuesta": "utiw", "otras": ["kumatz", "sotz'", "tukur"], "espanol": "El coyote se comió un pollo." },
+        { "frase": "Xanimaj b'ik ri ___.", "respuesta": "kuk", "otras": ["imul", "ch'o", "k'oy"], "espanol": "La ardilla se escapó." }
+      ]
+    }
+  ]
+}

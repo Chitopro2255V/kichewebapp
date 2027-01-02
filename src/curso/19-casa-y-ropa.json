@@ -1,0 +1,105 @@
+{
+  "id": "casa-y-ropa",
+  "nivel": 4,
+  "titulo": "La casa y la ropa",
+  "kiche": "Ri ja, ri atz'yaq",
+  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "explicacion": [
+    "Muchas herramientas terminan en *-b'al* y su nombre dice para qué sirven: *mesik* es barrer y *mesab'al*, escoba.",
+    "La puerta es *uchi' ja*, «la boca de la casa»: *chi'* es boca y *ja*, casa. Casa también se dice *achoch*, sobre todo para decir de quién es: *wachoch*, mi casa."
+  ],
+  "tablas": [
+    {
+      "titulo": "Mi camisa, tu camisa",
+      "columnas": ["", "camisa", "leña", "ropa"],
+      "filas": [
+        ["mi", "nukami'x", "nusi'", "watz'yaq"],
+        ["tu", "akami'x", "asi'", "awatz'yaq"],
+        ["su", "ukami'x", "usi'", "ratz'yaq"],
+        ["nuestro o nuestra", "qakami'x", "qasi'", "qatz'yaq"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "casa",
+      "titulo": "La casa",
+      "palabras": [
+        { "kiche": "Ja", "espanol": "Casa" },
+        { "kiche": "Uchi' ja", "espanol": "Puerta" },
+        { "kiche": "Uwach ja", "espanol": "Patio" },
+        { "kiche": "Xan", "espanol": "Adobe" },
+        { "kiche": "Xot", "espanol": "Teja, comal" },
+        { "kiche": "Tuj", "espanol": "Temascal" },
+        { "kiche": "Lawe", "espanol": "Llave" },
+        { "kiche": "Q'a'm", "espanol": "Escalera" },
+        { "kiche": "Mexa", "espanol": "Mesa" }
+      ]
+    },
+    {
+      "id": "cosas-cocina",
+      "titulo": "Junto al fuego",
+      "palabras": [
+        { "kiche": "Q'aq'", "espanol": "Fuego" },
+        { "kiche": "Si'", "espanol": "Leña" },
+        { "kiche": "B'o'j", "espanol": "Olla de barro" },
+        { "kiche": "Xa'r", "espanol": "Jarro" },
+        { "kiche": "Q'eb'al", "espanol": "Tinaja" },
+        { "kiche": "Ka'", "espanol": "Piedra de moler" },
+        { "kiche": "Pak'", "espanol": "Cucharón" },
+        { "kiche": "Laq", "espanol": "Plato" },
+        { "kiche": "Xu'k", "espanol": "Canasta" }
+      ]
+    },
+    {
+      "id": "ropa",
+      "titulo": "La ropa",
+      "palabras": [
+        { "kiche": "Pas", "espanol": "Faja" },
+        { "kiche": "Pera'j", "espanol": "Perraje" },
+        { "kiche": "Su't", "espanol": "Servilleta" },
+        { "kiche": "Kami'x", "espanol": "Camisa" },
+        { "kiche": "Chachal", "espanol": "Collar" },
+        { "kiche": "Mopq'ab'", "espanol": "Anillo" },
+        { "kiche": "Pach'ub'al", "espanol": "Listón" },
+        { "kiche": "K'ul", "espanol": "Chamarra" },
+        { "kiche": "Chim", "espanol": "Morral" }
+      ]
+    },
+    {
+      "id": "herramientas",
+      "titulo": "Las herramientas",
+      "palabras": [
+        { "kiche": "Choyib'al", "espanol": "Machete" },
+        { "kiche": "Asaron", "espanol": "Azadón" },
+        { "kiche": "B'ajib'al", "espanol": "Martillo" },
+        { "kiche": "Ikaj", "espanol": "Hacha" },
+        { "kiche": "B'aq", "espanol": "Aguja" },
+        { "kiche": "B'atz'", "espanol": "Hilo" },
+        { "kiche": "Kolob'", "espanol": "Lazo" },
+        { "kiche": "Patan", "espanol": "Mecapal" },
+        { "kiche": "K'at", "espanol": "Red" },
+        { "kiche": "Pop", "espanol": "Petate" }
+      ]
+    },
+    {
+      "id": "nuevo-viejo",
+      "titulo": "Nuevo, viejo, de quién",
+      "frases": [
+        { "kiche": "Nim ri ja.", "espanol": "La casa es grande." },
+        { "kiche": "Miq'in ri k'ul.", "espanol": "La chamarra es caliente." },
+        { "kiche": "Wech ri kem.", "espanol": "El tejido es mío." },
+        { "kiche": "Al ri chakach.", "espanol": "El canasto pesa mucho." },
+        { "kiche": "Xub'an k'ax ri mexa.", "espanol": "Se arruinó la mesa." },
+        { "kiche": "Xinloq' jun k'ak' patan.", "espanol": "Me compré un mecapal nuevo." }
+      ],
+      "formas": [
+        { "frase": "K'ak' ri ___.", "respuesta": "akami'x", "otras": ["nukami'x", "ukami'x", "qakami'x"], "espanol": "Tu camisa es nueva.", "pista": "tú" },
+        { "frase": "Q'e'l chik ri ___.", "respuesta": "alaq", "otras": ["nulaq", "ulaq", "qalaq"], "espanol": "Tu plato ya está viejo.", "pista": "tú" },
+        { "frase": "Xk'is ri ___.", "respuesta": "nusi'", "otras": ["asi'", "usi'", "qasi'"], "espanol": "Se terminó mi leña.", "pista": "yo" },
+        { "frase": "Naj k'o wi ri ___.", "respuesta": "qachoch", "otras": ["wachoch", "awachoch", "rachoch"], "espanol": "Nuestra casa está lejos.", "pista": "nosotros" },
+        { "frase": "K'ak' ri ___ ri ali.", "respuesta": "upo't", "otras": ["nupo't", "apo't", "qapo't"], "espanol": "El güipil de la niña es nuevo.", "pista": "él o ella" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "naturaleza",
+  "nivel": 4,
+  "titulo": "La naturaleza",
+  "kiche": "Ri kaj, ri ulew",
+  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "explicacion": [
+    "*Q'alaj* es el invierno y *saq'ij*, el verano. En Guatemala el invierno es la época de lluvia, no la de frío.",
+    "El lugar se dice con partes del cuerpo: *chi uwach*, en la cara de; *chi uchi'*, en la boca o a la orilla de; *chi upam*, en el estómago o dentro de."
+  ],
+  "tablas": [
+    {
+      "titulo": "Dónde está",
+      "columnas": ["", "k'iche'"],
+      "filas": [
+        ["en el cielo", "chi uwach ri kaj"],
+        ["dentro de la cueva", "chi upam ri pek"],
+        ["a la orilla del lago", "chi uchi' ri cho"],
+        ["en el lago", "pa ri cho"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "cielo",
+      "titulo": "El cielo y el tiempo",
+      "palabras": [
+        { "kiche": "Kaj", "espanol": "Cielo" },
+        { "kiche": "Kaqulja", "espanol": "Rayo, trueno" },
+        { "kiche": "Kaypa'", "espanol": "Relámpago" },
+        { "kiche": "Saqb'ach", "espanol": "Granizo" },
+        { "kiche": "Raxq'ab'", "espanol": "Rocío" },
+        { "kiche": "Japalik sutz'", "espanol": "Neblina" },
+        { "kiche": "Tew", "espanol": "Frío" },
+        { "kiche": "Mu'j", "espanol": "Sombra" },
+        { "kiche": "Q'alaj", "espanol": "Invierno" },
+        { "kiche": "Saq'ij", "espanol": "Verano" }
+      ]
+    },
+    {
+      "id": "tierra",
+      "titulo": "La tierra",
+      "palabras": [
+        { "kiche": "Ab'aj", "espanol": "Piedra" },
+        { "kiche": "Xkanul", "espanol": "Volcán" },
+        { "kiche": "K'iche'laj", "espanol": "Bosque" },
+        { "kiche": "Siwan", "espanol": "Barranco" },
+        { "kiche": "Pek", "espanol": "Cueva" },
+        { "kiche": "Taq'aj", "espanol": "Costa, llano" },
+        { "kiche": "Sanyeb'", "espanol": "Arena del río" },
+        { "kiche": "Xaq'o'l", "espanol": "Lodo" },
+        { "kiche": "B'e", "espanol": "Camino" },
+        { "kiche": "Kab'raqan", "espanol": "Temblor" }
+      ]
+    },
+    {
+      "id": "plantas",
+      "titulo": "Árboles y plantas",
+      "palabras": [
+        { "kiche": "Chaj", "espanol": "Pino" },
+        { "kiche": "K'isis", "espanol": "Ciprés" },
+        { "kiche": "Lemob'", "espanol": "Aliso" },
+        { "kiche": "Uxaq", "espanol": "Hoja" },
+        { "kiche": "Rab'", "espanol": "Raíz" },
+        { "kiche": "Uq'ab' che'", "espanol": "Rama" },
+        { "kiche": "Ija'", "espanol": "Semilla" },
+        { "kiche": "Q'ayes", "espanol": "Monte, zacate" }
+      ]
+    },
+    {
+      "id": "como-esta",
+      "titulo": "¿Cómo está el día?",
+      "frases": [
+        { "kiche": "Xumaj ri jab'.", "espanol": "Comenzó a llover." },
+        { "kiche": "Petinaq ri q'alaj.", "espanol": "Se aproxima el invierno." },
+        { "kiche": "Sib'alaj nim ri ab'aj.", "espanol": "La piedra es muy grande." },
+        { "kiche": "Latz' uwach ri b'e.", "espanol": "El camino es angosto." },
+        { "kiche": "Nim ri k'isis.", "espanol": "El ciprés es grande." },
+        { "kiche": "Choma'q' ri ija'.", "espanol": "Las semillas son grandes." },
+        { "kiche": "Kk'at ri si' pa ri q'aq'.", "espanol": "La leña se quema en el fuego." }
+      ],
+      "formas": [
+        { "frase": "Kajuluw ri ___ chaq'ab'.", "respuesta": "ch'umil", "otras": ["sutz'", "kaqulja", "q'ij"], "espanol": "Las estrellas brillan por las noches." },
+        { "frase": "Naj k'o wi ri ___.", "respuesta": "juyub'", "otras": ["cho", "siwan", "pek"], "espanol": "El cerro está lejos." },
+        { "frase": "Pa ___ sib'alaj k'ajulew.", "respuesta": "saq'ij", "otras": ["q'alaj", "k'iche'laj", "siwan"], "espanol": "En verano hay mucho polvo." }
+      ]
+    },
+    {
+      "id": "donde",
+      "titulo": "¿Dónde?",
+      "formas": [
+        { "frase": "K'o ch'umil ___ ri kaj.", "respuesta": "chi uwach", "otras": ["chi upam", "chi uchi'", "chi uxe'"], "espanol": "Hay estrellas en el cielo." },
+        { "frase": "___ ri pek k'o ja'.", "respuesta": "Chi upam", "otras": ["Chi uchi'", "Chi rij", "Chi uxe'"], "espanol": "En la cueva hay agua." },
+        { "frase": "Xujk'oji' ___ ri cho.", "respuesta": "chi uchi'", "otras": ["chi upam", "chi uxe'", "chi rij"], "espanol": "Estuvimos a la orilla del lago." },
+        { "frase": "K'o sib'alaj kar pa ri ___.", "respuesta": "cho", "otras": ["pek", "kaj", "siwan"], "espanol": "Hay muchos peces en la laguna." },
+        { "frase": "E k'o chipok pa ri ___.", "respuesta": "siwan", "otras": ["cho", "kaj", "pek"], "espanol": "En el barranco hay pájaros." }
+      ]
+    }
+  ]
+}

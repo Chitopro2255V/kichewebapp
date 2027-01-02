@@ -1,0 +1,100 @@
+{
+  "id": "cuerpo",
+  "nivel": 4,
+  "titulo": "El cuerpo",
+  "kiche": "Ri ch'akul",
+  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "explicacion": [
+    "Estas seis lecciones salen del *Vocabulario K'iche'* de la Academia de Lenguas Mayas de Guatemala. Sus frases casi siempre dicen *ri* donde el curso dice *le*. Las dos palabras quieren decir «el» o «la».",
+    "También verás verbos más cortos: *kq'axow* es lo mismo que *kaq'axow*, duele.",
+    "Muchas partes del cuerpo terminan en *-aj* cuando no se dice de quién son. Al decir de quién son, pierden esa terminación: *q'ab'aj*, mano; *nuq'ab'*, mi mano."
+  ],
+  "tablas": [
+    {
+      "titulo": "Con dueño y sin dueño",
+      "columnas": ["", "Sin dueño", "Con dueño"],
+      "filas": [
+        ["mi cabello", "wi'aj", "nuwi'"],
+        ["mi garganta", "qulaj", "nuqul"],
+        ["mi oído", "xikinaj", "nuxikin"],
+        ["mi estómago", "pamaj", "nupam"],
+        ["su mano", "q'ab'aj", "uq'ab'"],
+        ["su cara", "palajaj", "upalaj"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "cabeza",
+      "titulo": "De la cabeza al cuello",
+      "palabras": [
+        { "kiche": "Wi'aj", "espanol": "Cabello" },
+        { "kiche": "Palajaj", "espanol": "Cara" },
+        { "kiche": "Xikinaj", "espanol": "Oído" },
+        { "kiche": "Ismachi'", "espanol": "Barba" },
+        { "kiche": "Aq'", "espanol": "Lengua" },
+        { "kiche": "Ka'", "espanol": "Muela" },
+        { "kiche": "Qulaj", "espanol": "Garganta" },
+        { "kiche": "Tzantzaq'or", "espanol": "Cerebro" }
+      ]
+    },
+    {
+      "id": "por-fuera",
+      "titulo": "Por fuera",
+      "palabras": [
+        { "kiche": "Ch'akul", "espanol": "Cuerpo" },
+        { "kiche": "Teleb'", "espanol": "Hombro" },
+        { "kiche": "Ch'u'k", "espanol": "Codo" },
+        { "kiche": "K'alk'a'x", "espanol": "Costilla" },
+        { "kiche": "Muxu'x", "espanol": "Ombligo" },
+        { "kiche": "Tz'u'mal", "espanol": "Piel" },
+        { "kiche": "Moxq'ab'", "espanol": "Brazo izquierdo" },
+        { "kiche": "Wiqiq'ab'", "espanol": "Mano derecha" }
+      ]
+    },
+    {
+      "id": "salud",
+      "titulo": "Por dentro y la salud",
+      "palabras": [
+        { "kiche": "Anima'", "espanol": "Corazón" },
+        { "kiche": "Pamaj", "espanol": "Estómago" },
+        { "kiche": "B'aq", "espanol": "Hueso" },
+        { "kiche": "Kik'", "espanol": "Sangre" },
+        { "kiche": "Q'oxowem", "espanol": "Dolor" },
+        { "kiche": "Q'aq'al", "espanol": "Fiebre" },
+        { "kiche": "K'axqul", "espanol": "Tos" },
+        { "kiche": "Yab'il", "espanol": "Enfermedad" },
+        { "kiche": "Kunab'al", "espanol": "Medicina" }
+      ]
+    },
+    {
+      "id": "me-duele",
+      "titulo": "¿Qué te duele?",
+      "frases": [
+        { "kiche": "K'ax ri wanima'.", "espanol": "Me duele el corazón." },
+        { "kiche": "K'ax ri ach'u'k.", "espanol": "Te duele el codo." },
+        { "kiche": "Kq'axow ri ach'akul.", "espanol": "Te duele todo el cuerpo." },
+        { "kiche": "K'o k'atan che ri ak'al.", "espanol": "El niño tiene fiebre." },
+        { "kiche": "Xinqamuj ri kunab'al.", "espanol": "Tomé la medicina." }
+      ],
+      "formas": [
+        { "frase": "K'ax ___.", "respuesta": "nuqul", "otras": ["nupam", "nuxikin", "nuwi'"], "espanol": "Me duele la garganta." },
+        { "frase": "K'ax ___.", "respuesta": "nujolom", "otras": ["nuqul", "nupam", "nuq'ab'"], "espanol": "Me duele la cabeza." },
+        { "frase": "Kaq'oxow ___.", "respuesta": "nuk'alk'a'x", "otras": ["nuch'u'k", "nuteleb'", "numuxu'x"], "espanol": "Me duele la costilla." },
+        { "frase": "Kq'oxow ri ___.", "respuesta": "nuxikin", "otras": ["nuqul", "nupam", "nuq'ab'"], "espanol": "Me están doliendo los oídos." }
+      ]
+    },
+    {
+      "id": "de-quien",
+      "titulo": "¿De quién es?",
+      "formas": [
+        { "frase": "Kq'axow ri ___ ri ne'.", "respuesta": "uq'ab'", "otras": ["nuq'ab'", "aq'ab'", "qaq'ab'"], "espanol": "Al bebé le duelen las manos.", "pista": "él o ella" },
+        { "frase": "Kq'axow ri ___.", "respuesta": "ach'akul", "otras": ["nuch'akul", "uch'akul", "qach'akul"], "espanol": "Te duele todo el cuerpo.", "pista": "tú" },
+        { "frase": "Ch'ajch'oj ri ___ ri alaj ala.", "respuesta": "upalaj", "otras": ["nupalaj", "apalaj", "qapalaj"], "espanol": "El pequeño tiene limpia la cara.", "pista": "él o ella" },
+        { "frase": "Tajin ktzaq ri ___.", "respuesta": "nuwi'", "otras": ["awi'", "uwi'", "qawi'"], "espanol": "Se me está cayendo el cabello.", "pista": "yo" },
+        { "frase": "Kaq'axow ri ___.", "respuesta": "numoxq'ab'", "otras": ["amoxq'ab'", "umoxq'ab'", "qamoxq'ab'"], "espanol": "Me duele el brazo izquierdo.", "pista": "yo" },
+        { "frase": "Xink'at ri ___.", "respuesta": "waq'", "otras": ["awaq'", "raq'", "qaq'"], "espanol": "Me quemé la lengua.", "pista": "yo" }
+      ]
+    }
+  ]
+}

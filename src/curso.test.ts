@@ -12,6 +12,18 @@ describe('curso', () => {
     expect(niveles.flatMap((n) => n.lecciones)).toEqual(lecciones)
     for (const n of niveles) expect(n.lecciones.length, n.nombre).toBeGreaterThan(0)
   })
+
+  it('pone el vocabulario por temas al final, con su propio nombre', () => {
+    expect(niveles.map((n) => n.nombre)).toEqual(['Nivel 1', 'Nivel 2', 'Nivel 3', 'Vocabulario por temas'])
+    expect(niveles.at(-1)!.lecciones.map((l) => l.id)).toEqual([
+      'cuerpo',
+      'animales',
+      'comida',
+      'casa-y-ropa',
+      'naturaleza',
+      'calendario',
+    ])
+  })
 })
 
 describe.each(lecciones)('$titulo', (leccion) => {

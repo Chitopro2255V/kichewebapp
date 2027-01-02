@@ -1,0 +1,91 @@
+{
+  "id": "calendario",
+  "nivel": 4,
+  "titulo": "Los días del calendario maya",
+  "kiche": "Ri cholb'al q'ij",
+  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "explicacion": [
+    "El *cholb'al q'ij* tiene 20 días con nombre, y a cada día le toca además un número del 1 al 13: *kajib' Ajmaq*, *wajxaqib' No'j*.",
+    "Es una rueda: después del último día vuelve el primero. Aquí la lista empieza en *B'atz'*.",
+    "Algunos nombres son también palabras comunes: *tz'i'* es perro y *b'atz'*, hilo."
+  ],
+  "tablas": [
+    {
+      "titulo": "Los 20 días, en orden",
+      "columnas": ["", "Del 1 al 10", "Del 11 al 20"],
+      "filas": [
+        ["primero", "B'atz'", "Imox"],
+        ["segundo", "E", "Iq'"],
+        ["tercero", "Aj", "Aq'ab'al"],
+        ["cuarto", "I'x", "K'at"],
+        ["quinto", "Tz'ikin", "Kan"],
+        ["sexto", "Ajmaq", "Keme"],
+        ["séptimo", "No'j", "Kej"],
+        ["octavo", "Tijax", "Q'anil"],
+        ["noveno", "Kawuq", "Toj"],
+        ["décimo", "Ajpu", "Tz'i'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "nombres",
+      "titulo": "Días que también son palabras",
+      "palabras": [
+        { "kiche": "Tz'i'", "espanol": "Perro" },
+        { "kiche": "Kej", "espanol": "Caballo, venado" },
+        { "kiche": "B'atz'", "espanol": "Hilo" },
+        { "kiche": "K'at", "espanol": "Red" },
+        { "kiche": "Aj", "espanol": "Caña de carrizo" },
+        { "kiche": "E", "espanol": "Camino" },
+        { "kiche": "Toj", "espanol": "Ofrenda" },
+        { "kiche": "Tz'ikin", "espanol": "Pájaro" }
+      ]
+    },
+    {
+      "id": "que-dia-sigue",
+      "titulo": "¿Qué día sigue?",
+      "formas": [
+        { "frase": "B'atz', E, ___", "respuesta": "Aj", "otras": ["I'x", "Tz'ikin", "Ajmaq"], "espanol": "Después de E viene…" },
+        { "frase": "Aj, I'x, ___", "respuesta": "Tz'ikin", "otras": ["No'j", "Imox", "Kej"], "espanol": "Después de I'x viene…" },
+        { "frase": "Tz'ikin, Ajmaq, ___", "respuesta": "No'j", "otras": ["Tijax", "K'at", "Toj"], "espanol": "Después de Ajmaq viene…" },
+        { "frase": "No'j, Tijax, ___", "respuesta": "Kawuq", "otras": ["Ajpu", "Kan", "E"], "espanol": "Después de Tijax viene…" },
+        { "frase": "Kawuq, Ajpu, ___", "respuesta": "Imox", "otras": ["Iq'", "Q'anil", "Aj"], "espanol": "Después de Ajpu viene…" },
+        { "frase": "Imox, Iq', ___", "respuesta": "Aq'ab'al", "otras": ["K'at", "Keme", "B'atz'"], "espanol": "Después de Iq' viene…" },
+        { "frase": "Aq'ab'al, K'at, ___", "respuesta": "Kan", "otras": ["Keme", "Kawuq", "I'x"], "espanol": "Después de K'at viene…" },
+        { "frase": "Kan, Keme, ___", "respuesta": "Kej", "otras": ["Toj", "Aq'ab'al", "Tijax"], "espanol": "Después de Keme viene…" },
+        { "frase": "Kej, Q'anil, ___", "respuesta": "Toj", "otras": ["Tz'i'", "Ajmaq", "Iq'"], "espanol": "Después de Q'anil viene…" },
+        { "frase": "Toj, Tz'i', ___", "respuesta": "B'atz'", "otras": ["E", "Imox", "Kan"], "espanol": "Después de Tz'i' viene…" }
+      ]
+    },
+    {
+      "id": "que-dia-es",
+      "titulo": "¿Qué día es?",
+      "formas": [
+        { "frase": "Kamik uj k'o ___ Ajmaq pa ri Mayab' Cholq'ij.", "respuesta": "kajib'", "otras": ["oxib'", "waqib'", "lajuj"], "espanol": "Hoy es día cuatro Ajmaq en el calendario maya." },
+        { "frase": "___ No'j ub'i' we q'ij kamik.", "respuesta": "Kab'lajuj", "otras": ["Lajuj", "Oxlajuj", "Ju'lajuj"], "espanol": "Hoy es doce No'j." },
+        { "frase": "Ri q'ij ___ Kawuq xq'axik.", "respuesta": "lajuj", "otras": ["keb'", "wuqub'", "oxlajuj"], "espanol": "El día diez Kawuq ya pasó." },
+        { "frase": "Xinalax pa jun q'ij ub'i' ___ No'j.", "respuesta": "wajxaqib'", "otras": ["waqib'", "wuqub'", "b'elejeb'"], "espanol": "Yo nací en un día ocho No'j." },
+        { "frase": "Pa ___ K'at katintojo.", "respuesta": "waqib'", "otras": ["jun", "kajib'", "wajxaqib'"], "espanol": "Te pagaré el día seis K'at." },
+        { "frase": "Ri ___ Keme petinaq.", "respuesta": "Oxlajuj", "otras": ["Lajuj", "Wajxaqib'", "Kab'lajuj"], "espanol": "El día trece Keme se aproxima." },
+        { "frase": "Ri ___ Kej, nimaq'ij pa ri nutinamit.", "respuesta": "Oxlajuj", "otras": ["Keb'", "Lajuj", "B'elejeb'"], "espanol": "El día trece Kej es día de fiesta en mi pueblo." }
+      ]
+    },
+    {
+      "id": "tiempo",
+      "titulo": "Las fechas y el tiempo",
+      "palabras": [
+        { "kiche": "Cholb'al q'ij", "espanol": "Calendario" },
+        { "kiche": "Junab'", "espanol": "Año" },
+        { "kiche": "Nimaq'ij", "espanol": "Fiesta" },
+        { "kiche": "Nik'aj q'ij", "espanol": "Mediodía" },
+        { "kiche": "Nim aq'ab'", "espanol": "Madrugada" },
+        { "kiche": "Awas q'ij", "espanol": "Semana Santa" },
+        { "kiche": "Uxlanib'al q'ij", "espanol": "Día feriado" },
+        { "kiche": "K'ak' ik'", "espanol": "Luna nueva" },
+        { "kiche": "Nik'aj ik'", "espanol": "Media luna" },
+        { "kiche": "K'atun", "espanol": "Veinte años" }
+      ]
+    }
+  ]
+}
