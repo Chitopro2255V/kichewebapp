@@ -271,6 +271,15 @@ h1:focus {
   max-width: 62ch;
 }
 
+.credito {
+  color: var(--algodon);
+}
+
+.credito a {
+  font-weight: 600;
+  text-underline-offset: 0.25em;
+}
+
 .confirmar {
   display: flex;
   flex-wrap: wrap;

@@ -68,6 +68,9 @@ export function Inicio({ progreso, alBorrar }: Props) {
           Las traducciones de las frases todavía no las revisa una persona que hable k’iche’. La forma de decir las
           cosas cambia según la región.
         </p>
+        <p className="credito">
+          Desarrollado por <a href="https://github.com/Chitopro2255V">Mario Echeverría</a>
+        </p>
       </footer>
     </div>
   )
