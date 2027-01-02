@@ -1,6 +1,6 @@
 {
   "id": "casa-y-ropa",
-  "nivel": 4,
+  "nivel": 2,
   "titulo": "La casa y la ropa",
   "kiche": "Ri ja, ri atz'yaq",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
@@ -89,11 +89,11 @@
         { "kiche": "Nim ri ja.", "espanol": "La casa es grande." },
         { "kiche": "Miq'in ri k'ul.", "espanol": "La chamarra es caliente." },
         { "kiche": "Wech ri kem.", "espanol": "El tejido es mío." },
-        { "kiche": "Al ri chakach.", "espanol": "El canasto pesa mucho." },
-        { "kiche": "Xub'an k'ax ri mexa.", "espanol": "Se arruinó la mesa." },
-        { "kiche": "Xinloq' jun k'ak' patan.", "espanol": "Me compré un mecapal nuevo." }
+        { "kiche": "Al ri chakach.", "espanol": "El canasto pesa mucho." }
       ],
       "formas": [
+        { "frase": "Xub'an k'ax ri ___.", "respuesta": "mexa", "otras": ["lawe", "q'a'm", "xa'r"], "espanol": "Se arruinó la mesa." },
+        { "frase": "Xinloq' jun ___ patan.", "respuesta": "k'ak'", "otras": ["nim", "saq", "nitz'"], "espanol": "Me compré un mecapal nuevo." },
         { "frase": "K'ak' ri ___.", "respuesta": "akami'x", "otras": ["nukami'x", "ukami'x", "qakami'x"], "espanol": "Tu camisa es nueva.", "pista": "tú" },
         { "frase": "Q'e'l chik ri ___.", "respuesta": "alaq", "otras": ["nulaq", "ulaq", "qalaq"], "espanol": "Tu plato ya está viejo.", "pista": "tú" },
         { "frase": "Xk'is ri ___.", "respuesta": "nusi'", "otras": ["asi'", "usi'", "qasi'"], "espanol": "Se terminó mi leña.", "pista": "yo" },

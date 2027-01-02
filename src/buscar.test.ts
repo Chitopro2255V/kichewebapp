@@ -13,9 +13,11 @@ describe('diccionario.json', () => {
     expect(new Set(diccionario.map((e) => e.kiche)).size).toBe(diccionario.length)
   })
 
-  it('tiene todas las palabras del vocabulario por temas', () => {
+  it('tiene todas las palabras de las lecciones del vocabulario de la ALMG', () => {
     const entradas = new Set(diccionario.flatMap((e) => e.kiche.split(/[;,] /).map((k) => k.toLowerCase())))
-    const temas = lecciones.filter((l) => l.nivel === 4).flatMap((l) => l.practicas.flatMap((p) => p.palabras ?? []))
+    const temas = lecciones
+      .filter((l) => l.fuente.startsWith('Vocabulario'))
+      .flatMap((l) => l.practicas.flatMap((p) => p.palabras ?? []))
     expect(temas.length).toBeGreaterThan(0)
     expect(temas.map((p) => p.kiche).filter((k) => !entradas.has(k.toLowerCase()))).toEqual([])
   })

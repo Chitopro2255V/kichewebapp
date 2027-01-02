@@ -301,10 +301,10 @@ const TELAS: Record<string, Tela> = {
   sentidos: { dibujo: 'ojo', hilos: 'fiesta' },
   cuerpo: { dibujo: 'mano', hilos: 'tarde' },
   animales: { dibujo: 'mariposa', hilos: 'algodon' },
-  comida: { dibujo: 'mazorca', hilos: 'milpa' },
+  comida: { dibujo: 'mazorca', hilos: 'noche' },
   'casa-y-ropa': { dibujo: 'guipil', hilos: 'lago' },
   naturaleza: { dibujo: 'volcan', hilos: 'maiz' },
-  calendario: { dibujo: 'glifo', hilos: 'noche' },
+  calendario: { dibujo: 'glifo', hilos: 'milpa' },
 }
 // Para una lección nueva que todavía no tiene su propio dibujo.
 const TELA_LIBRE: Tela = { dibujo: 'rombos', hilos: 'maiz' }

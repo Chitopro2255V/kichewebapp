@@ -1,11 +1,11 @@
 {
   "id": "cuerpo",
-  "nivel": 4,
+  "nivel": 1,
   "titulo": "El cuerpo",
   "kiche": "Ri ch'akul",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
   "explicacion": [
-    "Estas seis lecciones salen del Vocabulario K'iche' de la Academia de Lenguas Mayas de Guatemala. Sus frases casi siempre dicen *ri* donde el curso dice *le*. Las dos palabras quieren decir «el» o «la».",
+    "Esta lección sale del Vocabulario K'iche' de la Academia de Lenguas Mayas de Guatemala, igual que las de los animales, la casa y la ropa, el calendario maya, la naturaleza y la comida. Sus frases casi siempre dicen *ri* donde el curso dice *le*. Las dos palabras quieren decir «el» o «la».",
     "También verás verbos más cortos: *kq'axow* es lo mismo que *kaq'axow*, duele.",
     "Muchas partes del cuerpo terminan en *-aj* cuando no se dice de quién son. Al decir de quién son, pierden esa terminación: *q'ab'aj*, mano; *nuq'ab'*, mi mano."
   ],
@@ -14,6 +14,7 @@
       "titulo": "Con dueño y sin dueño",
       "columnas": ["", "Sin dueño", "Con dueño"],
       "filas": [
+        ["mi cabeza", "jolomaj", "nujolom"],
         ["mi cabello", "wi'aj", "nuwi'"],
         ["mi garganta", "qulaj", "nuqul"],
         ["mi oído", "xikinaj", "nuxikin"],
@@ -74,10 +75,10 @@
         { "kiche": "K'ax ri wanima'.", "espanol": "Me duele el corazón." },
         { "kiche": "K'ax ri ach'u'k.", "espanol": "Te duele el codo." },
         { "kiche": "Kq'axow ri ach'akul.", "espanol": "Te duele todo el cuerpo." },
-        { "kiche": "K'o k'atan che ri ak'al.", "espanol": "El niño tiene fiebre." },
-        { "kiche": "Xinqamuj ri kunab'al.", "espanol": "Tomé la medicina." }
+        { "kiche": "K'o k'atan che ri ak'al.", "espanol": "El niño tiene fiebre." }
       ],
       "formas": [
+        { "frase": "Xinqamuj ri ___.", "respuesta": "kunab'al", "otras": ["q'oxowem", "kik'", "yab'il"], "espanol": "Tomé la medicina." },
         { "frase": "K'ax ___.", "respuesta": "nuqul", "otras": ["nupam", "nuxikin", "nuwi'"], "espanol": "Me duele la garganta." },
         { "frase": "K'ax ___.", "respuesta": "nujolom", "otras": ["nuqul", "nupam", "nuq'ab'"], "espanol": "Me duele la cabeza." },
         { "frase": "Kaq'oxow ___.", "respuesta": "nuk'alk'a'x", "otras": ["nuch'u'k", "nuteleb'", "numuxu'x"], "espanol": "Me duele la costilla." },

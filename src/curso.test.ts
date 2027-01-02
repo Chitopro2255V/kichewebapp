@@ -13,15 +13,29 @@ describe('curso', () => {
     for (const n of niveles) expect(n.lecciones.length, n.nombre).toBeGreaterThan(0)
   })
 
-  it('pone el vocabulario por temas al final, con su propio nombre', () => {
-    expect(niveles.map((n) => n.nombre)).toEqual(['Nivel 1', 'Nivel 2', 'Nivel 3', 'Vocabulario por temas'])
-    expect(niveles.at(-1)!.lecciones.map((l) => l.id)).toEqual([
-      'cuerpo',
-      'animales',
-      'comida',
-      'casa-y-ropa',
-      'naturaleza',
-      'calendario',
+  it('pone cada tema después de la lección que enseña lo que necesita', () => {
+    expect(niveles.map((n) => [n.nombre, n.lecciones.map((l) => l.id)])).toEqual([
+      [
+        'Nivel 1: Presentarte',
+        ['saludos', 'quien-eres', 'como-estan', 'posesivos', 'estar-y-tener', 'cuerpo', 'animales'],
+      ],
+      [
+        'Nivel 2: Describir',
+        [
+          'familia',
+          'adjetivos',
+          'casa-y-ropa',
+          'numeros',
+          'calendario',
+          'uno-y-muchos',
+          'naturaleza',
+          'preguntas',
+        ],
+      ],
+      [
+        'Nivel 3: Contar lo que haces',
+        ['verbos-hoy', 'ayer-y-manana', 'estar-haciendo', 'verbos-con-objeto', 'comida', 'sentidos'],
+      ],
     ])
   })
 })

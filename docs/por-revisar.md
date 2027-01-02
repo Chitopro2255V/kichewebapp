@@ -1,9 +1,9 @@
 # Por revisar
 
-Lista para una persona que hable k'iche'. El k'iche' de las lecciones 1 a 15 está tomado del curso; lo
-que falta confirmar es sobre todo el español. Las lecciones 16 a 21 salen del *Vocabulario K'iche'* de la
-Academia de Lenguas Mayas de Guatemala (ALMG, 3.ª edición, 2010), que ya trae sus traducciones. Para
-corregir algo, se edita su línea en `src/curso/` o en `src/diccionario.json`.
+Lista para una persona que hable k'iche'. El k'iche' de quince lecciones está tomado del curso; lo que
+falta confirmar es sobre todo el español. Las otras seis (el cuerpo, los animales, la casa y la ropa, los
+días del calendario maya, la naturaleza y la comida) salen del *Vocabulario K'iche'* de la Academia de
+Lenguas Mayas de Guatemala (ALMG, 3.ª edición, 2010), que ya trae sus traducciones. Para corregir algo, se edita su línea en `src/curso/` o en `src/diccionario.json`.
 
 ## Palabras sin traducción
 
@@ -68,7 +68,7 @@ Por esa duda, *ch'ek* y *a'* no se practican en la lección del cuerpo.
 Además, el glosario escribe *Chi uwi le che'* y la lección, *Chi uwi' le che'*. El sitio usa *uwi'*, como casi
 siempre el vocabulario de la ALMG.
 
-## Vocabulario por temas (lecciones 16 a 21)
+## Las seis lecciones del vocabulario de la ALMG
 
 Las palabras y las frases son del vocabulario de la ALMG. Son nuestras las explicaciones y las tablas. Hay
 que confirmar:
@@ -91,7 +91,7 @@ En estas frases cambiamos la traducción del libro:
 | Ri Oxlajuj Keme petinaq. | El día ocho Keme se aproxima. | El día trece Keme se aproxima. |
 | Ri Oxlajuj Kej, nimaq'ij pa ri nutinamit. | El día trece Kej, es día de fiesta de mi pueblo. | El día trece Kej es día de fiesta en mi pueblo. |
 
-## Traducciones propias (lecciones 1 a 15)
+## Traducciones propias (lecciones del curso)
 
 El curso trae estas frases solo en k'iche' o en tablas. La traducción al español es nuestra. También
 son nuestras las explicaciones de cada lección y la traducción de los mandatos (*chatatinoq*, báñate)

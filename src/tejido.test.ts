@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { lecciones } from './curso'
-import { ALTO, ANCHO, celdas, modulosPorTramo, tieneTela } from './tejido'
+import { ALTO, ANCHO, celdas, hilos, modulosPorTramo, tieneTela } from './tejido'
 
 describe('modulosPorTramo', () => {
   it.each([[1, 10], [5, 2], [6, 2], [10, 1], [25, 1]])('con %i tramos, %i por tramo', (total, esperado) => {
@@ -26,6 +26,10 @@ describe('celdas', () => {
 
   it('cada lección del curso tiene su propio dibujo', () => {
     for (const l of lecciones) expect(tieneTela(l.id), l.titulo).toBe(true)
+  })
+
+  it('dos lecciones seguidas no llevan los mismos hilos', () => {
+    lecciones.slice(1).forEach((l, i) => expect(hilos(l.id), l.titulo).not.toBe(hilos(lecciones[i]!.id)))
   })
 
   it('los números se tejen con numerales mayas: barras de 5 y puntos de 1', () => {

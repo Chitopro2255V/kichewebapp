@@ -1,11 +1,11 @@
 {
   "id": "naturaleza",
-  "nivel": 4,
+  "nivel": 2,
   "titulo": "La naturaleza",
   "kiche": "Ri kaj, ri ulew",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
   "explicacion": [
-    "*Q'alaj* es el invierno y *saq'ij*, el verano. En Guatemala el invierno es la época de lluvia, no la de frío.",
+    "*Q'alaj* es el invierno y *saq'ij*, el verano. En Guatemala el invierno es la época de lluvia, *jab'*, no la de frío. Estrella se dice *ch'umil*.",
     "El lugar se dice con partes del cuerpo: *chi uwach*, en la cara de; *chi uchi'*, en la boca o a la orilla de; *chi upam*, en el estómago o dentro de."
   ],
   "tablas": [
@@ -71,15 +71,15 @@
       "id": "como-esta",
       "titulo": "¿Cómo está el día?",
       "frases": [
-        { "kiche": "Xumaj ri jab'.", "espanol": "Comenzó a llover." },
-        { "kiche": "Petinaq ri q'alaj.", "espanol": "Se aproxima el invierno." },
         { "kiche": "Sib'alaj nim ri ab'aj.", "espanol": "La piedra es muy grande." },
         { "kiche": "Latz' uwach ri b'e.", "espanol": "El camino es angosto." },
         { "kiche": "Nim ri k'isis.", "espanol": "El ciprés es grande." },
-        { "kiche": "Choma'q' ri ija'.", "espanol": "Las semillas son grandes." },
-        { "kiche": "Kk'at ri si' pa ri q'aq'.", "espanol": "La leña se quema en el fuego." }
+        { "kiche": "Choma'q' ri ija'.", "espanol": "Las semillas son grandes." }
       ],
       "formas": [
+        { "frase": "Xumaj ri ___.", "respuesta": "jab'", "otras": ["saq'ij", "tew", "mu'j"], "espanol": "Comenzó a llover." },
+        { "frase": "Petinaq ri ___.", "respuesta": "q'alaj", "otras": ["saq'ij", "kab'raqan", "raxq'ab'"], "espanol": "Se aproxima el invierno." },
+        { "frase": "Kk'at ri si' pa ri ___.", "respuesta": "q'aq'", "otras": ["ja'", "b'e", "xaq'o'l"], "espanol": "La leña se quema en el fuego." },
         { "frase": "Kajuluw ri ___ chaq'ab'.", "respuesta": "ch'umil", "otras": ["sutz'", "kaqulja", "q'ij"], "espanol": "Las estrellas brillan por las noches." },
         { "frase": "Naj k'o wi ri ___.", "respuesta": "juyub'", "otras": ["cho", "siwan", "pek"], "espanol": "El cerro está lejos." },
         { "frase": "Pa ___ sib'alaj k'ajulew.", "respuesta": "saq'ij", "otras": ["q'alaj", "k'iche'laj", "siwan"], "espanol": "En verano hay mucho polvo." }

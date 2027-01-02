@@ -1,12 +1,12 @@
 {
   "id": "animales",
-  "nivel": 4,
+  "nivel": 1,
   "titulo": "Los animales",
   "kiche": "Ri awaj",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
   "explicacion": [
     "Para decir de qué color es un animal se usa *rij*, «su espalda»: *Saq rij ri chij*, el chivo es de color blanco.",
-    "*Tajin* antes del verbo dice que algo está pasando ahora: *Tajin kewa' ri imul*, los conejos están comiendo. En el curso se escribe *katajin*."
+    "*Tajin* antes del verbo dice que algo está pasando ahora: *Tajin kewa' ri imul*, los conejos están comiendo. En el nivel 3 verás *katajin*, que es lo mismo."
   ],
   "tablas": [
     {
@@ -94,15 +94,15 @@
       "id": "que-hacen",
       "titulo": "¿Qué hacen?",
       "frases": [
-        { "kiche": "Kb'ixon ri lol.", "espanol": "El grillo canta." },
         { "kiche": "Chom ri aq.", "espanol": "El marrano es gordo." },
         { "kiche": "Saq rij ri chij.", "espanol": "El chivo es de color blanco." },
-        { "kiche": "Tajin kewa' ri imul.", "espanol": "Los conejos están comiendo." },
         { "kiche": "Ri tz'i' k'o uk'iyaq.", "espanol": "El perro tiene pulgas." },
-        { "kiche": "Ri ak' kusik'ij ri ch'iw.", "espanol": "La gallina llama al pollito." },
         { "kiche": "Ri q'uq' are jun je'l chikop.", "espanol": "El quetzal es un ave hermosa." }
       ],
       "formas": [
+        { "frase": "Kb'ixon ri ___.", "respuesta": "lol", "otras": ["am", "kar", "sanik"], "espanol": "El grillo canta." },
+        { "frase": "Tajin kewa' ri ___.", "respuesta": "imul", "otras": ["utiw", "patax", "ch'o"], "espanol": "Los conejos están comiendo." },
+        { "frase": "Ri ak' kusik'ij ri ___.", "respuesta": "ch'iw", "otras": ["xik", "b'ur", "koj"], "espanol": "La gallina llama al pollito." },
         { "frase": "K'o oxib' ___.", "respuesta": "nukok", "otras": ["akok", "ukok", "qakok"], "espanol": "Tengo tres tortugas.", "pista": "yo" },
         { "frase": "Saq rij ri ___.", "respuesta": "nukej", "otras": ["akej", "ukej", "qakej"], "espanol": "Mi caballo es de color blanco.", "pista": "yo" },
         { "frase": "Ri ___ xutij b'i jun ak'.", "respuesta": "utiw", "otras": ["kumatz", "sotz'", "tukur"], "espanol": "El coyote se comió un pollo." },

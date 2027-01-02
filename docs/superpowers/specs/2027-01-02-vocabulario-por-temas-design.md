@@ -6,7 +6,7 @@ Fecha: 2027-01-02. Estado: aprobado. Amplía `2026-12-30-curso-design.md`.
 Mayas de Guatemala (*Vocabulario K'iche'*, 3.ª edición, 2010), para no alargar la lista que
 revisa la profesora.
 
-**Qué se construye.** Lecciones 16 a 21, en un cuarto grupo llamado "Vocabulario por temas":
+**Qué se construye.** Seis lecciones repartidas dentro de los tres niveles:
 el cuerpo, los animales, la comida, la casa y la ropa, la naturaleza y los días del
 calendario maya. Mismo formato, mismas reglas y una faja propia para cada una.
 
@@ -22,3 +22,14 @@ calendario maya. Mismo formato, mismas reglas y una faja propia para cada una.
 
 **Enfoques considerados.** Solo ampliar el diccionario (no da práctica), agregar frases de
 ejemplo a cada entrada (reproduce casi todo el libro) o lecciones por tema (elegido).
+
+**Orden.** Al principio los temas iban en un cuarto grupo, al final. Se repartieron para que el
+sitio se siga de principio a fin y cada nivel diga qué se aprende:
+
+1. *Presentarte*: suma el cuerpo y los animales, que practican *mi, tu, su*.
+2. *Describir*: suma la casa y la ropa (después de los adjetivos), el calendario (después de los
+   números) y la naturaleza (después de los plurales).
+3. *Contar lo que haces*: suma la comida, después de los verbos con objeto.
+
+Lo que un ejercicio pide responder ya se enseñó en esa lección o en una anterior. Los verbos que
+todavía no se enseñan solo aparecen escritos dentro de la frase, con su traducción.

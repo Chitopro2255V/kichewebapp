@@ -13,7 +13,7 @@ export type Practica = { id: string; titulo: string; palabras?: Palabra[]; frase
 export type Tabla = { titulo: string; columnas: string[]; filas: string[][] }
 export type Leccion = {
   id: string
-  /** Del 1 al 3 siguen el curso; el 4 es el vocabulario por temas. */
+  /** 1, 2 o 3: el lugar de su nombre en NIVELES. */
   nivel: number
   titulo: string
   kiche: string
@@ -37,11 +37,11 @@ export const lecciones: Leccion[] = Object.keys(archivos)
   .toSorted()
   .map((ruta) => archivos[ruta]!)
 
-const TEMAS = 4
+const NIVELES = ['Presentarte', 'Describir', 'Contar lo que haces']
 
-export const niveles: Nivel[] = [...new Set(lecciones.map((l) => l.nivel))].map((n) => ({
-  nombre: n === TEMAS ? 'Vocabulario por temas' : `Nivel ${n}`,
-  lecciones: lecciones.filter((l) => l.nivel === n),
+export const niveles: Nivel[] = NIVELES.map((nombre, i) => ({
+  nombre: `Nivel ${i + 1}: ${nombre}`,
+  lecciones: lecciones.filter((l) => l.nivel === i + 1),
 }))
 
 export const buscarLeccion = (id: string | undefined) => lecciones.find((l) => l.id === id)

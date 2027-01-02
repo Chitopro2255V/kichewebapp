@@ -1,11 +1,12 @@
 {
   "id": "comida",
-  "nivel": 4,
+  "nivel": 3,
   "titulo": "La comida",
   "kiche": "Ri wa",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
   "explicacion": [
     "*Ktijow* quiere decir «se come» y *je'l ktijow*, que es rico: *Je'l ktijow ri kar*, el pescado es rico.",
+    "Los sabores: *ki'* es dulce; *ch'am*, ácido, y *poqon*, picante. El chile pimiento es *kaxla'n ik*.",
     "Para lo que se bebe hay otro verbo: *Kinqumuj ri nujoch'*, estoy bebiendo mi atol."
   ],
   "tablas": [
