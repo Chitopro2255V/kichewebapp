@@ -3,10 +3,11 @@
   "nivel": 2,
   "titulo": "Uno y muchos",
   "kiche": "Utukelal, uk'iyal",
-  "fuente": "Nivel 2, lección 4",
+  "fuente": "Nivel 2, lección 4, y Partículas, USAC",
   "explicacion": [
     "Muchas palabras de personas cambian al hablar de varias: *ixoq*, mujer; *ixoqib'*, mujeres. Lo que hacen o cómo están lleva *e* adelante: *Le alab'om e uxlanaq*, los jóvenes están descansando.",
-    "La palabra *taq* también indica que son varios: *jujun taq ixoqib'*, algunas mujeres."
+    "La palabra *taq* también indica que son varios: *jujun taq ixoqib'*, algunas mujeres.",
+    "Algunos adjetivos también cambian y casi siempre terminan en *-a'q*: *nim*, grande; *nima'q taq che'*, árboles grandes."
   ],
   "tablas": [
     {
@@ -24,6 +25,18 @@
         ["maestro", "ajtij", "ajtijab'"],
         ["tejedor", "ajkem", "ajkemab'"],
         ["persona", "winaq", "winaqib'"]
+      ]
+    },
+    {
+      "titulo": "Cómo son",
+      "columnas": ["", "Uno", "Varios"],
+      "filas": [
+        ["grande", "nim", "nima'q"],
+        ["grueso", "pim", "pima'q"],
+        ["pequeño", "ch'uti'n", "ch'uti'q"],
+        ["gordo", "chom", "choma'q"],
+        ["redondo", "ketekik", "keteka'q"],
+        ["cilíndrico", "b'olob'ik", "b'olob'a'q"]
       ]
     }
   ],
@@ -86,6 +99,25 @@
         { "frase": "E k'o keb' ___.", "respuesta": "ixoqib'", "otras": ["ixoq", "achi", "ala"], "espanol": "Hay dos mujeres." },
         { "frase": "Le ___ e uxlanaq pa le kachoch.", "respuesta": "alab'om", "otras": ["ala", "ali", "achi"], "espanol": "Los jóvenes están descansando en su casa." },
         { "frase": "Le ___ e sepel chi rij le q'aq'.", "respuesta": "alitomab'", "otras": ["ali", "ixoq", "chuchu'"], "espanol": "Las señoritas están sentadas junto al fuego." }
+      ]
+    },
+    {
+      "id": "adjetivos",
+      "titulo": "Grandes, pequeños, gordos",
+      "palabras": [
+        { "kiche": "Nima'q", "espanol": "Grandes" },
+        { "kiche": "Pima'q", "espanol": "Gruesos" },
+        { "kiche": "Ch'uti'q", "espanol": "Pequeños" },
+        { "kiche": "Choma'q", "espanol": "Gordos" },
+        { "kiche": "Keteka'q", "espanol": "Redondos" },
+        { "kiche": "B'olob'a'q", "espanol": "Cilíndricos" }
+      ],
+      "formas": [
+        { "frase": "E k'o keb' ___ taq uwakax.", "respuesta": "choma'q", "otras": ["chom", "nim", "pim"], "espanol": "Tiene dos vacas gordas." },
+        { "frase": "Jun nim juyub', xuquje' ___ taq che'.", "respuesta": "nima'q", "otras": ["nim", "pim", "ch'uti'q"], "espanol": "Un cerro grande y árboles grandes." },
+        { "frase": "Ri Lu's Yaxon k'o oxib' uwakax ___.", "respuesta": "nima'q", "otras": ["nim", "ch'uti'n", "ch'uti'q"], "espanol": "Lucía Yaxon tiene tres vacas grandes." },
+        { "frase": "___ ri ik'.", "respuesta": "Ketekik", "otras": ["Keteka'q", "Pima'q", "Nima'q"], "espanol": "La luna está redonda." },
+        { "frase": "Sib'alaj ___ uch'akulal ri che'.", "respuesta": "pim", "otras": ["pima'q", "keteka'q", "nima'q"], "espanol": "El tronco del árbol es grueso." }
       ]
     }
   ]

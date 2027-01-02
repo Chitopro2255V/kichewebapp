@@ -16,7 +16,7 @@ describe('diccionario.json', () => {
   it('tiene todas las palabras de las lecciones que no salen del curso', () => {
     const entradas = new Set(diccionario.flatMap((e) => e.kiche.split(/[;,] /).map((k) => k.toLowerCase())))
     const temas = lecciones
-      .filter((l) => /^(Vocabulario|Partículas)/.test(l.fuente))
+      .filter((l) => /Vocabulario|Partículas/.test(l.fuente))
       .flatMap((l) => l.practicas.flatMap((p) => p.palabras ?? []))
     expect(temas.length).toBeGreaterThan(0)
     expect(temas.map((p) => p.kiche).filter((k) => !entradas.has(k.toLowerCase()))).toEqual([])

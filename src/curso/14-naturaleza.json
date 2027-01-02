@@ -74,7 +74,7 @@
         { "kiche": "Sib'alaj nim ri ab'aj.", "espanol": "La piedra es muy grande." },
         { "kiche": "Latz' uwach ri b'e.", "espanol": "El camino es angosto." },
         { "kiche": "Nim ri k'isis.", "espanol": "El ciprés es grande." },
-        { "kiche": "Choma'q' ri ija'.", "espanol": "Las semillas son grandes." }
+        { "kiche": "Choma'q ri ija'.", "espanol": "Las semillas son grandes." }
       ],
       "formas": [
         { "frase": "Xumaj ri ___.", "respuesta": "jab'", "otras": ["saq'ij", "tew", "mu'j"], "espanol": "Comenzó a llover." },

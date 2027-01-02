@@ -270,6 +270,12 @@ y de los posesivos (*nutem*, mi silla).
 | E k'o keb' ixoqib'. | Hay dos mujeres. |
 | Le alab'om e uxlanaq pa le kachoch. | Los jóvenes están descansando en su casa. |
 | Le alitomab' e sepel chi rij le q'aq'. | Las señoritas están sentadas junto al fuego. |
+| E k'o keb' choma'q taq uwakax. | Tiene dos vacas gordas. |
+| Jun nim juyub', xuquje' nima'q taq che'. | Un cerro grande y árboles grandes. |
+
+Los plurales de los adjetivos (*nima'q*, *pima'q*, *ch'uti'q*, *keteka'q*, *b'olob'a'q*) son del documento de la
+USAC; *choma'q* sale en el curso. El vocabulario de la ALMG escribe *Choma'q' ri ija'*, con otro apóstrofo al
+final. El sitio usa *choma'q*. ¿Es correcto?
 
 ### Preguntar
 

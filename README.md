@@ -16,7 +16,7 @@ Funciona en el celular y en la computadora, sin registrarse.
      calendario maya, la naturaleza y las preguntas.
   3. **Contar lo que haces**: los verbos de hoy, ayer y mañana, la comida, los sentidos
      y las partículas.
-- **Más de 850 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
+- **Más de 900 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
   completar la forma correcta.
 - **Un diccionario** de 1,200 entradas que busca en k'iche' y en español.
 - **Una faja por lección**, inspirada en los tejidos mayas. Cada práctica completa teje
