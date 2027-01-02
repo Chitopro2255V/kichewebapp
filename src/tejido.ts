@@ -267,6 +267,19 @@ const DIBUJOS = {
     '..111111111..',
     '...1..1..1...',
   ],
+  flechas: [
+    '.1.....2.....',
+    '.11....22....',
+    '.111...222...',
+    '.1111..2222..',
+    '.11111.22222.',
+    '.111111222222',
+    '.11111.22222.',
+    '.1111..2222..',
+    '.111...222...',
+    '.11....22....',
+    '.1.....2.....',
+  ],
 } satisfies Record<string, string[]>
 
 const HILOS = {
@@ -299,6 +312,7 @@ const TELAS: Record<string, Tela> = {
   'estar-haciendo': { dibujo: 'corazon', hilos: 'corazon' },
   'verbos-con-objeto': { dibujo: 'milpa', hilos: 'milpa' },
   sentidos: { dibujo: 'ojo', hilos: 'fiesta' },
+  particulas: { dibujo: 'flechas', hilos: 'lago' },
   cuerpo: { dibujo: 'mano', hilos: 'tarde' },
   animales: { dibujo: 'mariposa', hilos: 'algodon' },
   comida: { dibujo: 'mazorca', hilos: 'noche' },

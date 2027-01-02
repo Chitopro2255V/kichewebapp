@@ -34,7 +34,7 @@ describe('curso', () => {
       ],
       [
         'Nivel 3: Contar lo que haces',
-        ['verbos-hoy', 'ayer-y-manana', 'estar-haciendo', 'verbos-con-objeto', 'comida', 'sentidos'],
+        ['verbos-hoy', 'ayer-y-manana', 'estar-haciendo', 'verbos-con-objeto', 'comida', 'sentidos', 'particulas'],
       ],
     ])
   })

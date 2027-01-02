@@ -1,9 +1,11 @@
 # Por revisar
 
 Lista para una persona que hable k'iche'. El k'iche' de quince lecciones está tomado del curso; lo que
-falta confirmar es sobre todo el español. Las otras seis (el cuerpo, los animales, la casa y la ropa, los
+falta confirmar es sobre todo el español. Otras seis (el cuerpo, los animales, la casa y la ropa, los
 días del calendario maya, la naturaleza y la comida) salen del *Vocabulario K'iche'* de la Academia de
-Lenguas Mayas de Guatemala (ALMG, 3.ª edición, 2010), que ya trae sus traducciones. Para corregir algo, se edita su línea en `src/curso/` o en `src/diccionario.json`.
+Lenguas Mayas de Guatemala (ALMG, 3.ª edición, 2010), que ya trae sus traducciones. La de las
+partículas tiene su propia sección. Para corregir algo, se edita su línea en `src/curso/` o en
+`src/diccionario.json`.
 
 ## Palabras sin traducción
 
@@ -90,6 +92,33 @@ En estas frases cambiamos la traducción del libro:
 | Pa waqib' K'at katintojo. | Te pagaré, para el día seis K'at. | Te pagaré el día seis K'at. |
 | Ri Oxlajuj Keme petinaq. | El día ocho Keme se aproxima. | El día trece Keme se aproxima. |
 | Ri Oxlajuj Kej, nimaq'ij pa ri nutinamit. | El día trece Kej, es día de fiesta de mi pueblo. | El día trece Kej es día de fiesta en mi pueblo. |
+
+## Las partículas
+
+Las palabras salen de un documento sobre partículas de la Universidad de San Carlos de Guatemala (USAC); las
+frases, del curso y del vocabulario de la ALMG. Hay que confirmar:
+
+- ***Uloq* y *loq*.** El vocabulario de la ALMG siempre escribe *loq* (*Xk'am loq*). La lección dice que es la
+  misma palabra. ¿Es así?
+- **Frases que faltan.** No encontramos ejemplos con *aq'anoq*, *qajoq*, *ukoq* y *apanoq*. Solo se enseña su
+  significado. ¿Cuál sería una frase de cada una?
+- **Ri'.** El documento dice en un lugar «éste, éstas» y en otro, lo que el hablante no ve. La lección usa lo
+  segundo.
+- **Lo que no se enseña:** *wa* (admiración, intervalo de tiempo), porque no tenemos un ejemplo claro, y
+  *janik'*, que el documento traduce «a saber» y la ALMG, «no sé».
+- **Estas frases del curso,** con traducción nuestra:
+
+| K'iche' | Español |
+|---|---|
+| Xaq xew le ajtij xopan iwir pa le tijob'al. | Solo el maestro llegó ayer a la escuela. |
+| K'a maja' kopan le nunan pa le tinamit. | Mi mamá todavía no llega al pueblo. |
+| Wene' kojkowinik. | Tal vez podamos. |
+
+- **Esta frase de la ALMG,** que traducimos más de cerca:
+
+| K'iche' | En el libro | En el sitio |
+|---|---|---|
+| Ri nuwakax xutij jun q'oq' rumal ri' xkamik. | Mi vaca murió por comer chilacayote. | Mi vaca comió un chilacayote y por eso se murió. |
 
 ## Traducciones propias (lecciones del curso)
 

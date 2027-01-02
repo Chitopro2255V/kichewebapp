@@ -1,0 +1,146 @@
+{
+  "id": "particulas",
+  "nivel": 3,
+  "titulo": "Las partículas",
+  "kiche": "Uloq, b'ik, xuquje'",
+  "fuente": "Partículas, USAC",
+  "explicacion": [
+    "Las partículas son palabras cortas que no cambian. Acompañan a otras para decir hacia dónde va algo, unir ideas o señalar.",
+    "Las que dicen hacia dónde van después del verbo: *k'amik uloq* es traer y *k'amik b'ik*, llevar. En las frases de la Academia, *uloq* aparece como *loq*: *K'a te' xk'am loq*, acaban de traerlo.",
+    "*Chik* puede ser «ya» u «otro»: *Q'alaj chik*, ya está claro; *jun chik*, otro."
+  ],
+  "tablas": [
+    {
+      "titulo": "Para qué sirven",
+      "columnas": ["", "En k’iche’"],
+      "filas": [
+        ["preguntar algo de sí o no", "la"],
+        ["negar", "na … taj, man … taj"],
+        ["si, con una condición", "we"],
+        ["decir que son varios", "taq"],
+        ["ya, otro", "chik"],
+        ["solo, nada más", "xa, xew"],
+        ["de verdad, seguro", "qas, jik"],
+        ["en, a", "pa, chi"],
+        ["hasta", "k'a"],
+        ["cuando el lugar va primero", "wi"]
+      ]
+    },
+    {
+      "titulo": "Este, ese, aquel",
+      "columnas": ["", "En k’iche’"],
+      "filas": [
+        ["cerca y se ve", "wa', le'"],
+        ["lejos y se ve", "la'"],
+        ["no se ve", "ri'"]
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "hacia-donde",
+      "titulo": "Hacia dónde",
+      "palabras": [
+        { "kiche": "Uloq", "espanol": "De allá para acá" },
+        { "kiche": "B'ik", "espanol": "De aquí para allá" },
+        { "kiche": "Aq'anoq", "espanol": "Para arriba" },
+        { "kiche": "Qajoq", "espanol": "Para abajo" },
+        { "kiche": "Ukoq", "espanol": "Para adentro" },
+        { "kiche": "Apanoq", "espanol": "Para cualquier lugar cercano" },
+        { "kiche": "Kanoq", "espanol": "Quedarse en un lugar" }
+      ]
+    },
+    {
+      "id": "va-viene",
+      "titulo": "Viene, se va o se queda",
+      "formas": [
+        { "frase": "K'ama' ___ chi wech ri jokb'al mes.", "respuesta": "loq", "otras": ["b'ik", "kanoq", "apanoq"], "espanol": "Tráeme el sacabasura.", "pista": "hacia acá" },
+        { "frase": "Ri joj xuk'am ___ ri ak'.", "respuesta": "b'ik", "otras": ["loq", "kanoq", "ukoq"], "espanol": "El cuervo se llevó al pollo.", "pista": "hacia allá" },
+        { "frase": "Ri nutat xuya' ___ jun pixab'.", "respuesta": "kanoq", "otras": ["loq", "b'ik", "aq'anoq"], "espanol": "Mi padre me dejó un consejo.", "pista": "se queda" },
+        { "frase": "Q'axaj ___ ri kayeb'al ch'ich'.", "respuesta": "loq", "otras": ["b'ik", "kanoq", "qajoq"], "espanol": "Pásame el alicate.", "pista": "hacia acá" },
+        { "frase": "Kink'am na ___ chwe'q.", "respuesta": "b'ik", "otras": ["loq", "kanoq", "aq'anoq"], "espanol": "Mañana lo llevaré.", "pista": "hacia allá" },
+        { "frase": "Xintok'opij ___ ri uchi' ja.", "respuesta": "kanoq", "otras": ["loq", "b'ik", "qajoq"], "espanol": "Dejé atrancada la puerta.", "pista": "se queda" },
+        { "frase": "Kk'am ___ jun xk'ab' nusi'.", "respuesta": "loq", "otras": ["b'ik", "kanoq", "aq'anoq"], "espanol": "Me traes una brazada de leña.", "pista": "hacia acá" },
+        { "frase": "Juk'ulaj winaq xe'animaj ___.", "respuesta": "b'ik", "otras": ["loq", "kanoq", "qajoq"], "espanol": "Una pareja huyó.", "pista": "hacia allá" },
+        { "frase": "Xatkanaj ___ kuk' ri anan atat.", "respuesta": "kanoq", "otras": ["loq", "b'ik", "ukoq"], "espanol": "Te quedaste con tus padres.", "pista": "se queda" }
+      ]
+    },
+    {
+      "id": "unir",
+      "titulo": "Para unir ideas",
+      "palabras": [
+        { "kiche": "Xuquje'", "espanol": "También" },
+        { "kiche": "E ma", "espanol": "Pero" },
+        { "kiche": "Rumal ri'", "espanol": "Por eso" },
+        { "kiche": "K'a te k'u ri'", "espanol": "Y después" },
+        { "kiche": "We", "espanol": "Si, con una condición" },
+        { "kiche": "Pine'", "espanol": "Aunque" },
+        { "kiche": "Wene'", "espanol": "Tal vez" },
+        { "kiche": "Xew", "espanol": "Solo" }
+      ]
+    },
+    {
+      "id": "unir-frases",
+      "titulo": "Y, si, por eso",
+      "formas": [
+        { "frase": "Nim ri atinib'al ___ je'lik.", "respuesta": "xuquje'", "otras": ["rumal ri'", "we", "k'a te k'u ri'"], "espanol": "La piscina es grande y bonita." },
+        { "frase": "Ri nuwakax xutij jun q'oq' ___ xkamik.", "respuesta": "rumal ri'", "otras": ["xuquje'", "pine'", "we"], "espanol": "Mi vaca comió un chilacayote y por eso se murió." },
+        { "frase": "Utz ___ katpe chwe'q.", "respuesta": "we", "otras": ["xew", "e ma", "xuquje'"], "espanol": "Qué mejor si vienes mañana." },
+        { "frase": "___ kojkowinik.", "respuesta": "Wene'", "otras": ["Rumal ri'", "Xuquje'", "Xew"], "espanol": "Tal vez podamos." },
+        { "frase": "Chel ub'ik nab'e ri awajib' ___ ri e winaq.", "respuesta": "k'a te k'u ri'", "otras": ["rumal ri'", "pine'", "we"], "espanol": "Que salgan primero los animales, después las personas." },
+        { "frase": "Kinq'oyi' na xa ___ xinkosik.", "respuesta": "rumal", "otras": ["xuquje'", "pine'", "wene'"], "espanol": "Voy a acostarme porque me cansé." },
+        { "frase": "Are chi' katpetik ___ kak'am loq ri anan.", "respuesta": "xuquje'", "otras": ["rumal ri'", "e ma", "pine'"], "espanol": "Cuando vengas, también traes a tu mamá." },
+        { "frase": "Utz ___ kak'ol ri arajil.", "respuesta": "we", "otras": ["wene'", "xuquje'", "rumal ri'"], "espanol": "Mejor si guardas tu dinero." }
+      ]
+    },
+    {
+      "id": "conversar",
+      "titulo": "Para conversar",
+      "palabras": [
+        { "kiche": "Je'", "espanol": "Sí" },
+        { "kiche": "Ja'e", "espanol": "Está bien" },
+        { "kiche": "Je k'u ri'", "espanol": "Así es entonces" },
+        { "kiche": "Na je' ta ri'", "espanol": "No es así" },
+        { "kiche": "K'a maja' na", "espanol": "Todavía no" },
+        { "kiche": "Xaq xew ri'", "espanol": "Solo eso" },
+        { "kiche": "K'a chwe'q chik", "espanol": "Hasta mañana" },
+        { "kiche": "Jachin k'u ri'", "espanol": "Quién será entonces" },
+        { "kiche": "Na loq' taj", "espanol": "No sirve" }
+      ]
+    },
+    {
+      "id": "senalar",
+      "titulo": "Esto, eso, otro",
+      "palabras": [
+        { "kiche": "Wa' we ri'", "espanol": "Esto" },
+        { "kiche": "Jas la'", "espanol": "Qué es eso" },
+        { "kiche": "La are la'", "espanol": "Será eso" },
+        { "kiche": "Na are ta la'", "espanol": "Ese no es" },
+        { "kiche": "K'a je la'", "espanol": "Hasta allá" },
+        { "kiche": "Jun chik", "espanol": "Otro" },
+        { "kiche": "Le jun chik", "espanol": "El siguiente" },
+        { "kiche": "Jumul chik", "espanol": "Otra vez" }
+      ],
+      "formas": [
+        { "frase": "Katpe je ___.", "respuesta": "wa'", "otras": ["la'", "chik", "taq"], "espanol": "Te vienes por acá." },
+        { "frase": "Je ___ ri xintzaq kanoq nurajil.", "respuesta": "la'", "otras": ["wa'", "chik", "taq"], "espanol": "Allá es donde perdí mi dinero." },
+        { "frase": "Xinloq' ___ xa kwaj kakojo.", "respuesta": "we ri'", "otras": ["je la'", "jun chik", "je wa'"], "espanol": "Te compré esto porque quiero que lo uses." }
+      ]
+    },
+    {
+      "id": "ya-otro",
+      "titulo": "Ya, solo, todavía no",
+      "formas": [
+        { "frase": "Ri ja tz'ajom ___.", "respuesta": "chik", "otras": ["uloq", "we", "taq"], "espanol": "La casa ya está pintada." },
+        { "frase": "Kq'ax loq jun ___.", "respuesta": "chik", "otras": ["taq", "wi", "we"], "espanol": "Que pase otro." },
+        { "frase": "Chb'ana' ___ chik.", "respuesta": "jumul", "otras": ["rumal", "xuquje'", "pine'"], "espanol": "Hazlo una vez más." },
+        { "frase": "___ jumul kyak uxe' ri tz'in.", "respuesta": "Xa", "otras": ["We", "La", "Pine'"], "espanol": "La yuca se cosecha solamente una vez al año." },
+        { "frase": "___ le ajtij xopan iwir pa le tijob'al.", "respuesta": "Xaq xew", "otras": ["K'a maja'", "Wene'", "Rumal ri'"], "espanol": "Solo el maestro llegó ayer a la escuela." },
+        { "frase": "___ kopan le nunan pa le tinamit.", "respuesta": "K'a maja'", "otras": ["Xaq xew", "Wene'", "Xuquje'"], "espanol": "Mi mamá todavía no llega al pueblo." },
+        { "frase": "E k'o k'i alaj ___ wimam.", "respuesta": "taq", "otras": ["wi", "la", "we"], "espanol": "Tengo muchas nietecitas." },
+        { "frase": "Man mek' ___ ri kej.", "respuesta": "taj", "otras": ["wi", "taq", "we"], "espanol": "El caballo no es manso." },
+        { "frase": "¿La ___ tzij le kub'ij ri achi?", "respuesta": "qas", "otras": ["we", "taq", "pa"], "espanol": "¿Es cierto lo que dice el hombre?" }
+      ]
+    }
+  ]
+}

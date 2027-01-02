@@ -33,3 +33,8 @@ sitio se siga de principio a fin y cada nivel diga qué se aprende:
 
 Lo que un ejercicio pide responder ya se enseñó en esa lección o en una anterior. Los verbos que
 todavía no se enseñan solo aparecen escritos dentro de la frase, con su traducción.
+
+**Añadido: las partículas.** Última lección del nivel 3, a partir de un documento de la USAC. El
+documento solo da listas, así que cada frase de ejemplo sale tal cual del curso o del vocabulario de
+la ALMG. Las partículas sin traducción de una palabra (*la*, *wi*, *taq*, *qas*) van en una tabla que
+dice para qué sirven, y se practican dentro de una frase.

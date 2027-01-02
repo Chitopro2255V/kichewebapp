@@ -61,8 +61,9 @@ export function Inicio({ progreso, alBorrar }: Props) {
       <footer>
         {empezo && <Borrar alBorrar={alBorrar} />}
         <p>
-          Lecciones basadas en el curso <Kiche>Reta'maxik le K'iche' Mayab' Ch'ab'al</Kiche> y en el Vocabulario
-          K’iche’ de la Academia de Lenguas Mayas de Guatemala. De ahí salen también las{' '}
+          Lecciones basadas en el curso <Kiche>Reta'maxik le K'iche' Mayab' Ch'ab'al</Kiche>, en el Vocabulario
+          K’iche’ de la Academia de Lenguas Mayas de Guatemala y en un documento sobre partículas de la Universidad de
+          San Carlos de Guatemala. De ahí salen también las{' '}
           {diccionario.length.toLocaleString('es-GT')} entradas del diccionario.
         </p>
         <p>

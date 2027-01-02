@@ -9,12 +9,13 @@ Funciona en el celular y en la computadora, sin registrarse.
 
 ## Qué tiene
 
-- **21 lecciones en 3 niveles**, cada una con una explicación corta y sus tablas:
+- **22 lecciones en 3 niveles**, cada una con una explicación corta y sus tablas:
   1. **Presentarte**: los saludos, quién eres, dónde están las cosas, lo mío y lo tuyo, el
      cuerpo y los animales.
   2. **Describir**: la familia, los adjetivos, la casa y la ropa, los números, el
      calendario maya, la naturaleza y las preguntas.
-  3. **Contar lo que haces**: los verbos de hoy, ayer y mañana, la comida y los sentidos.
+  3. **Contar lo que haces**: los verbos de hoy, ayer y mañana, la comida, los sentidos
+     y las partículas.
 - **Más de 850 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
   completar la forma correcta.
 - **Un diccionario** de 1,200 entradas que busca en k'iche' y en español.
@@ -25,10 +26,12 @@ El avance se guarda en el navegador de cada persona. No hay cuentas ni servidor.
 
 ## De dónde sale el contenido
 
-Quince lecciones siguen el curso *Reta'maxik le K'iche' Mayab' Ch'ab'al*. Las otras seis
+Quince lecciones siguen el curso *Reta'maxik le K'iche' Mayab' Ch'ab'al*. Otras seis
 (el cuerpo, los animales, la casa y la ropa, el calendario, la naturaleza y la comida)
 salen del *Vocabulario K'iche'* de la Academia de Lenguas Mayas de Guatemala (3.ª edición,
-2010). El diccionario reúne los dos glosarios del curso y las palabras de esas seis. Aquí solo hay vocabulario, tablas y frases cortas de ejemplo; el material
+2010). La de las partículas sale de un documento de la Universidad de San Carlos de
+Guatemala, con frases de las otras dos fuentes. El diccionario reúne los dos glosarios del
+curso y las palabras de esas siete lecciones. Aquí solo hay vocabulario, tablas y frases cortas de ejemplo; el material
 completo es de sus autores.
 
 Las traducciones de las frases del curso todavía no las revisa una persona que hable
