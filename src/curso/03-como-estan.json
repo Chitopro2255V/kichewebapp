@@ -3,7 +3,8 @@
   "nivel": 1,
   "titulo": "Cómo y dónde están",
   "kiche": "Le k'olem",
-  "fuente": "Nivel 1, lección 4",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 1, lección 4",
+  "apoya": ["quien-eres"],
   "explicacion": [
     "Hay una palabra para cada postura. Sola termina en *-ik*: *T'uyulik*, está sentado. Si la frase sigue, pierde ese final: *T'uyul le ajtij pa le tem*, el maestro está sentado en la silla.",
     "Para preguntar dónde se usan dos partes, *jawije'* al principio y *wi* después de la postura: *¿Jawije' at uxlanaq wi at?*"
@@ -21,6 +22,13 @@
         ["ustedes", "Ix t'uyul ix", "Na ix t'uyul taj ix"],
         ["ustedes, con respeto", "Alaq t'uyul alaq", "Na alaq t'uyul taj alaq"],
         ["ellos o ellas", "E t'uyul e'are'", "Na e t'uyul taj e'are'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["vaca", "wakax"]
       ]
     }
   ],

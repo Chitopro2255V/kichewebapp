@@ -39,6 +39,18 @@ describe('guardar y leer', () => {
   })
 })
 
+describe('prácticas que cambiaron de lección', () => {
+  it('conservan su avance', async () => {
+    const texto = JSON.stringify({ 'sentidos/cuerpo': bueno, 'sentidos/naturaleza': bueno, 'sentidos/ver': bueno })
+    vi.stubGlobal('localStorage', almacen({ [CLAVE]: texto }))
+    expect((await cargar()).leer()).toEqual({
+      'cuerpo/primeras': bueno,
+      'naturaleza/primeras': bueno,
+      'sentidos/ver': bueno,
+    })
+  })
+})
+
 describe('datos dañados', () => {
   it.each(['{', 'null', '[]', '"hola"', '7'])('ignora %s', async (texto) => {
     vi.stubGlobal('localStorage', almacen({ [CLAVE]: texto }))

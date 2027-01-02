@@ -3,7 +3,8 @@
   "nivel": 3,
   "titulo": "Hacer algo",
   "kiche": "Ukab' ucholajil le k'u'xatzij",
-  "fuente": "Nivel 3, verbos con objeto",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 3, verbos con objeto",
+  "apoya": ["posesivos", "ayer-y-manana"],
   "explicacion": [
     "Los verbos que recaen en algo, como comprar o barrer, usan otras marcas de persona. Se parecen a las de los posesivos: *xinb'an*, hice; *xab'an*, hiciste; *xub'an*, hizo.",
     "*Lal* y *alaq* van después del verbo: *xb'an lal*, usted hizo."
@@ -21,6 +22,15 @@
         ["ustedes", "xib'an", "kiloq'"],
         ["ustedes, con respeto", "xb'an alaq", "kaloq' alaq"],
         ["ellos o ellas", "xkib'an", "kakiloq'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["como", "kintij"],
+        ["comes", "katij"],
+        ["comemos", "kaqatij"]
       ]
     }
   ],

@@ -9,6 +9,12 @@ export type Progreso = Record<string, Avance>
 
 export const claveDe = (leccion: Leccion, practica: Practica) => `${leccion.id}/${practica.id}`
 
+// Prácticas que pasaron a otra lección: quien ya las hizo conserva su avance.
+const MUDADAS: Record<string, string> = {
+  'sentidos/cuerpo': 'cuerpo/primeras',
+  'sentidos/naturaleza': 'naturaleza/primeras',
+}
+
 // Si el navegador bloquea el almacenamiento, esta copia mantiene el avance hasta cerrar la página.
 let memoria: Progreso | null = null
 
@@ -24,7 +30,11 @@ function desdeNavegador(): Progreso {
   try {
     const datos: unknown = JSON.parse(localStorage.getItem(CLAVE) ?? '{}')
     if (typeof datos !== 'object' || datos === null) return {}
-    return Object.fromEntries(Object.entries(datos).filter(([, avance]) => esAvance(avance)))
+    return Object.fromEntries(
+      Object.entries(datos)
+        .filter(([, avance]) => esAvance(avance))
+        .map(([clave, avance]) => [MUDADAS[clave] ?? clave, avance]),
+    )
   } catch {
     return {}
   }

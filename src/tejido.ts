@@ -305,7 +305,7 @@ const TELAS: Record<string, Tela> = {
   familia: { dibujo: 'pareja', hilos: 'fiesta' },
   adjetivos: { dibujo: 'rombos', hilos: 'maiz' },
   numeros: { dibujo: 'numerales', hilos: 'noche' },
-  'uno-y-muchos': { dibujo: 'pajaro', hilos: 'lago' },
+  'uno-y-muchos': { dibujo: 'pajaro', hilos: 'fiesta' },
   preguntas: { dibujo: 'cerros', hilos: 'tarde' },
   'verbos-hoy': { dibujo: 'zigzag', hilos: 'algodon' },
   'ayer-y-manana': { dibujo: 'luna', hilos: 'noche' },

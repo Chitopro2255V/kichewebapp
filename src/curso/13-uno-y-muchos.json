@@ -3,7 +3,8 @@
   "nivel": 2,
   "titulo": "Uno y muchos",
   "kiche": "Utukelal, uk'iyal",
-  "fuente": "Nivel 2, lección 4, y Partículas, USAC",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 2, lección 4. Partículas, USAC",
+  "apoya": ["adjetivos", "numeros"],
   "explicacion": [
     "Muchas palabras de personas cambian al hablar de varias: *ixoq*, mujer; *ixoqib'*, mujeres. Lo que hacen o cómo están lleva *e* adelante: *Le alab'om e uxlanaq*, los jóvenes están descansando.",
     "La palabra *taq* también indica que son varios: *jujun taq ixoqib'*, algunas mujeres.",
@@ -37,6 +38,13 @@
         ["gordo", "chom", "choma'q"],
         ["redondo", "ketekik", "keteka'q"],
         ["cilíndrico", "b'olob'ik", "b'olob'a'q"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["luna", "ik'"]
       ]
     }
   ],

@@ -126,6 +126,9 @@ El curso trae estas frases solo en k'iche' o en tablas. La traducción al españ
 son nuestras las explicaciones de cada lección y la traducción de los mandatos (*chatatinoq*, báñate)
 y de los posesivos (*nutem*, mi silla).
 
+La tabla «También verás en las frases» de cada lección también es nuestra. Conviene mirar *are*, es (*Ri q'uq' are
+jun je'l chikop*); *b'ik*, hacia allá (*Xanimaj b'ik ri kuk*), y *are taq*, cuando.
+
 ### Saludos
 
 | K'iche' | Español |

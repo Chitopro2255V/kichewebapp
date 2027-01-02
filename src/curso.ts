@@ -17,7 +17,10 @@ export type Leccion = {
   nivel: number
   titulo: string
   kiche: string
+  /** Lo que va entre *asteriscos* está en k'iche'. */
   fuente: string
+  /** Los ids de una o dos lecciones anteriores que conviene repasar. */
+  apoya: string[]
   /** Párrafos en español. Lo que va entre *asteriscos* está en k'iche'. */
   explicacion: string[]
   tablas: Tabla[]

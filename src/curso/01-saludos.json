@@ -3,7 +3,8 @@
   "nivel": 1,
   "titulo": "Saludos",
   "kiche": "Le rutzil wach",
-  "fuente": "Nivel 1, lección 2",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 1, lección 2",
+  "apoya": [],
   "explicacion": [
     "Se saluda según la hora: *Saqirik* en la mañana, *Xe'q'ij* en la tarde y *Xokaq'ab'* en la noche. Para contestar se agrega *Ja'e*: *Ja'e saqirik*.",
     "*Nan* y *tat* son mamá y papá, y también sirven para decir señora y señor. A quien tratas de usted le dices *lal* en vez de *at*."
@@ -19,6 +20,15 @@
         ["ustedes", "¿La utz iwach?", "¿e le iwech ix?"],
         ["ustedes, con respeto", "¿La utz wach alaq?", "¿e le ech alaq?"],
         ["ellos o ellas", "¿La utz kiwach?", "¿e le kech e'are'?"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["también", "xuquje'"],
+        ["a ti", "chi awech"],
+        ["niños", "ak'alab'"]
       ]
     }
   ],

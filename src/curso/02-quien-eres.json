@@ -3,7 +3,8 @@
   "nivel": 1,
   "titulo": "Quién eres",
   "kiche": "Le k'exb'i'",
-  "fuente": "Nivel 1, lección 3",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 1, lección 3",
+  "apoya": ["saludos"],
   "explicacion": [
     "Para decir quién eres o cómo eres no hace falta un verbo. El pronombre va antes y después: *In a Si's in*, soy Francisco.",
     "*Na … taj* niega y *¿La …?* pregunta. Sí se dice *Je'*.",
@@ -22,6 +23,14 @@
         ["ustedes", "Ix chom ix", "Na ix chom taj ix"],
         ["ustedes, con respeto", "Alaq chom alaq", "Na alaq chom taj alaq"],
         ["ellos o ellas", "E chom e'are'", "Na e chom taj e'are'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["quién", "jachin"],
+        ["estudiantes", "tijoxelab'"]
       ]
     }
   ],

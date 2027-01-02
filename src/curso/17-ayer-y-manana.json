@@ -3,7 +3,8 @@
   "nivel": 3,
   "titulo": "Ayer y mañana",
   "kiche": "Iwir, chwe'q",
-  "fuente": "Nivel 3, 2ª edición, lecciones 1 y 2",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 3, 2.ª edición, lecciones 1 y 2",
+  "apoya": ["verbos-hoy"],
   "explicacion": [
     "Para lo que ya pasó, la *k* del principio cambia por *x*: *kinopanik*, llego; *xinopanik*, llegué.",
     "Para lo que va a pasar se agrega *na* después del verbo: *kinb'e na*, iré."
@@ -21,6 +22,15 @@
         ["ustedes", "xixetz'anik", "kixb'e na"],
         ["ustedes, con respeto", "xetz'an alaq", "kab'e na alaq"],
         ["ellos o ellas", "xe'etz'anik", "keb'e na"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["porque", "rumal"],
+        ["con", "ruk'"],
+        ["solamente", "xaq xew"]
       ]
     }
   ],

@@ -3,7 +3,8 @@
   "nivel": 1,
   "titulo": "Estar y tener",
   "kiche": "K'olik, echab'enik",
-  "fuente": "Nivel 1, lección 6",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 1, lección 6",
+  "apoya": ["como-estan", "posesivos"],
   "explicacion": [
     "*K'olik* quiere decir estar o haber. Si la frase sigue, se queda en *k'o*: *In k'o pa le tijob'al*, estoy en la escuela.",
     "Con la misma palabra se dice tener, agregando de quién es: *K'o jun nutz'i'*, tengo un perro. Lo contrario es *Na k'o taj*."
@@ -21,6 +22,15 @@
         ["ustedes", "ix k'olik", "k'o jun iwachoch"],
         ["ustedes, con respeto", "alaq k'olik", "k'o jun achoch alaq"],
         ["ellos o ellas", "e k'olik", "k'o jun kachoch"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["cuatro", "kajib'"],
+        ["mi caballo", "nukej"],
+        ["mi papá", "nutat"]
       ]
     }
   ],

@@ -3,7 +3,8 @@
   "nivel": 2,
   "titulo": "La naturaleza",
   "kiche": "Ri kaj, ri ulew",
-  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "fuente": "Vocabulario K'iche', ALMG, 2010. *Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, lecciones Ilik",
+  "apoya": ["adjetivos", "cuerpo"],
   "explicacion": [
     "*Q'alaj* es el invierno y *saq'ij*, el verano. En Guatemala el invierno es la época de lluvia, *jab'*, no la de frío. Estrella se dice *ch'umil*.",
     "El lugar se dice con partes del cuerpo: *chi uwach*, en la cara de; *chi uchi'*, en la boca o a la orilla de; *chi upam*, en el estómago o dentro de."
@@ -18,9 +19,33 @@
         ["a la orilla del lago", "chi uchi' ri cho"],
         ["en el lago", "pa ri cho"]
       ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["agua", "ja'"],
+        ["por la noche", "chaq'ab'"]
+      ]
     }
   ],
   "practicas": [
+    {
+      "id": "primeras",
+      "titulo": "Sol, luna, lluvia",
+      "palabras": [
+        { "kiche": "Q'ij", "espanol": "Sol, día" },
+        { "kiche": "Ik'", "espanol": "Luna, mes" },
+        { "kiche": "Ch'umil", "espanol": "Estrella" },
+        { "kiche": "Jab'", "espanol": "Lluvia" },
+        { "kiche": "Kaqiq'", "espanol": "Viento" },
+        { "kiche": "Sutz'", "espanol": "Nube" },
+        { "kiche": "Nima'", "espanol": "Río" },
+        { "kiche": "Cho", "espanol": "Lago" },
+        { "kiche": "Plo", "espanol": "Mar" },
+        { "kiche": "Ulew", "espanol": "Tierra, suelo" }
+      ]
+    },
     {
       "id": "cielo",
       "titulo": "El cielo y el tiempo",

@@ -1,9 +1,10 @@
 {
   "id": "preguntas",
-  "nivel": 2,
+  "nivel": 1,
   "titulo": "Preguntar",
   "kiche": "Le k'otb'al taq chi'aj",
-  "fuente": "Nivel 2, lección 5",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 2, lección 5",
+  "apoya": ["quien-eres", "como-estan"],
   "explicacion": [
     "La palabra que pregunta va al principio. *Jawije'* lleva además *wi* después del verbo o la postura.",
     "Para decir de dónde es alguien se pone *aj* antes del lugar: *In aj Chwila in*, soy de Chichicastenango."
@@ -31,6 +32,14 @@
         ["tú", "¿At ajjawije' at?", "In aj B'okob' in"],
         ["ustedes", "¿Ix ajjawije' ix?", "Oj aj Q'ante'l oj"],
         ["él o ella", "¿Ajjawije' are'?", "Aj Panq'an are'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["grueso", "pim"],
+        ["llega", "kopan"]
       ]
     }
   ],

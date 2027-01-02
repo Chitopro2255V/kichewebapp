@@ -1,4 +1,5 @@
-import { ejerciciosDe, type Leccion as Datos, type Tabla as DatosTabla } from './curso'
+import { Fragment } from 'react'
+import { buscarLeccion, ejerciciosDe, type Leccion as Datos, type Tabla as DatosTabla } from './curso'
 import { Faja } from './Faja'
 import { Kiche, Mixto } from './Kiche'
 import { Lista } from './Lista'
@@ -31,6 +32,18 @@ export function Leccion({ leccion, progreso }: { leccion: Datos; progreso: Progr
               <Mixto>{parrafo}</Mixto>
             </p>
           ))}
+          {leccion.apoya.length > 0 && (
+            <p>
+              Si algo no te suena, repasa{' '}
+              {leccion.apoya.map((id, i) => (
+                <Fragment key={id}>
+                  {i > 0 && ' y '}
+                  <a href={`#/leccion/${id}`}>{buscarLeccion(id)?.titulo}</a>
+                </Fragment>
+              ))}
+              .
+            </p>
+          )}
           {leccion.tablas.map((t) => (
             <Tabla key={t.titulo} tabla={t} />
           ))}
@@ -73,6 +86,12 @@ export function Leccion({ leccion, progreso }: { leccion: Datos; progreso: Progr
           </ol>
         </section>
       </main>
+
+      <footer>
+        <p>
+          Fuente: <Mixto>{leccion.fuente}</Mixto>.
+        </p>
+      </footer>
     </div>
   )
 }

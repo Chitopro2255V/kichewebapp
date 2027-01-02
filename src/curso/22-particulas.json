@@ -3,7 +3,8 @@
   "nivel": 3,
   "titulo": "Las partículas",
   "kiche": "Uloq, b'ik, xuquje'",
-  "fuente": "Partículas, USAC",
+  "fuente": "Partículas, USAC. Las frases son del curso de CALUSAC y del Vocabulario K'iche', ALMG, 2010",
+  "apoya": ["preguntas", "ayer-y-manana"],
   "explicacion": [
     "Las partículas son palabras cortas que no cambian. Acompañan a otras para decir hacia dónde va algo, unir ideas o señalar.",
     "Las que dicen hacia dónde van después del verbo: *k'amik uloq* es traer y *k'amik b'ik*, llevar. En las frases de la Academia, *uloq* aparece como *loq*: *K'a te' xk'am loq*, acaban de traerlo.",

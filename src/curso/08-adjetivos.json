@@ -3,7 +3,8 @@
   "nivel": 2,
   "titulo": "Cómo son las cosas",
   "kiche": "Le wiqb'i'",
-  "fuente": "Nivel 2, lección 2",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 2, lección 2",
+  "apoya": ["quien-eres", "posesivos"],
   "explicacion": [
     "La cualidad va antes de la cosa: *k'ak' wuj*, libro nuevo. Para decir que algo es así, también va primero: *Je'l le wachoch*, mi casa es bonita. Muy se dice *sib'alaj*.",
     "*Wa' we* señala lo que está cerca y *la' le*, lo que está lejos: *Wa' we jun pim wuj*, este libro grueso."
@@ -21,6 +22,13 @@
         ["de ustedes", "iwech ix"],
         ["de ustedes, con respeto", "ech alaq"],
         ["de ellos o ellas", "kech e'are'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["pequeño", "ch'uti'n"]
       ]
     }
   ],

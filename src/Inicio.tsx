@@ -60,11 +60,22 @@ export function Inicio({ progreso, alBorrar }: Props) {
 
       <footer>
         {empezo && <Borrar alBorrar={alBorrar} />}
+        <h2>Fuentes</h2>
+        <ul>
+          <li>
+            <Kiche>Reta'maxik le K'iche' Mayab' Ch'ab'al</Kiche>, curso del Centro de Aprendizaje de Lenguas de la
+            Universidad de San Carlos de Guatemala (CALUSAC): lecciones y glosarios.
+          </li>
+          <li>
+            <a href="https://almg.org.gt/wp-content/uploads/2026/09/Vocabulario-Kiche.pdf">Vocabulario K’iche’</a>, de
+            la Comunidad Lingüística K’iche’ de la Academia de Lenguas Mayas de Guatemala (ALMG), tercera edición,
+            2010.
+          </li>
+          <li>Partículas y Guía de pronombres, documentos de la Universidad de San Carlos de Guatemala (USAC).</li>
+        </ul>
         <p>
-          Lecciones basadas en el curso <Kiche>Reta'maxik le K'iche' Mayab' Ch'ab'al</Kiche>, en el Vocabulario
-          K’iche’ de la Academia de Lenguas Mayas de Guatemala y en un documento sobre partículas de la Universidad de
-          San Carlos de Guatemala. De ahí salen también las{' '}
-          {diccionario.length.toLocaleString('es-GT')} entradas del diccionario.
+          De ahí salen las lecciones y las {diccionario.length.toLocaleString('es-GT')} entradas del diccionario. El
+          material completo es de sus autores.
         </p>
         <p>
           Las traducciones de las frases del curso todavía no las revisa una persona que hable k’iche’. La forma de

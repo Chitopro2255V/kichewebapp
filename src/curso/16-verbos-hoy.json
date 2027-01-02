@@ -3,7 +3,8 @@
   "nivel": 3,
   "titulo": "Lo que haces cada día",
   "kiche": "Nab'e ucholajil le k'u'xatzij",
-  "fuente": "Nivel 3, 2ª edición, lección 1",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 3, 2.ª edición, lección 1",
+  "apoya": ["quien-eres", "preguntas"],
   "explicacion": [
     "El verbo dice quién lo hace: *kinuxlanik*, descanso; *katuxlanik*, descansas. La *k* del principio indica que pasa ahora o todos los días.",
     "El final *-ik* se usa cuando el verbo cierra la frase. Si algo sigue, se quita: *Kinuxlan pa le wachoch*, descanso en mi casa."
@@ -21,6 +22,15 @@
         ["ustedes", "kixopanik", "kixwa'lijik"],
         ["ustedes, con respeto", "kopan alaq", "kawa'lij alaq"],
         ["ellos o ellas", "ke'opanik", "kewa'lijik"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["cuando", "are taq"],
+        ["vamos", "kojb'e"],
+        ["van", "keb'e"]
       ]
     }
   ],

@@ -1,9 +1,10 @@
 {
   "id": "cuerpo",
-  "nivel": 1,
+  "nivel": 2,
   "titulo": "El cuerpo",
   "kiche": "Ri ch'akul",
-  "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "fuente": "Vocabulario K'iche', ALMG, 2010. *Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, lecciones Ilik",
+  "apoya": ["posesivos"],
   "explicacion": [
     "Esta lección sale del Vocabulario K'iche' de la Academia de Lenguas Mayas de Guatemala, igual que las de los animales, la casa y la ropa, el calendario maya, la naturaleza y la comida. Sus frases casi siempre dicen *ri* donde el curso dice *le*. Las dos palabras quieren decir «el» o «la».",
     "También verás verbos más cortos: *kq'axow* es lo mismo que *kaq'axow*, duele.",
@@ -22,9 +23,30 @@
         ["su mano", "q'ab'aj", "uq'ab'"],
         ["su cara", "palajaj", "upalaj"]
       ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["está pasando ahora", "tajin"]
+      ]
     }
   ],
   "practicas": [
+    {
+      "id": "primeras",
+      "titulo": "Ojos, boca, manos",
+      "palabras": [
+        { "kiche": "B'aq'wach", "espanol": "Ojo" },
+        { "kiche": "Xikin", "espanol": "Oreja" },
+        { "kiche": "Jolom", "espanol": "Cabeza" },
+        { "kiche": "Q'ab'", "espanol": "Brazo, mano" },
+        { "kiche": "Aqan", "espanol": "Pie" },
+        { "kiche": "Tza'm", "espanol": "Nariz" },
+        { "kiche": "Chi'", "espanol": "Boca" },
+        { "kiche": "Ware", "espanol": "Diente" }
+      ]
+    },
     {
       "id": "cabeza",
       "titulo": "De la cabeza al cuello",

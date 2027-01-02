@@ -3,7 +3,8 @@
   "nivel": 2,
   "titulo": "Los números",
   "kiche": "Le mayab' ajilab'al",
-  "fuente": "Nivel 2, lección 3",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 2, lección 3",
+  "apoya": ["estar-y-tener", "preguntas"],
   "explicacion": [
     "Se cuenta de veinte en veinte: *juk'al* es una veintena, *kak'al* son dos y *oxk'al*, tres. Treinta es *lajuj ukak'al*: diez de la segunda veintena.",
     "Con *¿Janipa'?* o *¿Joropa'?* se pregunta cuánto: *¿Janipa' rajil?*, ¿cuánto cuesta? La edad se dice con *junab'*, año."
@@ -36,6 +37,14 @@
         ["ustedes", "k'o wajxaqlajuj ijunab'"],
         ["ustedes, con respeto", "k'o wajxaqlajuj junab' alaq"],
         ["ellos o ellas", "k'o wajxaqlajuj kijunab'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["mujeres", "ixoqib'"],
+        ["quetzal, la moneda y el ave", "q'uq'"]
       ]
     }
   ],

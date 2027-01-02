@@ -267,8 +267,21 @@ h1:focus {
   margin-top: 1rem;
 }
 
-.inicio footer p {
+.inicio footer p,
+.inicio footer ul,
+.leccion footer p {
   max-width: 62ch;
+}
+
+.inicio footer a,
+.leccion footer a {
+  text-underline-offset: 0.25em;
+}
+
+.leccion footer {
+  margin-top: 2rem;
+  color: var(--jaspe);
+  font-size: 0.9375rem;
 }
 
 .credito {

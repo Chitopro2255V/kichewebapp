@@ -38,3 +38,21 @@ todavía no se enseñan solo aparecen escritos dentro de la frase, con su traduc
 documento solo da listas, así que cada frase de ejemplo sale tal cual del curso o del vocabulario de
 la ALMG. Las partículas sin traducción de una palabra (*la*, *wi*, *taq*, *qas*) van en una tabla que
 dice para qué sirven, y se practican dentro de una frase.
+
+## Añadido: orden y apoyo entre lecciones
+
+Se contó qué palabras usan las frases antes de que una lección las enseñe. Cambios:
+
+- **Preguntar** y **La familia** pasan al nivel 1: las preguntas se usan desde la segunda lección, y la
+  familia practica los posesivos. **El cuerpo** y **Los animales** pasan al nivel 2, después de los
+  adjetivos, porque sus frases usan colores y cualidades.
+- Las palabras básicas del cuerpo (ojo, boca, mano) y de la naturaleza (sol, luna, lluvia) estaban en la
+  lección 21. Ahora abren *El cuerpo* y *La naturaleza*. Quien ya las practicó conserva su avance.
+- La tabla «También verás en las frases» adelanta las palabras que se enseñan después.
+- Cada lección enlaza una o dos anteriores (`apoya`).
+
+Dos pruebas de `src/curso.test.ts` cuidan esto: ninguna frase usa una palabra que solo se enseña después, y
+cada lección se apoya en lecciones anteriores.
+
+Se consideró cambiar todo el orden. Se probaron diez alternativas y ninguna bajaba de 41 palabras adelantadas (antes
+eran 49), así que se movió solo lo que tenía una razón clara.

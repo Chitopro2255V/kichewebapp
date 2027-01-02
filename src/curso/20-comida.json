@@ -4,6 +4,7 @@
   "titulo": "La comida",
   "kiche": "Ri wa",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "apoya": ["adjetivos", "verbos-con-objeto"],
   "explicacion": [
     "*Ktijow* quiere decir «se come» y *je'l ktijow*, que es rico: *Je'l ktijow ri kar*, el pescado es rico.",
     "Los sabores: *ki'* es dulce; *ch'am*, ácido, y *poqon*, picante. El chile pimiento es *kaxla'n ik*.",
@@ -18,6 +19,13 @@
         ["tú", "katij", "kaqumuj"],
         ["él o ella", "kutij", "kuqumuj"],
         ["nosotros", "kaqatij", "kaqaqumuj"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["no, igual que na … taj", "man … taj"]
       ]
     }
   ],

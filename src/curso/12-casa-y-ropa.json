@@ -4,6 +4,7 @@
   "titulo": "La casa y la ropa",
   "kiche": "Ri ja, ri atz'yaq",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "apoya": ["posesivos", "cuerpo"],
   "explicacion": [
     "Muchas herramientas terminan en *-b'al* y su nombre dice para qué sirven: *mesik* es barrer y *mesab'al*, escoba.",
     "La puerta es *uchi' ja*, «la boca de la casa»: *chi'* es boca y *ja*, casa. Casa también se dice *achoch*, sobre todo para decir de quién es: *wachoch*, mi casa."
@@ -17,6 +18,14 @@
         ["tu", "akami'x", "asi'", "awatz'yaq"],
         ["su", "ukami'x", "usi'", "ratz'yaq"],
         ["nuestro o nuestra", "qakami'x", "qasi'", "qatz'yaq"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["lejos", "naj"],
+        ["hizo", "xub'an"]
       ]
     }
   ],

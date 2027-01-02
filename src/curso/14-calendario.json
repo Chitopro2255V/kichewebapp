@@ -4,6 +4,7 @@
   "titulo": "Los días del calendario maya",
   "kiche": "Ri cholb'al q'ij",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "apoya": ["numeros", "animales"],
   "explicacion": [
     "El *cholb'al q'ij* tiene 20 días con nombre, y a cada día le toca además un número del 1 al 13: *kajib' Ajmaq*, *wajxaqib' No'j*.",
     "Es una rueda: después del último día vuelve el primero. Aquí la lista empieza en *B'atz'*.",

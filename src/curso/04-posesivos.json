@@ -3,7 +3,8 @@
   "nivel": 1,
   "titulo": "Lo mío y lo tuyo",
   "kiche": "Le echanik",
-  "fuente": "Nivel 1, lección 5",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 1, lección 5",
+  "apoya": ["quien-eres"],
   "explicacion": [
     "Para decir de quién es algo se cambia el principio de la palabra: *tz'i'* es perro y *nutz'i'*, mi perro.",
     "Hay dos juegos. Uno va antes de consonante y el otro antes de vocal: *nutem*, mi silla, pero *wachoch*, mi casa. *Lal* y *alaq* van después de la palabra."
@@ -21,6 +22,15 @@
         ["de ustedes", "itz'i'", "iwachoch"],
         ["de ustedes, con respeto", "tz'i' alaq", "achoch alaq"],
         ["de ellos o ellas", "kitz'i'", "kachoch"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["qué, cómo", "jas"],
+        ["grande", "nim"],
+        ["tu abuela", "awati't"]
       ]
     }
   ],

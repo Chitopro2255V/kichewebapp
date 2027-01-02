@@ -10,10 +10,10 @@ Funciona en el celular y en la computadora, sin registrarse.
 ## Qué tiene
 
 - **22 lecciones en 3 niveles**, cada una con una explicación corta y sus tablas:
-  1. **Presentarte**: los saludos, quién eres, dónde están las cosas, lo mío y lo tuyo, el
-     cuerpo y los animales.
-  2. **Describir**: la familia, los adjetivos, la casa y la ropa, los números, el
-     calendario maya, la naturaleza y las preguntas.
+  1. **Presentarte**: los saludos, quién eres, dónde están las cosas, lo mío y lo tuyo, las
+     preguntas y la familia.
+  2. **Describir**: los adjetivos, el cuerpo, los números, los animales, la casa y la
+     ropa, el calendario maya y la naturaleza.
   3. **Contar lo que haces**: los verbos de hoy, ayer y mañana, la comida, los sentidos
      y las partículas.
 - **Más de 900 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
@@ -26,13 +26,20 @@ El avance se guarda en el navegador de cada persona. No hay cuentas ni servidor.
 
 ## De dónde sale el contenido
 
-Quince lecciones siguen el curso *Reta'maxik le K'iche' Mayab' Ch'ab'al*. Otras seis
-(el cuerpo, los animales, la casa y la ropa, el calendario, la naturaleza y la comida)
-salen del *Vocabulario K'iche'* de la Academia de Lenguas Mayas de Guatemala (3.ª edición,
-2010). La de las partículas sale de un documento de la Universidad de San Carlos de
-Guatemala, con frases de las otras dos fuentes. El diccionario reúne los dos glosarios del
-curso y las palabras de esas siete lecciones. Aquí solo hay vocabulario, tablas y frases cortas de ejemplo; el material
-completo es de sus autores.
+- ***Reta'maxik le K'iche' Mayab' Ch'ab'al***, curso del Centro de Aprendizaje de Lenguas de
+  la Universidad de San Carlos de Guatemala (CALUSAC). De sus lecciones y glosarios salen
+  quince lecciones.
+- **[*Vocabulario K'iche'*](https://almg.org.gt/wp-content/uploads/2026/09/Vocabulario-Kiche.pdf)**,
+  de la Comunidad Lingüística K'iche' de la Academia de Lenguas Mayas de Guatemala (ALMG),
+  tercera edición, 2010. De ahí salen seis: el cuerpo, los animales, la casa y la ropa, el
+  calendario, la naturaleza y la comida.
+- ***Partículas*** y ***Guía de pronombres***, documentos de la Universidad de San Carlos de
+  Guatemala (USAC). Del primero salen la lección de las partículas y los plurales de los
+  adjetivos.
+
+El diccionario reúne los dos glosarios del curso y las palabras de las lecciones que salen de
+las otras fuentes. Cada lección dice al final de dónde viene. Aquí solo hay vocabulario, tablas
+y frases cortas de ejemplo; el material completo es de sus autores.
 
 Las traducciones de las frases del curso todavía no las revisa una persona que hable
 k'iche'. Si lo hablas y encuentras un error, la lista está en
@@ -42,7 +49,9 @@ k'iche'. Si lo hablas y encuentras un error, la lista está en
 ## Editar las lecciones
 
 Hay un archivo por lección en [`src/curso/`](src/curso). El número con que empieza el
-nombre da el orden. `nivel`, del 1 al 3, dice en qué grupo aparece.
+nombre da el orden. `nivel`, del 1 al 3, dice en qué grupo aparece, y `apoya`, qué lecciones
+anteriores conviene repasar. Si una frase usa una palabra que se enseña más adelante, las
+pruebas avisan: se agrega a la tabla "También verás en las frases".
 Cada ejercicio va en una línea, en una de estas tres listas:
 
 ```json

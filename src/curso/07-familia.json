@@ -1,9 +1,10 @@
 {
   "id": "familia",
-  "nivel": 2,
+  "nivel": 1,
   "titulo": "La familia",
   "kiche": "Le achalaxik",
-  "fuente": "Nivel 2, lección 1",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, nivel 2, lección 1",
+  "apoya": ["posesivos", "preguntas"],
   "explicacion": [
     "El nombre de algunos familiares depende de quién habla. La hermana de un hombre es *anab'* y el hermano de una mujer es *xib'al*.",
     "Entre hermanos del mismo sexo importa la edad: *atz* es el mayor y *chaq'*, el menor.",
@@ -20,6 +21,14 @@
         ["hermana", "anab'", "atz, chaq'"],
         ["cuñado", "b'aluk", "echam"],
         ["cuñada", "ixnam", "alib'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["dos", "keb'"],
+        ["el, la, los", "ri"]
       ]
     }
   ],

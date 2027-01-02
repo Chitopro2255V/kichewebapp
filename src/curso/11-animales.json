@@ -1,9 +1,10 @@
 {
   "id": "animales",
-  "nivel": 1,
+  "nivel": 2,
   "titulo": "Los animales",
   "kiche": "Ri awaj",
   "fuente": "Vocabulario K'iche', ALMG, 2010",
+  "apoya": ["posesivos", "adjetivos"],
   "explicacion": [
     "Para decir de qué color es un animal se usa *rij*, «su espalda»: *Saq rij ri chij*, el chivo es de color blanco.",
     "*Tajin* antes del verbo dice que algo está pasando ahora: *Tajin kewa' ri imul*, los conejos están comiendo. En el nivel 3 verás *katajin*, que es lo mismo."
@@ -17,6 +18,14 @@
         ["tu", "akej", "awak'", "atz'i'"],
         ["su", "ukej", "rak'", "utz'i'"],
         ["nuestro", "qakej", "qak'", "qatz'i'"]
+      ]
+    },
+    {
+      "titulo": "También verás en las frases",
+      "columnas": ["", "En k'iche'"],
+      "filas": [
+        ["es", "are"],
+        ["hacia allá", "b'ik"]
       ]
     }
   ],

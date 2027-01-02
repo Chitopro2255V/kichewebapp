@@ -3,7 +3,8 @@
   "nivel": 3,
   "titulo": "Ver, oír, sentir y gustar",
   "kiche": "Ilik, ta'ik, na'ik",
-  "fuente": "Lecciones Ilik",
+  "fuente": "*Reta'maxik le K'iche' Mayab' Ch'ab'al*, CALUSAC, lecciones Ilik",
+  "apoya": ["cuerpo", "verbos-con-objeto"],
   "explicacion": [
     "*Ilik* es ver, *ta'ik* es oír y *na'ik* es sentir. Si después viene lo que ves, no llevan nada: *Kwil le tinamit*, veo el pueblo. Al final de la frase o antes de otro verbo llevan *-o*: *Kwilo*, lo veo.",
     "Con *utz*, bien, se dice que algo te gusta. Se usa *utz kwilo* para lo que ves, *utz kinta'o* para lo que oyes y *utz kinna'o* para lo que haces o pruebas."
@@ -25,36 +26,6 @@
     }
   ],
   "practicas": [
-    {
-      "id": "cuerpo",
-      "titulo": "El cuerpo",
-      "palabras": [
-        { "kiche": "B'aq'wach", "espanol": "Ojo" },
-        { "kiche": "Xikin", "espanol": "Oreja" },
-        { "kiche": "Jolom", "espanol": "Cabeza" },
-        { "kiche": "Q'ab'", "espanol": "Brazo, mano" },
-        { "kiche": "Aqan", "espanol": "Pie" },
-        { "kiche": "Tza'm", "espanol": "Nariz" },
-        { "kiche": "Chi'", "espanol": "Boca" },
-        { "kiche": "Ware", "espanol": "Diente" }
-      ]
-    },
-    {
-      "id": "naturaleza",
-      "titulo": "La naturaleza",
-      "palabras": [
-        { "kiche": "Q'ij", "espanol": "Sol, día" },
-        { "kiche": "Ik'", "espanol": "Luna, mes" },
-        { "kiche": "Ch'umil", "espanol": "Estrella" },
-        { "kiche": "Jab'", "espanol": "Lluvia" },
-        { "kiche": "Kaqiq'", "espanol": "Viento" },
-        { "kiche": "Sutz'", "espanol": "Nube" },
-        { "kiche": "Nima'", "espanol": "Río" },
-        { "kiche": "Cho", "espanol": "Lago" },
-        { "kiche": "Plo", "espanol": "Mar" },
-        { "kiche": "Ulew", "espanol": "Tierra, suelo" }
-      ]
-    },
     {
       "id": "ver",
       "titulo": "Ver",
