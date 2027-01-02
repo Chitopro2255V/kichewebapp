@@ -1,11 +1,11 @@
 # Aprende k'iche'
 
-**Visita el sitio: [kichewebapp.vercel.app](https://kichewebapp.vercel.app)**
+**Visita el sitio: [aprendekiche.vercel.app](https://aprendekiche.vercel.app)**
 
 Un sitio gratuito para aprender maya k'iche', uno de los idiomas mayas de Guatemala.
 Funciona en el celular y en la computadora, sin registrarse.
 
-[![Pantalla de inicio: el saludo Saqirik, buenos días, y las lecciones con sus fajas tejidas](docs/captura.png)](https://kichewebapp.vercel.app)
+[![Pantalla de inicio: el saludo Saqirik, buenos días, y las lecciones con sus fajas tejidas](docs/captura.png)](https://aprendekiche.vercel.app)
 
 ## Qué tiene
 
