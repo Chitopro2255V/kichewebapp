@@ -40,6 +40,9 @@ export function Inicio({ progreso, alBorrar }: Props) {
           <a className="boton" href="#/diccionario">
             Abrir el diccionario
           </a>
+          <a className="boton" href="#/traducir">
+            Traducir una frase
+          </a>
         </nav>
       </header>
 

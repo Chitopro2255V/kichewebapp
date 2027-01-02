@@ -4,7 +4,7 @@ import type { Palabra } from './curso'
 export const diccionario: Palabra[] = datos
 
 /** Sin mayúsculas, acentos ni signos, y con un solo tipo de apóstrofo. */
-const llano = (texto: string) =>
+export const llano = (texto: string) =>
   texto
     .toLowerCase()
     .replace(/[’‘ʼ´`]/g, "'")
@@ -16,7 +16,7 @@ const llano = (texto: string) =>
 const sinApostrofo = (texto: string) => texto.replaceAll("'", '').trim()
 
 /** "Piedra de moler; muelas" tiene dos significados. Lo que va entre paréntesis es una aclaración. */
-const significados = (texto: string) => texto.replace(/\(.*?\)/g, '').split(/[;,]/).map(llano)
+export const significados = (texto: string) => texto.replace(/\(.*?\)/g, '').split(/[;,]| - /).map(llano)
 
 const indice = diccionario.map((entrada) => {
   const exactos = [...significados(entrada.kiche), ...significados(entrada.espanol)]

@@ -19,6 +19,9 @@ Funciona en el celular y en la computadora, sin registrarse.
 - **Más de 900 ejercicios** en prácticas cortas: elegir la palabra, ordenar una frase y
   completar la forma correcta.
 - **Un diccionario** de 1,200 entradas que busca en k'iche' y en español.
+- **Un buscador de frases** que va de español a k'iche'. Solo da frases que están en las
+  lecciones: si no tiene la tuya, muestra las parecidas y sus palabras. No usa IA ni envía
+  nada a internet.
 - **Una faja por lección**, inspirada en los tejidos mayas. Cada práctica completa teje
   un tramo.
 
@@ -44,7 +47,8 @@ y frases cortas de ejemplo; el material completo es de sus autores.
 Las traducciones de las frases del curso todavía no las revisa una persona que hable
 k'iche'. Si lo hablas y encuentras un error, la lista está en
 [`docs/por-revisar.md`](docs/por-revisar.md) y puedes avisar en
-[Issues](https://github.com/Chitopro2255V/aprendekiche/issues).
+[Issues](https://github.com/Chitopro2255V/aprendekiche/issues). También puedes ayudar con las
+[frases que faltan por traducir](docs/frases-por-traducir.md).
 
 ## Editar las lecciones
 

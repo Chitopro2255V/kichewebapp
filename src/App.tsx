@@ -4,6 +4,7 @@ import { Diccionario } from './Diccionario'
 import { Inicio } from './Inicio'
 import { Leccion } from './Leccion'
 import { Practica } from './Practica'
+import { Traducir } from './Traducir'
 import { borrar, claveDe, guardar, leer } from './progreso'
 
 const rutaActual = () => window.location.hash
@@ -27,6 +28,7 @@ export function App() {
   const [progreso, setProgreso] = useState(leer)
 
   if (seccion === 'diccionario') return <Diccionario />
+  if (seccion === 'traducir') return <Traducir />
 
   const leccion = seccion === 'leccion' ? buscarLeccion(leccionId) : undefined
   if (!leccion) return <Inicio progreso={progreso} alBorrar={() => setProgreso(borrar())} />
